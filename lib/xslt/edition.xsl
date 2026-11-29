@@ -417,23 +417,6 @@
     </xsl:element>
 </xsl:template>
 
-<xsl:template match="x:choice">
-    <xsl:element name="span">
-    <xsl:attribute name="class">
-        <xsl:text>choice</xsl:text>
-        <xsl:if test="@type='ambiguous'"><xsl:text> inline</xsl:text></xsl:if>
-    </xsl:attribute>
-    <xsl:apply-templates />
-    </xsl:element>
-</xsl:template>
-<xsl:template match="x:choice/x:seg">
-    <xsl:element name="span">
-        <xsl:attribute name="class">choiceseg</xsl:attribute>
-        <xsl:call-template name="lang"/>
-        <xsl:apply-templates/>
-    </xsl:element>
-</xsl:template>
-
 <xsl:template match="x:standOff">
     <xsl:element name="div">
         <xsl:attribute name="class">standOff</xsl:attribute>
@@ -452,6 +435,7 @@
 </xsl:template>
 <xsl:template match="x:entry">
     <xsl:element name="div">
+        <xsl:attribute name="lang">ta</xsl:attribute>
         <xsl:attribute name="class">fs</xsl:attribute>
         <!--xsl:attribute name="data-corresp"><xsl:value-of select="@corresp"/></xsl:attribute-->
         <xsl:if test="@select">
@@ -516,6 +500,7 @@
 <xsl:template match="x:gramGrp">
     <xsl:element name="div">
         <xsl:attribute name="class">f</xsl:attribute>
+        <xsl:attribute name="lang">en</xsl:attribute>
         <xsl:attribute name="data-name"><xsl:value-of select="@type"/></xsl:attribute>
         <xsl:apply-templates/>
     </xsl:element>
@@ -523,6 +508,7 @@
 <xsl:template match="x:gram">
     <xsl:element name="div">
         <xsl:attribute name="class">f</xsl:attribute>
+        <xsl:attribute name="lang">en</xsl:attribute>
         <xsl:attribute name="data-name"><xsl:value-of select="@type"/></xsl:attribute>
         <xsl:apply-templates/>
     </xsl:element>
@@ -532,6 +518,7 @@
     <xsl:element name="div">
         <xsl:attribute name="class">f</xsl:attribute>
         <xsl:attribute name="data-name">translation</xsl:attribute>
+        <xsl:attribute name="lang">en</xsl:attribute>
         <xsl:apply-templates/>
     </xsl:element>
 </xsl:template>
@@ -726,7 +713,7 @@
         <span class="anno-inline ignored" lang="en">
             <xsl:value-of select="$type"/>
             <xsl:text> </xsl:text>
-            <q><xsl:apply-templates/></q>
+            <q lang="ta"><xsl:apply-templates/></q>
         </span>
         <xsl:choose>
             <xsl:when test="$type = 'elided'">
