@@ -1,83 +1,26 @@
-<?xml-stylesheet type="text/xsl" href="edition.xsl"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<?xml-stylesheet type="text/xsl" href="edition.xsl"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
   <script xmlns="http://www.w3.org/1999/xhtml" src="./lib/js/xslt-polyfill.min.js"></script>
   <teiHeader>
     <fileDesc>
       <titleStmt>
         <title xml:lang="ta"><term xml:lang="en">Canto 7:</term> tuyil eḻuppiya kātai</title>
-        <title type="sub">The Canto in which <term xml:lang="ta">[Maṇimēkalā Teyvam]</term> rouses <term
-            xml:lang="ta">[Cutamati]</term> from Sleep (134 lines)</title>
+        <title type="sub">The Canto in which <term xml:lang="ta">[Maṇimēkalā Teyvam]</term> rouses <term xml:lang="ta">[Cutamati]</term> from Sleep (134 lines)</title>
       </titleStmt>
       <publicationStmt>
-        <p />
+        <p/>
       </publicationStmt>
       <sourceDesc>
         <msDesc xml:lang="en">
           <msIdentifier>
           </msIdentifier>
           <msContents>
-            <summary>
-              <p>7.1-14 (14 lines) <hi rend="bold">Action</hi>. <term xml:lang="ta">Maṇimēkalā
-                  Teyvam</term> goes to <term xml:lang="ta">Utayakumaraṉ</term>, who has just passed
-                a sleepless night of love-sickness after seeing <term xml:lang="ta">Maṇimēkalai</term>
-                in the grove (Canto 5). She urges him to give up his pursuit, for the sake of good
-                kingship.</p>
-
-              <p>7.15–40 (26 lines) <hi rend="bold">Action</hi>. <term xml:lang="ta">Maṇimēkalā
-                Teyvam</term> then appears to <term xml:lang="ta">Cutamati</term> and explains that
-                she has magically transported <term xml:lang="ta">Maṇimēkalai</term> to the island
-                of <term xml:lang="ta">Maṇippalavam</term> while <term xml:lang="ta">Cutamati</term>
-                was asleep (end of Canto 6). She explains that <term xml:lang="ta">Maṇimēkalai</term>
-                will learn about her previous births there, before returning to Pukār in disguise,
-                and then revealing herself to Cutamati. She further instructs <term xml:lang="ta">
-                Cutamati</term> to tell <term xml:lang="ta">Mātavi</term> about the prophecy that
-                she, <term xml:lang="ta">Maṇimēkalā Teyvam</term>, had given to <term xml:lang="ta">
-                Kōvalaṉ</term> at the time of their daughter's naming ceremony.</p>
-
-              <p>7.41-63 (23 lines) <hi rend="bold">Extended Description</hi>. The nighttime
-                activities of the people of <term xml:lang="ta">Pukār</term>.</p>
-
-              <p>7.64–86 (23 lines) <hi rend="bold">Extended Description</hi>. The nighttime sounds
-                of <term xml:lang="ta">Pukār</term> as overheard by <term xml:lang="ta">Cutamati</term>
-                as she leaves the pleasure-grove: (1) royal timekeepers telling the hour; (2) the
-                trumpeting of an underfed elephant; (3) <term xml:lang="ta">tuṭi</term> drummers;
-                (4) the songs of drunken artisans; (5) women bathing ritually after childbirth; (6)
-                warriors making prayers at the crossroads to destroy their enemies; (7) the
-                incantation of mantras by magicians to ward off <term xml:lang="ta">pēy</term> from
-                women who have just given birth.</p>
-
-
-              <p>7.87–93 (7 lines) <hi rend="bold">Action.</hi> <term xml:lang="ta">Cutamati</term>
-                goes from the Buddha’s Flower Grove to the <term xml:lang="ta">Cakkaravāḷakkōṭṭam</term>
-                and enters the <term xml:lang="ta" rend="italic">ulaka vaṟavi</term> (‘World
-                Assembly’).</p>
-
-
-              <p>7.94–110 (17 lines) <hi rend="bold">Direct Speech</hi>. An image on a pillar
-                addresses <term xml:lang="ta">
-                  Cutamati</term>, recounting her past birth as <term xml:lang="ta">Vīrai</term>, <term
-                  xml:lang="ta">Maṇimēkalai</term>'s sister; the image, like <term xml:lang="ta">Maṇimēkalā
-                Teyvam</term> earlier in this canto, predicts <term xml:lang="ta">Maṇimēkalai</term>'s
-                return to <term xml:lang="ta">Pukār</term> in seven days with knowledge of her
-                previous birth(s).</p>
-
-
-              <p>7.111–126 (16 lines) <hi rend="bold">Description.</hi> The arrival of the dawn in <term
-                  xml:lang="ta">Pukār</term>.</p>
-
-
-              <p>7.127–134 (8 lines) <hi rend="bold">Direct Speech.</hi> <term xml:lang="ta">Cutamati</term>
-                reports to <term xml:lang="ta">Mātavi</term> the events of the previous night. Both
-                lament.</p>
-
-
-            </summary>
+            
           </msContents>
         </msDesc>
       </sourceDesc>
     </fileDesc>
     <revisionDesc>
-      <change />
+      <change/>
     </revisionDesc>
   </teiHeader>
   <text xml:lang="ta">
@@ -89,7 +32,7 @@
           pleasure-grove and rouses Cutamati from sleep.</p>
       </div>
       <div>
-        <p type="edition" />
+        <p type="edition"/>
         <p type="translation" xml:lang="en">
         </p>
       </div>
@@ -231,50 +174,26 @@
           <l>ṭuṉṉiya turaitta cutamati tāṉeṉ</l>
         </lg>
         <lg xml:lang="en">
-          <l corresp="2ab"> The Goddess Maṇimēkalā</l>
-          <l corresp="1ab, 2c"> set down Maṇimēkalai</l>
-          <l corresp="1cd"> on Maṇipallavam</l>
-          <l corresp="2d"> and left her there. </l>
-          <l corresp="4ab"> Utayakumaraṉ, meanwhile,</l>
-          <l corresp="3"> who had seen Maṇimēkalai in the flower grove,</l>
-          <l corresp="4cd"> was in despair <note place="foot">Lit. ‘[deep-]felt anguish/
-            heartache/despair/misery
-              having reached [him]/ having attained [deep-]felt anguish/ heartache/despair/misery’.
-            ADD refs and note on semantic range of tuyar and other words for sadness/sorrow etc.
-              Link to Buddhist themes. Cf. the use of the word tuyar in Cilapp and caṅkam</note></l>
+<l>          The Goddess Maṇimēkalā </l>
+<l>          set down Maṇimēkalai </l>
+<l>          on Maṇipallavam </l>
+<l>          and left. </l>
+<l>          But the one who had seen Maṇimēkalai in the flower grove</l>
+<l>          Utayakumaraṉ</l>
+<l>          was in deep despair: </l>
+<l>          ‘By the end of the night, I'll have her in the palm of my hand,’ he thought.</l>
+<l>          Though his bed was as soft as the foaming [sea]</l>
+<l>          he was sitting up late and avoiding going to bed</l>
+<l>          when the Goddess appeared before him and said: </l>
+<l>          ‘O royal prince! </l>
+<l>          If the sceptre wavers in its position, the planets will swerve from their course. </l>
+<l>          If the planets swerve from their course, there will be excessive drought.  </l>
+<l>          If there is excessive drought, living beings will cease to be. </l>
+<l>          The king who rules the earth will become unworthy indeed to call all living beings his own.</l>
+<l>          May you give up the harmful/fruitless/senseless path</l>
+<l>          that you have adopted towards the girl who has undertaken a path of penance!’ </l>
+          
 
-          <l corresp="5d"> and thinking to himself:</l>
-          <l corresp="5abc"> ‘By the end of the night, I'll have her in the palm of my hand.’<note
-              place="foot">Lit.
-              ‘she [will be] inside my hand’.</note></l>
-
-          <l corresp="6cd"> He was sitting up, avoiding going to bed<note place="foot">Two options:
-            a) take
-              iruntōṉ as a separate verb (as in Early Old Tamil): lit. ‘being one who sat [up], not
-            going to [his] bed’; b) take iruntōṉ as a modal auxiliary modifying poruntāt': lit.
-            ‘being one who continually avoided going to his bed’ (typical of Middle Old Tamil and
-            later)</note></l>
-
-
-          <l corresp="6ab"> —though his bed was as soft as the foaming [sea]—<note place="foot">FORMULA.
-            Cf. </note>
-          </l>
-
-          <l corresp="7ab"> when the Goddess appeared before him and said: </l>
-
-          <l corresp="7cd"> ‘O royal prince! </l>
-          <l corresp="8"> If the sceptre<note place="foot">i.e. the Cōḻa King's sceptre. FORMULA.
-              Cf. THEME.</note> wavers in its position, the planets will swerve from their course. </l>
-          <l corresp="9"> If the planets swerve from their course, there will be excessive drought. </l>
-          <l corresp="10"> If there is excessive drought, there will be no lasting life.<note
-              place="foot">Or:
-              ‘living beings will cease to be’</note></l>
-          <l corresp="11–12"> The king who rules the earth will become unworthy to call all living
-            beings his own.<note place="foot">(Lit. ‘to call all living beings his life’.)</note></l>
-          <l corresp="14b"> May you give up</l>
-          <l corresp="14a"> the harmful/fruitless/senseless path </l>
-          <l corresp="13"> that you have adopted towards the girl who has undertaken a path of
-            penance!’</l>
           <l> After she had spoken to Utayakumaraṉ </l>
           <l> the Goddess entered the pleasure-garden,</l>
           <l> where Cutamati was sleeping deeply.<note place="foot">Lit. Cutamati who was taking
@@ -317,8 +236,7 @@
             —</l>
           <l> magically spirited away from you<note place="foot">Or take the pronoun in the
             possessive sense, ‘your girl’</note> the girl with shining jewels </l>
-          <l> and set her down on the guileless/innocent/ingenuous isle of Maṇipallavam:<note
-              place="foot">The English
+          <l> and set her down on the guileless/innocent/ingenuous isle of Maṇipallavam:<note place="foot">The English
               ‘any’ translates ōr at the end of line 21: ‘free from any/a single deceit’. The
             enjambement is infelicitous, but less so than taking the ōr as an addendum to taṉṉai.
               The meanings of vañcam/vañcu attested in Caṅkam literature include ‘deceit’,
@@ -369,8 +287,7 @@
             noun māṇ are: ‘greatness; glory; splendour; excellence; dignity’. Meanings of kaḷippu
             include: ‘joyfulness’, ‘intoxication’, ‘noise’, and ‘bustle’. Cf. Tolkāppiyam, Uyiriyal
             349: kampalai cummai kali-y-ē v-aḻuṅkal / eṉṟivai nāṉk’-um arava-p poruḷa kampalai,
-            cummai, kali-y-um aḻuṅkal, ‘these four mean “noise”’. CHECK.</note> in disguise,<note
-              place="foot">Lit. having concealed (oḷittu) [her true] form (uru). The unnatural
+            cummai, kali-y-um aḻuṅkal, ‘these four mean “noise”’. CHECK.</note> in disguise,<note place="foot">Lit. having concealed (oḷittu) [her true] form (uru). The unnatural
             postpositioning of uru appears to be motivated by the etukai in lines 26–27: kaḷippu…
             oḷittu. An alternative split uruv’ eytiṉum is possible, with no change to the meaning.</note>
             she will not hide her [true] nature from you.<note place="foot">Or take tiṟam as a
