@@ -1,0 +1,377 @@
+<?tst sanitized="true"?><?xml-stylesheet type="text/xsl" href="tei-to-html.xsl" ?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <script xmlns="http://www.w3.org/1999/xhtml" src="../lib/js/xslt-polyfill.min.js"></script>
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            
+            
+         <title>&lt;title xml:lang="ta"&gt;Maṇimēkalai&lt;/title&gt;</title><editor role="cataloguer"><persName>Iona Macgregor</persName><orgName>Universität Hamburg</orgName></editor></titleStmt>
+         <publicationStmt>
+            <publisher>Tamilex Project</publisher>
+            <date>2026</date>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <repository>
+                     <orgName>U. V. Swaminatha Iyer Library (UVSL)</orgName>
+                  </repository>
+                  <idno type="shelfmark">C1 UVSL 78</idno>
+                  <idno type="alternate"/>
+               </msIdentifier>
+               <msContents class="#STM">
+                  
+                  
+               <summary>&lt;p&gt;A complete copy of the &lt;title xml:lang="ta"&gt;Maṇimēkalai&lt;/title&gt;.&lt;/p&gt;
+&lt;p&gt;Description by Iona Macgregor based on the digital images available on the Tamil Digital Library (TDL) (June 2026).&lt;/p&gt; 
+&lt;p&gt;Dimensions after the TDL description.&lt;/p&gt;
+&lt;p&gt;The images on the TDL are in the correct order and there are no missing folios or sections.&lt;/p&gt; 
+
+</summary><msItem synch="#U1a #U1b" xml:id="MM" defective="false" class="#kappiyam"><title>Maṇimēkalai Mūlam</title><author>Kūlavāṇikaṉ Cāttaṉār</author><textLang mainLang="tam"/></msItem></msContents>
+               <physDesc>
+                  
+                  
+                  
+                  
+                  
+               <objectDesc form="pothi" rend="manuscript">
+                     <supportDesc material="palm-leaf palmyra">
+                        
+                        
+                        
+                        
+                        
+                     <support>
+                           
+                        <p>TO COMPLETE AFTER VISIT TO UVSL </p></support><extent>
+                           <measure unit="folio" quantity="91">TO COMPLETE AFTER VISIT TO UVSL </measure>
+                           <dimensions type="object" unit="mm">
+                              
+                              
+                           <width quantity="362"/><height quantity="3"/></dimensions>
+                           <dimensions type="leaf" unit="mm">
+                              
+                              
+                           <width quantity="362"/><height quantity="3"/></dimensions>
+                           <dimensions type="written" unit="mm">
+                              
+                              
+                           </dimensions>
+                        </extent><collation><desc xml:id="U1a">&lt;hi rend="bold"&gt;&lt;title xml:lang="ta"&gt;Patikam&lt;/title&gt;: Text.&lt;/hi&gt; 2 folios: foliated [1]-2.</desc><desc xml:id="U1b">&lt;hi rend="bold"&gt;&lt;title xml:lang="ta"&gt;Maṇimēkalai&lt;/title&gt;: Text.&lt;/hi&gt; 91 folios: foliated [1]-91.</desc></collation><condition>Very good state of preservation, though worm-eaten and taped together in some places. </condition><foliation>&lt;p&gt;Tamil foliation in left margin. [1]&lt;hi rend="superscript"&gt;1&lt;/hi&gt;, 2&lt;hi rend="superscript"&gt;1&lt;/hi&gt;, [1]&lt;hi rend="superscript"&gt;2&lt;/hi&gt;,  2&lt;hi rend="superscript"&gt;2&lt;/hi&gt;-91.&lt;/p&gt; 
+
+&lt;p&gt;Note that folition restarts at Canto 1, i.e. the scribe perceived the  &lt;foreign xml:lang="ta"&gt;Patikam&lt;/foreign&gt; (folios [1]&lt;hi rend="superscript"&gt;1&lt;/hi&gt;- 2&lt;hi rend="superscript"&gt;1&lt;/hi&gt;) as a separate codicological unit from the rest of the poem. &lt;/p&gt; 
+
+&lt;p&gt; European page numbers in black on one or both margins 1&lt;hi rend="superscript"&gt;1&lt;/hi&gt;, 2&lt;hi rend="superscript"&gt;1&lt;/hi&gt;, 3 &lt;hi rend="superscript"&gt;1&lt;/hi&gt;, 4&lt;hi rend="superscript"&gt;1&lt;/hi&gt;, 1&lt;hi rend="superscript"&gt;2&lt;/hi&gt;,  2&lt;hi rend="superscript"&gt;2&lt;/hi&gt;, 3&lt;hi rend="superscript"&gt;2&lt;/hi&gt;,  4&lt;hi rend="superscript"&gt;2&lt;/hi&gt;-179 .&lt;/p&gt; </foliation></supportDesc>
+                     <layoutDesc>
+                        
+                     <layout writtenLines="7 9">&lt;p&gt;Occasionally a blank space is left bewteen cantos at the end of a folio.&lt;/p&gt;
+
+&lt;p&gt;TO COMPLETE AFTER VISIT TO UVSL&lt;/p&gt; </layout></layoutDesc>
+                  </objectDesc><handDesc><handNote synch="#U1a #U1b" scope="sole" script="tamil" scriptRef="#tamilPulliNone #tamilPreReform" medium="incised soot"><desc>Transitional script with modern &lt;foreign xml:lang="ta"&gt; ṟa&lt;/foreign&gt; and some double  &lt;foreign xml:lang="ta"&gt; kompu&lt;/foreign&gt;. Densely written in &lt;hi rend="italic"&gt;scriptio continua&lt;/hi&gt;.</desc></handNote></handDesc><additions>
+                  <desc synch="#U1a" corresp="#MM" type="intertitle blessing" subtype="marginal top left">&lt;quote xml:lang="ta" rend="block"&gt;
+   &lt;pb n="1r"/&gt;
+&lt;seg function="blessing"&gt;
+&lt;lb n="1"/&gt; hari Om 
+&lt;lb n="2"/&gt; naṉṟāka&lt;/seg&gt; 
+  &lt;seg function="intertitle"&gt;
+  maṇimēka
+&lt;lb n="3"/&gt; lai patikam&lt;/seg&gt;
+  &lt;/quote&gt;
+</desc><desc synch="#U1b" corresp="#MM" type="intertitle blessing" subtype="marginal middle left">&lt;quote xml:lang="ta" rend="block"&gt;
+   &lt;pb n="1r"/&gt;
+&lt;seg function="blessing"&gt;&lt;lb n="1"/&gt;&lt;term xml:lang="sa"&gt;hariḥ Om&lt;/term&gt;&lt;/seg&gt; 
+  &lt;seg function="blessing"&gt;&lt;lb n="2"/&gt;naṉṟāka&lt;/seg&gt; 
+  &lt;seg function="intertitle"&gt;&lt;lb n="3"/&gt;  mutalāva&lt;lb n="4"/&gt;tu viḻāva&lt;lb n="5"/&gt; ṟai kātai&lt;/seg&gt;
+   &lt;seg function="blessing"&gt;&lt;lb n="6"/&gt;civamayam&lt;/seg&gt; 
+     &lt;seg function="blessing"&gt;&lt;lb n="7"/&gt;kumaraṉē&lt;lb n="8"/&gt;muṉṉiṟaka&lt;/seg&gt; 
+  &lt;/quote&gt;
+</desc></additions><bindingDesc>
+                     <binding>
+                        
+                        <decoNote type="stringhole">
+                           <measure unit="stringhole" quantity="2"/>
+                        </decoNote>
+                    <p>TO COMPLETE AFTER VISIT TO UVSL </p></binding>
+                  </bindingDesc></physDesc>
+               <history>
+                  
+                  
+                  
+               <origin>
+                     <origDate calendar="gregorian"/>
+                     
+                  </origin></history>
+               <additional>
+                  <listBibl>
+                     
+                  </listBibl>
+               </additional>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc><p>XXX</p></encodingDesc>
+      
+   <revisionDesc/></teiHeader>
+   <facsimile>
+   </facsimile>
+<text synch="#U1b" corresp="#MM">
+&lt;body xml:lang="ta"&gt; 
+  &lt;pb n="16r"/&gt;
+
+&lt;div type="chapter" n="7"&gt;
+&lt;head place="margin-left"&gt;
+ēḻāvatu tuyil
+e&lt;supplied reason="lost" agent="worm" cert="high"&gt;ḻu&lt;/supplied&gt;ppiya
+k&lt;supplied reason="lost" agent="worm" cert="high"&gt;ā&lt;/supplied&gt;tai
+&lt;/head&gt;
+
+&lt;lg type="verse" met="aciriyappa"&gt;
+
+&lt;lb n="1"/&gt;
+  &lt;l n="1"&gt;maṇimē kalaitaṉai maṇipal lavattiṭai&lt;/l&gt;
+  &lt;l n="2"&gt;maṇimē kalāteyvam vaittu nīṅki&lt;/l&gt;
+  &lt;l n="3"&gt;maṇimē kalaitaṉai malarppoḻiṟ kaṇṭa&lt;/l&gt;
+  &lt;l n="4"&gt;vutaiya kum 
+
+&lt;lb n="2"/&gt;
+
+ara ṉuṟutuya reytik&lt;/l&gt;  
+  &lt;l n="5"&gt;kaṅkul kaḻiyileṉ kaiyakat tāḷeṉap&lt;/l&gt;  
+  &lt;l n="6"&gt;poṅkumel lamaḷiyiṟ poruntā tiruntōṉ&lt;/l&gt; 
+  &lt;l n="7"&gt;muṉṉa
+
+&lt;lb n="3"/&gt;
+
+rt tōṉṟiya maṉṉavaṉ makaṉē&lt;/l&gt; 
+  &lt;l n="8"&gt;kōṉilai tirintiṭiṟ kōṇilai tiriyuṅ&lt;/l&gt; 
+  &lt;l n="9"&gt;kōṇilai tirintiṭiṉ mārivaṟaṅ kūru&lt;/l&gt; 
+  &lt;l n="10"&gt;mārivaṟa
+
+&lt;lb n="4"/&gt;
+
+ṅ kūriṉ maṉṉuyi rillai&lt;/l&gt;
+  &lt;l n="11"&gt;maṉṉuyi rellā maṇṇāḷ vēntaṉ&lt;/l&gt;
+  &lt;l n="12"&gt;ṟaṉṉuyi reṉṉun takutiyiṉ ṟākum&lt;/l&gt;
+  &lt;l n="13"&gt;tavattiṟam
+
+&lt;lb n="5"/&gt;
+
+pūṇṭō ṭaṉmēl vaitta&lt;/l&gt; 
+  &lt;l n="14"&gt;vavattiṟa moḻikeṉ ṟavaṉvayi ṉuraittapi&lt;/l&gt;
+&lt;l n="15"&gt;ṉuvavaṉam pukuntāṅ kuṟutuyil ko
+
+&lt;lb n="6"/&gt;
+
+ḷḷuñ&lt;/l&gt;
+&lt;l n="16"&gt;cutamati taṉṉait tuyiliṭai nīkki&lt;/l&gt;
+&lt;l n="17"&gt;yintira kōṭaṇai yiṉṉakark kāṇa&lt;/l&gt;
+&lt;l n="18"&gt;vantē ṉañca maṇimē kalaiyā&lt;/l&gt;
+&lt;l n="19"&gt;ṉākicā
+
+&lt;lb n="7"/&gt;
+
+ṉ muṉiva ṉaṟavaḻip paṭūu&lt;/l&gt;
+&lt;l n="20"&gt;mētu mutirnta viḷaṅkoṭik kātali&lt;/l&gt;
+&lt;l n="21"&gt;viñcaiyiṟ koṇarntu viḷaṅkiḻai taṉṉaiyōr&lt;/l&gt;
+&lt;l n="22"&gt;vañ
+
+&lt;lb n="8"/&gt;
+
+camiṉ maṇippal lavattiṭai vaittēṉ&lt;/l&gt;
+&lt;l n="23"&gt;paṇṭaip piṟappum paṇpuṟa vuṇarntīṅ&lt;/l&gt;
+&lt;l n="24"&gt;kiṉṟeḻu nāḷi liṉṉakar maru&lt;subst&gt;&lt;del rend="crossed-out"&gt;e&lt;/del&gt;&lt;add place="below"&gt;ṅ&lt;/add&gt;&lt;/subst&gt;kē&lt;/l&gt;
+
+
+&lt;pb n="16v"/&gt;
+&lt;lb n="1"/&gt;
+&lt;l n="25"&gt;vantu tōṉṟu maṭakkoṭi nallāḷ&lt;/l&gt;
+&lt;l n="26"&gt;kaḷippumāṇ celvak kāvaṟ pērū&lt;/l&gt;
+&lt;l n="27"&gt;roḷitturu veytiṉu muṉṟiṟa moḷiyā&lt;/l&gt;
+&lt;l n="28"&gt;ḷā
+&lt;lb n="2"/&gt;
+&lt;del rend="crossed-out"&gt;ḷ&lt;/del&gt;ṅkava riṉṉakar pukunta vaṉṉā&lt;/l&gt;
+&lt;l n="29"&gt;ḷīṅku nikaḻvaṉa vētup palavuḷa&lt;/l&gt;
+&lt;l n="30"&gt;mātavi taṉakkiyāṉ vanta vaṇṇamu&lt;/l&gt;
+&lt;l n="31"&gt;mētami ṉiṉmaka ḷey
+&lt;lb n="3"/&gt;
+tiya vaṇṇamu&lt;/l&gt;
+&lt;l n="32"&gt;muraiyāy nīyava ḷeṉṟiṟa muṇarun&lt;/l&gt;
+&lt;l n="33"&gt;tiraiyirum pauvat teyvamoṉ ṟuṇṭeṉak&lt;/l&gt;
+&lt;l n="34"&gt;kōvalaṉ kūṟiyi
+&lt;lb n="4"/&gt;
+k koṭi taṉṉaiyeṉ&lt;/l&gt;
+&lt;l n="35"&gt;ṉāmañ ceyta naṉṉā ṇalliruṭ&lt;/l&gt;
+&lt;l n="36"&gt;kāmaṉ kaiyaṟak kaṭunavai yaṟukku&lt;/l&gt;
+&lt;l n="37"&gt;māperun tavakkoṭi 
+&lt;lb n="5"/&gt;
+yīṉṟaṉai yeṉṟē&lt;/l&gt;
+&lt;l n="38"&gt;naṉavē pōlak kaṉavakat turaittē&lt;/l&gt;
+&lt;l n="39"&gt;ṉīṅkiv vaṇṇa māṅkavaṭ kuraiyeṉ&lt;/l&gt;
+&lt;l n="40"&gt;ṟantarat teḻu
+&lt;lb n="6"/&gt;
+t&lt;unclear reason="damage" agent="worm" cert="high"&gt;t&lt;/unclear&gt;āṅ karunteyvam pōyapiṉ&lt;/l&gt;
+&lt;l n="41"&gt;ventuya reytiya cutamati yeḻuntāṅ&lt;/l&gt;
+&lt;l n="42"&gt;kakaṉmaṉai yaraṅkat tāciriyar tammoṭu&lt;/l&gt;
+&lt;lb n="7"/&gt;
+&lt;l n="43"&gt;vakaiteri mākkaṭku vaṭṭaṇai kāṭṭi&lt;/l&gt;
+&lt;l n="44"&gt;yāṭal puṇarkku maraṅkiyaṉ makaḷiriṟ&lt;/l&gt;
+&lt;l n="45"&gt;kūṭiya kuyiluvak karuvikaṇ ṭuyiṉṟu&lt;/l&gt;
+&lt;l n="46"&gt;paṇṇuk
+&lt;lb n="8"/&gt;
+kiḷai payiṟarum paṇṇ&lt;unclear reason="damage" agent="worm" cert="medium"&gt;iyā&lt;/unclear&gt;ḻnta tīntoṭai&lt;/l&gt;
+&lt;l n="47"&gt;koḷaival lāyamō ṭicaikūṭ ṭuṇṭu&lt;/l&gt;
+&lt;l n="48"&gt;vaḷaicēr ceṅkai melvira lutaitta&lt;/l&gt;
+&lt;pb n="17r"/&gt;
+&lt;lb n="1"/&gt;
+&lt;l n="49"&gt;vemmaivey tu&lt;subst&gt;&lt;del rend="crossed-out"&gt;ṟu&lt;/del&gt;&lt;add place="above"&gt;ṟā&lt;/add&gt;&lt;/subst&gt;ā&lt;unclear reason="damage" agent="worm" cert="medium"&gt;tu&lt;/unclear&gt; taṉmaiyiṟ  ṟiripavum&lt;/l&gt;
+&lt;l n="50"&gt;paṇpil kātala parāttamai nōṉā&lt;/l&gt;
+&lt;l n="51"&gt;tuṇkaṇ civantāṅ kolkukoṭi pōṉṟu&lt;/l&gt;
+&lt;lb n="2"/&gt;
+&lt;l n="52"&gt;teruṭṭavun teruḷā tūṭalōṭu tuyilvōr&lt;/l&gt;
+&lt;l n="53"&gt;viraippūm paḷḷi vīḻtuṇai taḻuvavun&lt;/l&gt;
+&lt;l n="54"&gt;taḷarnaṭai yāyamoṭu tāṅkā tōṭi&lt;/l&gt;
+&lt;l n="55"&gt;vi
+&lt;lb n="3"/&gt;
+ḷaiyāṭu ciṟutē rīrttumey varunti&lt;/l&gt;
+&lt;l n="56"&gt;yamaḷit tuñcu maimpa&lt;add place="below" type="correction"&gt;m&lt;/add&gt;ṭait tālik&lt;/l&gt;
+&lt;l n="57"&gt;kuta&lt;subst&gt;&lt;del rend="crossed-out"&gt;X&lt;/del&gt;&lt;add place="below"&gt;lai&lt;/add&gt;&lt;/subst&gt;c cevvāyk kuṟunaṭaip putalvarkkuk&lt;/l&gt;
+&lt;l n="58"&gt;kā&lt;del rend="crossed-out" reason="illegible" quantity="1" unit="character"/&gt;
+&lt;lb n="4"/&gt;
+v&lt;unclear reason="damage" agent="worm" cert="low"&gt;ā&lt;/unclear&gt;p peṇṭir kaṭippakai yeṟintu&lt;/l&gt;
+&lt;l n="59"&gt;tūpaṅ kāṭṭit tūṅkutuyil vatiyavu&lt;/l&gt;
+&lt;l n="60"&gt;miṟaiyuṟai puṟavu niṟainīrp puḷḷuṅ&lt;/l&gt;
+&lt;l n="61"&gt;kā
+&lt;lb n="5"/&gt;
+vuṟai paṟavaiyu nāvu ḷaḻunti&lt;/l&gt;
+&lt;l n="62"&gt;viḻavukkaḷi yaṭaṅki muḻavu&lt;del rend="crossed-out"&gt;k&lt;/del&gt;kaṇ ṭuyiṉṟu&lt;/l&gt;
+&lt;l n="63"&gt;paḻaviṟaṉ mūtūrp pāyalko ṇaṭunāṭ&lt;/l&gt;
+&lt;lb n="6"/&gt;
+&lt;l n="64"&gt;kōmakaṉ kōyiṟ kuṟunīrk kaṉṉalaṉ&lt;/l&gt;
+&lt;l n="65"&gt;yāmaṅ koḷvōr ēttoli yaravamu&lt;/l&gt;
+&lt;l n="66"&gt;muṟai&lt;del rend="crossed-out"&gt;ṇi&lt;/del&gt;yuṇiṉ ṟoṭuṅkiya vuṇṇā vuyakat
+&lt;lb n="7"/&gt;
+tu&lt;/l&gt;
+&lt;l n="67"&gt;niṟaiyaḻi yāṉai neṭuṅkū viḷiyun&lt;/l&gt;
+&lt;l n="68"&gt;tērvaḻaṅku teruvuñ ciṟṟiṭai muṭukkaru&lt;/l&gt;
+&lt;l n="69"&gt;mūrkāp pāḷa reṟituṭi yōtaiyu&lt;/l&gt;
+&lt;l n="70"&gt;muḻaṅku
+&lt;pb n="17v"/&gt;
+&lt;lb n="1"/&gt;
+nīr muṉṟuṟaik kalampuṇar kammiyar&lt;/l&gt;
+&lt;l n="71"&gt;tuḻanta kaṇṇiṉ ṟōppiyuṇ ṭayarntu&lt;/l&gt;
+&lt;l n="72"&gt;paḻañceruk kuṟṟa vaṉantarp pāṇiyu&lt;/l&gt;
+&lt;l n="73"&gt;maravāvā
+&lt;lb n="2"/&gt;
+yk kaṭippakai yaiyavik kaṭippakai&lt;/l&gt;
+&lt;l n="74"&gt;viraviya makaḷi rēntiya tūmattu&lt;unclear reason="damage" agent="worm" cert="medium"&gt;p&lt;/unclear&gt;&lt;/l&gt;
+&lt;l n="75"&gt;putalvarp payanta puḷiṟutī ruyakkat&lt;/l&gt;
+&lt;l n="76"&gt;tāviyaṉ makaḷir ku
+&lt;lb n="3"/&gt;
+ḷanāṭ ṭaravamu&lt;/l&gt;
+&lt;l n="77"&gt;valitta neñci ṉāṭava raṉṟiyum&lt;/l&gt;
+&lt;l n="78"&gt;puvikkaṇat taṉṉār pūta catukkattuk&lt;/l&gt;
+&lt;l n="79"&gt;koṭittēr vēntaṉ koṟṟaṅ ko
+&lt;lb n="4"/&gt;
+ḷkeṉa&lt;/l&gt;
+&lt;l n="80"&gt;viṭikkuraṉ muḻakkat tiṭumpali yōtaiyu&lt;/l&gt;
+&lt;l n="81"&gt;mīṟṟiḷam peṇṭi rāṟṟāp pālakar&lt;/l&gt;
+&lt;l n="82"&gt;kaṭuñcūṉ makaḷir neṭumpu 
+&lt;lb n="5"/&gt;
+ṇuṟṟōr&lt;/l&gt;
+&lt;l n="83"&gt;tantuyar keṭukku mantira mākkaḷ&lt;/l&gt;
+&lt;l n="84"&gt;maṉṟap pēymakaḷ vantukaik keṉa&lt;/l&gt;
+&lt;l n="85"&gt;niṉṟeṟi paliyi ṉeṭuṅkura lō
+&lt;lb n="6"/&gt;
+taiyum&lt;/l&gt;
+&lt;l n="86"&gt;palvē ṟōtaiyum parantoruṅ kicaippak&lt;/l&gt;
+&lt;l n="87"&gt;kēṭṭuḷaṅ kalaṅkip pūṭṭiru ḷaḻuvattu&lt;/l&gt;
+&lt;l n="88"&gt;muruntē riḷanakai nīṅkiya pūmpo
+&lt;lb n="7"/&gt;
+ḻiṟ&lt;/l&gt;
+&lt;l n="89"&gt;ṟirun&lt;unclear reason="damage" agent="worm" cert="high"&gt;teyi&lt;/unclear&gt;ṟ ku&lt;unclear reason="damage" agent="worm" cert="medium"&gt;ṭapāṟ&lt;/unclear&gt;ci&lt;unclear reason="damage" agent="worm" cert="high"&gt;ṟu&lt;/unclear&gt;puḻai pōki&lt;/l&gt;
+&lt;l n="90"&gt;mikkamā teyvam viyanteṭut turaitta&lt;/l&gt;
+&lt;l n="91"&gt;cakkara vāḷak kōṭṭat tāṅkaṭ&lt;/l&gt;
+&lt;l n="92"&gt;palar
+&lt;pb n="18r"/&gt;
+&lt;lb n="1"/&gt;
+pukat tiṟanta pa&lt;unclear reason="damage" agent="worm" cert="high"&gt;ku&lt;/unclear&gt;vāy vā&lt;unclear reason="damage" agent="worm" cert="high"&gt;y&lt;/unclear&gt;i&lt;/l&gt;
+&lt;l n="93"&gt;lulaka vaṟavi yorupuṭai yiruttaluṅ&lt;/l&gt;
+&lt;l n="94"&gt;kantuṭai neṭunilaik kāraṇaṅ kāṭṭiya&lt;/l&gt;
+&lt;l n="95"&gt;vanti leḻuti&lt;unclear reason="damage" agent="worm" cert="high"&gt;ya&lt;/unclear&gt; 
+&lt;lb n="2"/&gt;
+vaṟputap pāvai&lt;/l&gt;
+&lt;l n="96"&gt;maittaṭaṅ kaṇṇāḷ mayaṅkiṉaḷ mayaṅkiṉaḷ veruvat&lt;/l&gt;
+&lt;l n="97"&gt;tippiya muraikkun teyvak kiḷaviyi&lt;/l&gt;
+&lt;l n="98"&gt;ravi vaṉma ṉoru
+&lt;lb n="3"/&gt;
+peru makaḷē&lt;/l&gt;
+&lt;l n="99"&gt;turakat tāṉait tuccayaṉ ṟēvi&lt;/l&gt;
+&lt;l n="100"&gt;tayaṅkiṇark kōtait tārai cāvuṟa&lt;/l&gt;
+&lt;l n="101"&gt;mayaṅkiyala yāṉaimuṉ maṉṉuyir nīt
+&lt;lb n="4"/&gt;
+tōy&lt;/l&gt;
+&lt;l n="102"&gt;kārāḷa caṇpaiyiṟ kavucikaṉ makaṉē&lt;/l&gt;
+&lt;l n="103"&gt;māruta vēkaṉō ṭinnakar pukuntu&lt;/l&gt;
+&lt;l n="104"&gt;tārai tavvai taṉṉoṭu kū
+&lt;lb n="5"/&gt;
+ṭiya&lt;/l&gt;
+&lt;l n="105"&gt;vīrai yākiya&lt;/l&gt;
+&lt;l n="108"&gt;niṉakkiḷai yāḷvaru&lt;/l&gt;
+&lt;l n="109"&gt;mañcaleṉ ṟuraitta vavvurai kēṭṭu&lt;/l&gt;
+&lt;l n="110"&gt;neñcu naṭukkuṟūu nēriḻai 
+&lt;lb n="6"/&gt;
+nallāḷ&lt;/l&gt;
+&lt;l n="111"&gt;kāva lar kaṇṭuyil koḷḷat&lt;/l&gt;
+&lt;l n="112"&gt;tūmeṉ cēkkait tuyilkaṇ viḻippa&lt;/l&gt;
+&lt;l n="113"&gt;valampuric caṅkam vaṟiteḻun tārppap&lt;/l&gt;
+&lt;l n="114"&gt;pulam
+&lt;lb n="7"/&gt;
+puric caṅkam poruḷoṭu muḻaṅkap&lt;/l&gt;
+&lt;l n="115"&gt;pukarmuka vāraṇa neṭuṅkū viḷippap&lt;/l&gt;
+&lt;l n="116"&gt;poṟimayir vāraṇaṅ kuṟuṅkū viḷippap&lt;/l&gt;
+&lt;l n="117"&gt;paṇainilai
+&lt;lb n="8"/&gt;
+p puravi palaveḻun tārntārppak&lt;/l&gt;
+&lt;l n="118"&gt;kaṇnilaip puḷḷum palaveḻun tārppap&lt;/l&gt;
+&lt;l n="119"&gt;pūmpoḻi lārkaip puḷḷoli yārppap&lt;/l&gt;
+&lt;pb n="18v"/&gt;
+&lt;lb n="1"/&gt;
+&lt;l n="120"&gt;pūṅkoṭi yārkaip puḷḷoli ciṟappak&lt;/l&gt;
+&lt;l n="121"&gt;kaṭavuṭ pīṭikaip pūppali kaṭikoḷak&lt;/l&gt;
+&lt;l n="122"&gt;kalampakar pīṭikaip pūppali kaṭikoḷak&lt;/l&gt;
+&lt;lb n="2"/&gt;
+&lt;l n="123"&gt;kuyiluvar kaṭaitoṟum paṇṇiyam paranteḻak&lt;/l&gt;
+&lt;l n="124"&gt;koṭumpōr ka&lt;unclear reason="damage" agent="worm" cert="medium"&gt;ṭ&lt;/unclear&gt;aitoṟum paṇṇiyam paranteḻa&lt;/l&gt;
+&lt;l n="125"&gt;vūrtuyi leṭuppa vuravu
+&lt;lb n="3"/&gt;
+nī ra&lt;unclear reason="damage" agent="worm" cert="medium"&gt;ḻu&lt;/unclear&gt;vattuk&lt;/l&gt;
+&lt;l n="126"&gt;kāriruḷ cīyattuk katiravaṉ muḷaittalum&lt;/l&gt;
+&lt;l n="127"&gt;ēvuṟu maññaiyi ṉiṉaintaṭi varunta&lt;/l&gt;
+&lt;l n="128"&gt;māṉakar vīti maruṅkiṟ pōkiṟap&lt;/l&gt;
+&lt;lb n="4"/&gt;
+&lt;l n="129"&gt;pōkiya kaṅkuliṟ pukuntatai yellā&lt;/l&gt;
+&lt;l n="130"&gt;mātavi taṉakku vaḻuviṉ ṟuraittalu&lt;/l&gt;
+&lt;l n="131"&gt;naṉmaṇi yiḻanta nākam pōṉṟava&lt;/l&gt;
+&lt;l n="132"&gt;ṭaṉ
+&lt;lb n="5"/&gt;
+makaḷ vārāt taṇittuya ruḻappa&lt;/l&gt;
+&lt;l n="133"&gt;viṉṉuyi riḻanta yākkaiyi ṉirunta&lt;/l&gt;
+&lt;l n="134"&gt;naṉṉiya turaitta cutamati tāṉeṉ&lt;/l&gt;
+&lt;/lg&gt;
+
+&lt;closer&gt;
+&lt;p&gt;
+ &lt;g ref="#pcs"/&gt; tuy
+&lt;lb n="6"/&gt;
+il eḻu&lt;del rend="crossed-out"&gt;ti&lt;/del&gt;ppiya kātai muṟṟum &lt;g ref="#pcl"/&gt; 
+&lt;/p&gt;
+&lt;/closer&gt;
+
+&lt;/div&gt;
+  
+  &lt;/body&gt;
+    
+   
+    
+
+</text></TEI>
