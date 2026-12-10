@@ -25,7 +25,11 @@
 &lt;p&gt;Dimensions assessed at the time of examination.&lt;/p&gt;
 &lt;p&gt;Transcription of the body of the text by Iona Macgregor based on the digital images available on Gallica as part of the Tamilex Project (December 2026).&lt;/p&gt;</summary>
                   
-               <msItem synch="#U1" xml:id="T1" defective="false"><title>&lt;term xml:lang="en"&gt;Title Page (additional)&lt;/term&gt;</title><textLang mainLang="tam"/></msItem><msItem synch="#U2" xml:id="T2" defective="false"><title>Maṇimēkalai: Mūlam</title><textLang mainLang="tam"/></msItem></msContents>
+               <msItem synch="#U1" xml:id="T1" defective="false"><title>&lt;term xml:lang="en"&gt;Title Page (additional)&lt;/term&gt;</title><author>NA</author><textLang mainLang="tam"/><filiation><p>NA</p></filiation></msItem><msItem synch="#U2" xml:id="T2" defective="false" class="#kappiyam"><title>Maṇimēkalai: Mūlam</title><author>Maturaik Kūlavāṇikaṉ Cāttaṉār</author><textLang mainLang="tam"/><filiation><p>C1 	Palm-leaf manuscript from the UVSL [78].  
+C2 	Palm-leaf manuscript from the UVSL [95].  
+C3 	Palm-leaf manuscript from the UVSL [166].  
+G1 	Palm-leaf manuscript from the GOML [D119]. 
+</p></filiation></msItem></msContents>
                <physDesc>
                   
                   
@@ -107,7 +111,9 @@
          </sourceDesc>
       </fileDesc>
       
-   <encodingDesc><p>&lt;emph rend="bold"&gt;General&lt;/emph&gt; ― Unmarked length of &lt;foreign&gt;ō&lt;/foreign&gt; and &lt;foreign&gt;ē&lt;/foreign&gt; supplied. Unmarked &lt;foreign&gt;puḷḷi&lt;/foreign&gt; supplied. Conjectural reading (text unclear) between parentheses. Supplied reading (text lost) between square brackets. Alternative readings separated by slash. &lt;emph rend="bold"&gt;In transliteration&lt;/emph&gt; ― Unmarked elided overshort &lt;foreign&gt;u&lt;/foreign&gt; supplied as an apostrophe. Uppercase for initial vowels. Symbols between curly brackets. &lt;emph rend="bold"&gt;Abbreviations&lt;/emph&gt; ― c = column; f = folio; lf = library foliation; lm = left margin; r = recto; rm = right margin; u / U followed by a number = unit (codicological and/or textual); v = verso.              </p></encodingDesc><xenoData type="webannotation"><![CDATA[[]]]></xenoData><revisionDesc>
+   <encodingDesc><p>Transcribed in the same script as the manuscript viz. in Tamil Unicode. 
+
+&lt;emph rend="bold"&gt;General&lt;/emph&gt; ― Unmarked length of &lt;foreign&gt;ō&lt;/foreign&gt; and &lt;foreign&gt;ē&lt;/foreign&gt; supplied. Unmarked &lt;foreign&gt;puḷḷi&lt;/foreign&gt; supplied. Conjectural reading (text unclear) between parentheses. Supplied reading (text lost) between square brackets. Alternative readings separated by slash. &lt;emph rend="bold"&gt;In transliteration&lt;/emph&gt; ― Unmarked elided overshort &lt;foreign&gt;u&lt;/foreign&gt; supplied as an apostrophe. Uppercase for initial vowels. Symbols between curly brackets. &lt;emph rend="bold"&gt;Abbreviations&lt;/emph&gt; ― c = column; f = folio; lf = library foliation; lm = left margin; r = recto; rm = right margin; u / U followed by a number = unit (codicological and/or textual); v = verso.              </p></encodingDesc><xenoData type="webannotation"><![CDATA[[]]]></xenoData><revisionDesc>
          
       <change when="2022-07">Record created and revised by &lt;persName&gt;Emmanuel FRANCIS&lt;/persName&gt;. Version 1, July 2022.</change><change when="2022-11">Revised and enlarged by &lt;persName&gt;Emmanuel FRANCIS&lt;/persName&gt; after examination of the original manuscript. Version 2, November 2022.</change><change when="2026-12">Revised and enlarged by &lt;persName&gt;Iona MACGREGOR&lt;/persName&gt; including the addition of transcriptions of Cantos 0–10. Version 3, December 2026.</change></revisionDesc></teiHeader>
    
