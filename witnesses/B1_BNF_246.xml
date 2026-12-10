@@ -14,15 +14,16 @@
                   <repository>
                      <orgName>Bibliothèque nationale de France. Département des Manuscrits</orgName>
                   </repository>
-                  <idno type="shelfmark">B1_BNF_246</idno>
+                  <idno type="shelfmark">B1 BNF 246</idno>
                   <idno type="alternate"><idno>Tamoul 246</idno><idno>Ariel 46</idno><idno>b/26</idno></idno>
                <idno type="URI">https://archivesetmanuscrits.bnf.fr/ark:/12148/cc1037804</idno><idno type="URI">https://gallica.bnf.fr/ark:/12148/btv1b10463678d</idno><idno type="URI">https://gallica.bnf.fr/ark:/12148/btv1b10091861r</idno><idno type="URI">https://didomena.ehess.fr/concern/data_sets/bg257p75m</idno></msIdentifier>
                <msContents class="#STM">
                   <summary>&lt;p&gt;A complete copy, except for spaces left blank on the pages (probably because the master copy was defective), of the &lt;title xml:lang="ta"&gt;Maṇimēkalai&lt;/title&gt;. Compare &lt;ref target="https://tst-project.github.io/mss/Indien_0195.xml"&gt;BnF Indien 195&lt;/ref&gt;, a copy of the &lt;title xml:lang="ta"&gt;Iṟaiyaṉar Akapporuḷ&lt;/title&gt;, also from the Ariel collection, apparently by the same hand, with spaces left blank too.&lt;/p&gt;
 
-&lt;p&gt;Description by Eva Wilden based on the digital images available on Gallica.&lt;/p&gt;
+&lt;p&gt;Description by Eva Wilden based on the digital images available on Gallica as part of the TST project.&lt;/p&gt;
 &lt;p&gt;Original manuscript examined by Emmanuel Francis (November 2022).&lt;/p&gt;
-&lt;p&gt;Dimensions assessed at the time of examination.&lt;/p&gt;</summary>
+&lt;p&gt;Dimensions assessed at the time of examination.&lt;/p&gt;
+&lt;p&gt;Transcription of the body of the text by Iona Macgregor based on the digital images available on Gallica as part of the Tamilex Project (December 2026).&lt;/p&gt;</summary>
                   
                <msItem synch="#U1" xml:id="T1" defective="false"><title>&lt;term xml:lang="en"&gt;Title Page (additional)&lt;/term&gt;</title><textLang mainLang="tam"/></msItem><msItem synch="#U2" xml:id="T2" defective="false"><title>Maṇimēkalai: Mūlam</title><textLang mainLang="tam"/></msItem></msContents>
                <physDesc>
@@ -31,7 +32,7 @@
                   
                   
                <objectDesc form="pothi" rend="manuscript">
-                     <supportDesc material="palm-leaf">
+                     <supportDesc material="palm-leaf palmyra">
                         
                         
                         
