@@ -1,9 +1,9 @@
-<?tst sanitized="true"?><?xml-stylesheet type="text/xsl" href="tei-to-html.xsl"?><TEI xmlns="http://www.tei-c.org/ns/1.0"><script xmlns="http://www.w3.org/1999/xhtml" src="../lib/js/xslt-polyfill.min.js"></script>
+<?xml-stylesheet type="text/xsl" href="tei-to-html.xsl"?><TEI xmlns="http://www.tei-c.org/ns/1.0"><script xmlns="http://www.w3.org/1999/xhtml" src="../lib/js/xslt-polyfill.min.js"></script>
    <teiHeader>
       <fileDesc>
          <titleStmt>
-            <title>&lt;title xml:lang="ta"&gt;Maṇimēkalai&lt;/title&gt;</title>
-         <editor role="transcriber"><persName>Iona Macgregor</persName><orgName>Universität Hamburg</orgName></editor></titleStmt>
+            <title><title xml:lang="ta">Maṇimēkalai</title> palm-leaf manuscript (B1)</title>
+         <editor role="cataloguer"><persName>Eva Wilden</persName><orgName>Universität Hamburg</orgName></editor><editor role="transcriber"><persName>Iona Macgregor</persName><orgName>Universität Hamburg</orgName></editor></titleStmt>
          <publicationStmt>
             <publisher>Tamilex</publisher>
             <date>2026</date>
@@ -18,18 +18,49 @@
                   <idno type="alternate"><idno>Tamoul 246</idno><idno>Ariel 46</idno><idno>b/26</idno></idno>
                <idno type="URI">https://archivesetmanuscrits.bnf.fr/ark:/12148/cc1037804</idno><idno type="URI">https://gallica.bnf.fr/ark:/12148/btv1b10463678d</idno><idno type="URI">https://gallica.bnf.fr/ark:/12148/btv1b10091861r</idno><idno type="URI">https://didomena.ehess.fr/concern/data_sets/bg257p75m</idno></msIdentifier>
                <msContents class="#STM">
-                  <summary>&lt;p&gt;A complete copy, except for spaces left blank on the pages (probably because the master copy was defective), of the &lt;title xml:lang="ta"&gt;Maṇimēkalai&lt;/title&gt;. Compare &lt;ref target="https://tst-project.github.io/mss/Indien_0195.xml"&gt;BnF Indien 195&lt;/ref&gt;, a copy of the &lt;title xml:lang="ta"&gt;Iṟaiyaṉar Akapporuḷ&lt;/title&gt;, also from the Ariel collection, apparently by the same hand, with spaces left blank too.&lt;/p&gt;
+                  <summary><p>A complete copy, except for spaces left blank on the pages (probably because the master copy was defective), of the <title xml:lang="ta">Maṇimēkalai</title>. Compare <ref target="https://tst-project.github.io/mss/Indien_0195.xml">BnF Indien 195</ref>, a copy of the <title xml:lang="ta">Iṟaiyaṉar Akapporuḷ</title>, also from the Ariel collection, apparently by the same hand, with spaces left blank too.</p>
 
-&lt;p&gt;Description by Eva Wilden based on the digital images available on Gallica as part of the TST project.&lt;/p&gt;
-&lt;p&gt;Original manuscript examined by Emmanuel Francis (November 2022).&lt;/p&gt;
-&lt;p&gt;Dimensions assessed at the time of examination.&lt;/p&gt;
-&lt;p&gt;Transcription of the body of the text by Iona Macgregor based on the digital images available on Gallica as part of the Tamilex Project (December 2026).&lt;/p&gt;</summary>
+<p>Description by Eva Wilden based on the digital images available on Gallica as part of the TST project.</p>
+<p>Original manuscript examined by Emmanuel Francis (November 2022).</p>
+<p>Dimensions assessed at the time of examination.</p>
+<p>Transcription of the body of the text by Iona Macgregor based on the digital images available on Gallica as part of the Tamilex Project (December 2026).</p></summary>
                   
-               <msItem synch="#U1" xml:id="T1" defective="false"><title>&lt;term xml:lang="en"&gt;Title Page (additional)&lt;/term&gt;</title><author>NA</author><textLang mainLang="tam"/><filiation><p>NA</p></filiation></msItem><msItem synch="#U2" xml:id="T2" defective="false" class="#kappiyam"><title>Maṇimēkalai: Mūlam</title><author>Maturaik Kūlavāṇikaṉ Cāttaṉār</author><textLang mainLang="tam"/><filiation><p>C1 	Palm-leaf manuscript from the UVSL [78].  
+               <msItem synch="#U1" xml:id="T1" defective="false"><title xml:lang="ta"><term xml:lang="en">Title Page (additional)</term> of  <title xml:lang="ta">Maṇimēkalai</title> palm-leaf manuscript (B1)</title><author xml:lang="ta">NA</author><textLang mainLang="tam"/><filiation><p>NA</p></filiation></msItem><msItem synch="#U2" xml:id="T2" defective="false"><title xml:lang="ta">Left-marginal chapter intertitles (ordinal number + chapter's name):
+<list>
+<item>(<locus facs="8">f2v</locus>) <term xml:lang="ta">mutalāvatu viḻāvaṟai kātai</term></item>
+<item>(<locus facs="10">f3v</locus>) <term xml:lang="ta">Iraṇṭāvatu Ūralar Uraitta kātai</term></item>
+<item>(<locus facs="12">f4v</locus>) <term xml:lang="ta">mūṉṟāvatu malar vaṉampuku kātai</term></item>
+<item>(<locus facs="17">f7r</locus>) <term xml:lang="ta">nālāvatu paḷikkaṟai pukka kātai</term></item>
+<item>(<locus facs="21">f9r</locus>) <term xml:lang="ta">Aintāvātu maṇimēkalāteyvan tōṉṟiya kātai</term></item>
+<item>(<locus facs="25">f11r</locus>) <term xml:lang="ta">Āṟāvatu cakkaravāḷak kōṭṭam uraitta kātai</term></item>
+<item>(<locus facs="32">f14v</locus>) <term xml:lang="ta">Eḻāvatu tuyileḻuppiya kātai</term></item>
+<item>(<locus facs="36">f16v</locus>) <term xml:lang="ta">Eṭṭāvatu maṇippallavattut tuyaruṟṟa kātai</term></item>
+<item>(<locus facs="38">f17v</locus>) <term xml:lang="ta">Oṉpatāvatu pīṭikai kaṇṭu piṟappuṇarnta kātai</term></item>
+<item>(<locus facs="41">f19r</locus>) <term xml:lang="ta">pattāvatu mantiraṅ koṭutta kātai</term></item>
+<item>(<locus facs="44">f20v</locus>) <term xml:lang="ta">patiṉoṉṟāvatu pāttirampeṟṟa kātai</term></item>
+<item>(<locus facs="48">f22v</locus>) <term xml:lang="ta">paṉireṇṭāvatu Aṟavaṇarttoḻuta kātai</term></item>
+<item>(<locus facs="52">f24v</locus>) <term xml:lang="ta">patiṉmūṉṟāvatu Āpattiraṉ ṟiṟamaṟital kātai</term></item>
+<item>(<locus facs="55">f26r</locus>) <term xml:lang="ta">patiṉālāvatu pāttiramarapu kūṭiya kātai</term></item>
+<item>(<locus facs="59">f28r</locus>) <term xml:lang="ta">patiṉaintāvatu pāttiraṅkoṇṭu piccaipukka kātai</term></item>
+<item>(<locus facs="62">f29v</locus>) <term xml:lang="ta">patiṉāṟāvatu Ātirai piccaiyiṭṭa kātai</term></item>
+<item>(<locus facs="65">f31r</locus>) <term xml:lang="ta">patiṉēḻāvatu Ulakavaṟavi pukka kātai</term></item>
+<item>(<locus facs="69">f33r</locus>) <term xml:lang="ta">patiṉeṭṭāvatu Utaiyakumaraṉ Ampalam pukka kātai</term></item>
+<item>(<locus facs="75">f36r</locus>) <term xml:lang="ta">patiṉoṉpatāvatu ciṟaikōṭṭa maṟakkōṭṭa mākkiya kātai</term></item>
+<item>(<locus facs="81">f39r</locus>) <term xml:lang="ta">Irupattāvatu Utaiyakumaraṉaik kāñcaṉaṉ vāḷāleṟinta kātai</term></item>
+<item>(<locus facs="85">f41r</locus>) <term xml:lang="ta">Irupattoṉṟāvatu kantaṟappāvai varuvaturaitta kātai</term></item>
+<item>(<locus facs="91">f44r</locus>) <term xml:lang="ta">Irupattiraṇṭāvatu ciṟaiceyta kātai</term></item>
+<item>(<locus facs="98">f47v</locus>) <term xml:lang="ta">Irupattumūṉṟāvatu ciṟaiviṭu kātai</term></item>
+<item>(<locus facs="102">f49v</locus>) <term xml:lang="ta">Irupattunālāvatu Āputtiraṉāṭaṭainta kātai</term></item>
+<item>(<locus facs="108">f52v</locus>) <term xml:lang="ta">Irupattaintāvatu Āputtiraṉoṭu maṇipavalamaṭainta kātai</term></item>
+<item>(<locus facs="116">f56v</locus>) <term xml:lang="ta">Irupattāṟāvatu vañcimāṉakar pukka kātai</term></item>
+<item>(<locus facs="119">f58r</locus>) <term xml:lang="ta">Irupattēḻāvatu camaiyakkaṇakkar kantiṟaṅkēṭṭa kātai</term></item>
+<item>(<locus facs="128">f62v</locus>) <term xml:lang="ta">Irupatteṭṭāvatu kaccimānakar pukka kātai</term></item>
+<item>(<locus facs="136">f66v</locus>) <term xml:lang="ta">Irupattoṉpatāvatu tavattiṟampūṇṭu tarumaṅkēṭṭa kātai</term></item>
+<item>(<locus facs="150">f73v</locus>) <term xml:lang="ta">muppattāvatu pavattiṟamaṟukeṉap pāvainēṟṟa kātai</term></item>
+  </list></title><textLang mainLang="tam"/></msItem><msItem synch="#U3" xml:id="T3" defective="false" class="#kappiyam"><title xml:lang="ta"> <title xml:lang="ta">Maṇimēkalai Mūlam: patikam and Cantos 1–30</title>  palm-leaf manuscript (B1)</title><author xml:lang="ta">Maturaik Kūlavāṇikaṉ Cāttaṉār</author><textLang mainLang="tam"/><filiation><p>C1 	Palm-leaf manuscript from the UVSL [78].  
 C2 	Palm-leaf manuscript from the UVSL [95].  
 C3 	Palm-leaf manuscript from the UVSL [166].  
-G1 	Palm-leaf manuscript from the GOML [D119]. 
-</p></filiation></msItem></msContents>
+G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem></msContents>
                <physDesc>
                   
                   
@@ -47,65 +78,65 @@ G1 	Palm-leaf manuscript from the GOML [D119].
                               
                            <width quantity="415"/><height quantity="35"/></dimensions>
                            <note>The leaves are broader in their middle than at their edges. </note>
-                        <dimensions type="object" unit="mm"><width quantity="415"/><height quantity="35"/><depth quantity="65"/></dimensions><dimensions type="written" unit="mm"/></extent><collation><desc xml:id="CoverFront">the &lt;emph rend="bold"&gt;front cover&lt;/emph&gt;. Shelfmark and sticker on recto.</desc><desc xml:id="U1">1 folio = &lt;emph rend="bold"&gt;Title Page (additional)&lt;/emph&gt;. No foliation. Verso blank. Shelfmark on recto.</desc><desc xml:id="U2">77 folios = &lt;emph rend="bold"&gt;&lt;title xml:lang="ta"&gt;Maṇimēkalai&lt;/title&gt;: Text&lt;/emph&gt;. Tamil foliation (left margin) {1}, 2-77.
-</desc><desc xml:id="U3">1 folio = back &lt;emph rend="bold"&gt;guard leaf (additional)&lt;/emph&gt;. No foliation. Blank recto verso.
-</desc><desc xml:id="CoverBack">the &lt;emph rend="bold"&gt;back cover&lt;/emph&gt;.</desc></collation><condition>Excellent state of preservation.</condition><foliation>Tamil foliation {1} + 77 + {1} (U1 + U2 + U3).</foliation></supportDesc>
+                        <dimensions type="object" unit="mm"><width quantity="415"/><height quantity="35"/><depth quantity="65"/></dimensions><dimensions type="written" unit="mm"/></extent><foliation>Tamil foliation {1} + 77 + {1} (U1 + U2 + U3).</foliation><collation><desc xml:id="CoverFront">the <emph rend="bold">front cover</emph>. Shelfmark and sticker on recto.</desc><desc xml:id="U1">1 folio = <emph rend="bold">Title Page (additional)</emph>. No foliation. Verso blank. Shelfmark on recto.</desc><desc xml:id="U2">77 folios = <emph rend="bold"><title xml:lang="ta">Maṇimēkalai</title>: Text</emph>. Tamil foliation (left margin) {1}, 2-77.
+</desc><desc xml:id="U3">1 folio = back <emph rend="bold">guard leaf (additional)</emph>. No foliation. Blank recto verso.
+</desc><desc xml:id="CoverBack">the <emph rend="bold">back cover</emph>.</desc></collation><condition>Excellent state of preservation.</condition></supportDesc>
                      <layoutDesc>
                         
                      <layout writtenLines="8">Verse lines separated by dot.</layout></layoutDesc>
                   </objectDesc><handDesc>
                      
-                  <handNote synch="#U1" scope="minor" script="tamil" scriptRef="#tamilPulliRegular #tamilOE" medium="black incised soot"><desc>Hand #1. &lt;persName role="scribe"&gt;Ariel's title page scribe&lt;/persName&gt;.</desc></handNote><handNote synch="#U2" scope="major" script="tamil" medium="black incised soot"><desc>Hand #2. Transitional script with modern &lt;foreign&gt;ṟa&lt;/foreign&gt; and some double &lt;foreign xml:lang="ta"&gt;kompu&lt;/foreign&gt;s. Densely written.</desc></handNote></handDesc><additions><desc synch="#CoverFront" type="shelfmark" subtype="cover front">BnF shelfmark sticker: &lt;quote&gt;INDIEN 246&lt;/quote&gt; (&lt;locus facs="1"&gt;front cover, recto&lt;/locus&gt;).</desc><desc synch="#CoverFront" type="documenting-note" subtype="cover front">BnF donation sticker &lt;quote&gt;DON N° &lt;space type="vacat"/&gt;&lt;/quote&gt; (&lt;locus facs="1"&gt;front cover, recto&lt;/locus&gt;).</desc><desc synch="#U1" corresp="#T1" type="shelfmark" subtype="left">Shelfmark &lt;quote&gt;b/26&lt;/quote&gt; in black ink  (&lt;locus facs="3"&gt;f[1]r&lt;/locus&gt;).</desc><desc synch="#U1" type="shelfmark" subtype="right">Sticker (Société Asiatique?) with shelfmark &lt;quote&gt;676&lt;/quote&gt; inscribed in black ink (&lt;locus facs="3"&gt;f[1]r&lt;/locus&gt;).</desc><desc synch="#U2" type="intertitle" subtype="marginal left">Left-marginal chapter intertitles (ordinal number + chapter's name):
-&lt;list&gt;
-&lt;item&gt;(&lt;locus facs="8"&gt;f2v&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;mutalāvatu viḻāvaṟai kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="10"&gt;f3v&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;Iraṇṭāvatu Ūralar Uraitta kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="12"&gt;f4v&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;mūṉṟāvatu malar vaṉampuku kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="17"&gt;f7r&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;nālāvatu paḷikkaṟai pukka kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="21"&gt;f9r&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;Aintāvātu maṇimēkalāteyvan tōṉṟiya kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="25"&gt;f11r&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;Āṟāvatu cakkaravāḷak kōṭṭam uraitta kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="32"&gt;f14v&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;Eḻāvatu tuyileḻuppiya kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="36"&gt;f16v&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;Eṭṭāvatu maṇippallavattut tuyaruṟṟa kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="38"&gt;f17v&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;Oṉpatāvatu pīṭikai kaṇṭu piṟappuṇarnta kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="41"&gt;f19r&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;pattāvatu mantiraṅ koṭutta kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="44"&gt;f20v&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;patiṉoṉṟāvatu pāttirampeṟṟa kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="48"&gt;f22v&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;paṉireṇṭāvatu Aṟavaṇarttoḻuta kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="52"&gt;f24v&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;patiṉmūṉṟāvatu Āpattiraṉ ṟiṟamaṟital kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="55"&gt;f26r&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;patiṉālāvatu pāttiramarapu kūṭiya kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="59"&gt;f28r&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;patiṉaintāvatu pāttiraṅkoṇṭu piccaipukka kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="62"&gt;f29v&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;patiṉāṟāvatu Ātirai piccaiyiṭṭa kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="65"&gt;f31r&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;patiṉēḻāvatu Ulakavaṟavi pukka kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="69"&gt;f33r&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;patiṉeṭṭāvatu Utaiyakumaraṉ Ampalam pukka kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="75"&gt;f36r&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;patiṉoṉpatāvatu ciṟaikōṭṭa maṟakkōṭṭa mākkiya kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="81"&gt;f39r&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;Irupattāvatu Utaiyakumaraṉaik kāñcaṉaṉ vāḷāleṟinta kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="85"&gt;f41r&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;Irupattoṉṟāvatu kantaṟappāvai varuvaturaitta kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="91"&gt;f44r&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;Irupattiraṇṭāvatu ciṟaiceyta kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="98"&gt;f47v&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;Irupattumūṉṟāvatu ciṟaiviṭu kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="102"&gt;f49v&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;Irupattunālāvatu Āputtiraṉāṭaṭainta kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="108"&gt;f52v&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;Irupattaintāvatu Āputtiraṉoṭu maṇipavalamaṭainta kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="116"&gt;f56v&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;Irupattāṟāvatu vañcimāṉakar pukka kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="119"&gt;f58r&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;Irupattēḻāvatu camaiyakkaṇakkar kantiṟaṅkēṭṭa kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="128"&gt;f62v&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;Irupatteṭṭāvatu kaccimānakar pukka kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="136"&gt;f66v&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;Irupattoṉpatāvatu tavattiṟampūṇṭu tarumaṅkēṭṭa kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="150"&gt;f73v&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;muppattāvatu pavattiṟamaṟukeṉap pāvainēṟṟa kātai&lt;/term&gt;&lt;/item&gt;
-  &lt;/list&gt;</desc></additions><bindingDesc>
+                  <handNote synch="#U1" scope="minor" script="tamil" scriptRef="#tamilPulliRegular #tamilOE" medium="black incised soot"><desc>Hand #1. <persName role="scribe">Ariel's title page scribe</persName>.</desc></handNote><handNote synch="#U2" scope="major" script="tamil" medium="black incised soot"><desc>Hand #2. Transitional script with modern <foreign>ṟa</foreign> and some double <foreign xml:lang="ta">kompu</foreign>s. Densely written.</desc></handNote></handDesc><additions><desc synch="#CoverFront" type="shelfmark" subtype="cover front">BnF shelfmark sticker: <quote>INDIEN 246</quote> (<locus facs="1">front cover, recto</locus>).</desc><desc synch="#CoverFront" type="documenting-note" subtype="cover front">BnF donation sticker <quote>DON N° <space type="vacat"/></quote> (<locus facs="1">front cover, recto</locus>).</desc><desc synch="#U1" type="shelfmark" subtype="left">Shelfmark <quote>b/26</quote> in black ink  (<locus facs="3">f[1]r</locus>).</desc><desc synch="#U1" type="shelfmark" subtype="right">Sticker (Société Asiatique?) with shelfmark <quote>676</quote> inscribed in black ink (<locus facs="3">f[1]r</locus>).</desc><desc synch="#U2" corresp="#T2" type="intertitle" subtype="marginal left">Left-marginal chapter intertitles (ordinal number + chapter's name):
+<list>
+<item>(<locus facs="8">f2v</locus>) <term xml:lang="ta">mutalāvatu viḻāvaṟai kātai</term></item>
+<item>(<locus facs="10">f3v</locus>) <term xml:lang="ta">Iraṇṭāvatu Ūralar Uraitta kātai</term></item>
+<item>(<locus facs="12">f4v</locus>) <term xml:lang="ta">mūṉṟāvatu malar vaṉampuku kātai</term></item>
+<item>(<locus facs="17">f7r</locus>) <term xml:lang="ta">nālāvatu paḷikkaṟai pukka kātai</term></item>
+<item>(<locus facs="21">f9r</locus>) <term xml:lang="ta">Aintāvātu maṇimēkalāteyvan tōṉṟiya kātai</term></item>
+<item>(<locus facs="25">f11r</locus>) <term xml:lang="ta">Āṟāvatu cakkaravāḷak kōṭṭam uraitta kātai</term></item>
+<item>(<locus facs="32">f14v</locus>) <term xml:lang="ta">Eḻāvatu tuyileḻuppiya kātai</term></item>
+<item>(<locus facs="36">f16v</locus>) <term xml:lang="ta">Eṭṭāvatu maṇippallavattut tuyaruṟṟa kātai</term></item>
+<item>(<locus facs="38">f17v</locus>) <term xml:lang="ta">Oṉpatāvatu pīṭikai kaṇṭu piṟappuṇarnta kātai</term></item>
+<item>(<locus facs="41">f19r</locus>) <term xml:lang="ta">pattāvatu mantiraṅ koṭutta kātai</term></item>
+<item>(<locus facs="44">f20v</locus>) <term xml:lang="ta">patiṉoṉṟāvatu pāttirampeṟṟa kātai</term></item>
+<item>(<locus facs="48">f22v</locus>) <term xml:lang="ta">paṉireṇṭāvatu Aṟavaṇarttoḻuta kātai</term></item>
+<item>(<locus facs="52">f24v</locus>) <term xml:lang="ta">patiṉmūṉṟāvatu Āpattiraṉ ṟiṟamaṟital kātai</term></item>
+<item>(<locus facs="55">f26r</locus>) <term xml:lang="ta">patiṉālāvatu pāttiramarapu kūṭiya kātai</term></item>
+<item>(<locus facs="59">f28r</locus>) <term xml:lang="ta">patiṉaintāvatu pāttiraṅkoṇṭu piccaipukka kātai</term></item>
+<item>(<locus facs="62">f29v</locus>) <term xml:lang="ta">patiṉāṟāvatu Ātirai piccaiyiṭṭa kātai</term></item>
+<item>(<locus facs="65">f31r</locus>) <term xml:lang="ta">patiṉēḻāvatu Ulakavaṟavi pukka kātai</term></item>
+<item>(<locus facs="69">f33r</locus>) <term xml:lang="ta">patiṉeṭṭāvatu Utaiyakumaraṉ Ampalam pukka kātai</term></item>
+<item>(<locus facs="75">f36r</locus>) <term xml:lang="ta">patiṉoṉpatāvatu ciṟaikōṭṭa maṟakkōṭṭa mākkiya kātai</term></item>
+<item>(<locus facs="81">f39r</locus>) <term xml:lang="ta">Irupattāvatu Utaiyakumaraṉaik kāñcaṉaṉ vāḷāleṟinta kātai</term></item>
+<item>(<locus facs="85">f41r</locus>) <term xml:lang="ta">Irupattoṉṟāvatu kantaṟappāvai varuvaturaitta kātai</term></item>
+<item>(<locus facs="91">f44r</locus>) <term xml:lang="ta">Irupattiraṇṭāvatu ciṟaiceyta kātai</term></item>
+<item>(<locus facs="98">f47v</locus>) <term xml:lang="ta">Irupattumūṉṟāvatu ciṟaiviṭu kātai</term></item>
+<item>(<locus facs="102">f49v</locus>) <term xml:lang="ta">Irupattunālāvatu Āputtiraṉāṭaṭainta kātai</term></item>
+<item>(<locus facs="108">f52v</locus>) <term xml:lang="ta">Irupattaintāvatu Āputtiraṉoṭu maṇipavalamaṭainta kātai</term></item>
+<item>(<locus facs="116">f56v</locus>) <term xml:lang="ta">Irupattāṟāvatu vañcimāṉakar pukka kātai</term></item>
+<item>(<locus facs="119">f58r</locus>) <term xml:lang="ta">Irupattēḻāvatu camaiyakkaṇakkar kantiṟaṅkēṭṭa kātai</term></item>
+<item>(<locus facs="128">f62v</locus>) <term xml:lang="ta">Irupatteṭṭāvatu kaccimānakar pukka kātai</term></item>
+<item>(<locus facs="136">f66v</locus>) <term xml:lang="ta">Irupattoṉpatāvatu tavattiṟampūṇṭu tarumaṅkēṭṭa kātai</term></item>
+<item>(<locus facs="150">f73v</locus>) <term xml:lang="ta">muppattāvatu pavattiṟamaṟukeṉap pāvainēṟṟa kātai</term></item>
+  </list></desc></additions><bindingDesc>
                      <binding>
-                        <p>&lt;material cert="medium"&gt;Pinewood&lt;/material&gt; covers apparently fabricated in the BnF.</p>
+                        <p><material cert="medium">Pinewood</material> covers apparently fabricated in the BnF.</p>
                      <decoNote type="stringhole"><measure unit="stringhole" quantity="2"/></decoNote></binding>
                   </bindingDesc></physDesc>
                <history>
                   
                   
                <origin>
-                     <origDate calendar="gregorian" notAfter="1854">Dated to circa 1848 by Vinson (1866-) and to 1848 by Cabaton (1912), on unstated grounds (presumably palaeographical and material analysis arguments). Not after 1854, since part of the collection of &lt;persName role="collector" key="Ariel, Édouard"&gt;Édouard Ariel&lt;/persName&gt; (1818-1854), bequeathed in 1855 to the Société Asiatique, Paris (Rosny 1868).</origDate>
+                     <origDate calendar="gregorian" notAfter="1854">Dated to circa 1848 by Vinson (1866-) and to 1848 by Cabaton (1912), on unstated grounds (presumably palaeographical and material analysis arguments). Not after 1854, since part of the collection of <persName role="collector" key="Ariel, Édouard">Édouard Ariel</persName> (1818-1854), bequeathed in 1855 to the Société Asiatique, Paris (Rosny 1868).</origDate>
                      <origPlace>South India, Tamil Nadu.</origPlace>
-                  </origin><provenance><p>Owned by &lt;persName role="collector" key="Ariel, Édouard"&gt;Édouard Ariel&lt;/persName&gt; (1818-1854). Bequeathed by Édouard Ariel to Société Asiatique (Rosny 1868, p. 177). </p></provenance><acquisition>
-                     <p>Received, August 1st, 1866, from the Société Asiatique. —  See BnF, Département des Manuscrits, Inventaire 7 = dons : manuscrits et imprimés documentaires, 1848-1895, n° 1 à 3306: &lt;ref target="https://gallica.bnf.fr/ark:/12148/btv1b104635317/f78"&gt;no. 1192&lt;/ref&gt;.</p>
+                  </origin><provenance><p>Owned by <persName role="collector" key="Ariel, Édouard">Édouard Ariel</persName> (1818-1854). Bequeathed by Édouard Ariel to Société Asiatique (Rosny 1868, p. 177). </p></provenance><acquisition>
+                     <p>Received, August 1st, 1866, from the Société Asiatique. —  See BnF, Département des Manuscrits, Inventaire 7 = dons : manuscrits et imprimés documentaires, 1848-1895, n° 1 à 3306: <ref target="https://gallica.bnf.fr/ark:/12148/btv1b104635317/f78">no. 1192</ref>.</p>
                   </acquisition></history>
                <additional>
                   <listBibl>
                      
                      
-                  <bibl>Maṇimēkalai. 1965&lt;hi rend="superscript"&gt;6&lt;/hi&gt;. &lt;title xml:lang="ta"&gt;Cīttalai Cāttaṉār aruḷicceyta Maṇimēkalai mūlamum arumpatavuraiyum&lt;/title&gt;. Edited by &lt;term xml:lang="ta"&gt;U. Vē. Cāminātaiyar. Kapīr Accukkūṭṭam: Ceṉṉai&lt;/term&gt;. [1898&lt;hi rend="superscript"&gt;1&lt;/hi&gt;, 1921&lt;hi rend="superscript"&gt;2&lt;/hi&gt;, 1931&lt;hi rend="superscript"&gt;3&lt;/hi&gt;, 1949&lt;hi rend="superscript"&gt;4&lt;/hi&gt;, 1956&lt;hi rend="superscript"&gt;5&lt;/hi&gt;]</bibl><bibl>Cabaton, Antoine. 1912. &lt;title&gt;Catalogue sommaire des manuscrits indiens, indo-chinois et malayo-polynésiens&lt;/title&gt;. Bibliothèque nationale. Département des manuscrits. Paris: E. Leroux. — See &lt;ref target="http://gallica.bnf.fr/ark:/12148/btv1b10329763p/f56"&gt;p. 38, no. 246&lt;/ref&gt;.</bibl><bibl>Chevillard, Jean-Luc. 2019-12-25. &lt;title type="article"&gt;A first academic collaboration between Tamil India and France: the case of BnF “Indien 246”, and the exchange of letters between Julien Vinson and U. Vē. Cāminātaiyar&lt;/title&gt;. Blogpost. &lt;ref target="https://tst.hypotheses.org/556"&gt;https://tst.hypotheses.org/556&lt;/ref&gt;.</bibl><bibl>Rosny, Léon de. 1868. &lt;title type="article"&gt;La bibliothèque tamoule de M. Ariel, de Pondichéry&lt;/title&gt;. In &lt;title&gt;Variétés orientales&lt;/title&gt;, 177‒224. Paris: Maisonneuve. </bibl><bibl>Vinson, Julien &amp;amp; Feer, Léon &amp;amp; s.n. 1866-. &lt;title&gt; Catalogue des manuscrits tamoul et télinga&lt;/title&gt;. Manuscript, BnF Indien 577. — See &lt;ref target="https://gallica.bnf.fr/ark:/12148/btv1b105375868/f131"&gt;f. 58r, no. &lt;del&gt;230&lt;/del&gt; 246&lt;/ref&gt;. </bibl></listBibl>
+                  <bibl>Maṇimēkalai. 1965<hi rend="superscript">6</hi>. <title xml:lang="ta">Cīttalai Cāttaṉār aruḷicceyta Maṇimēkalai mūlamum arumpatavuraiyum</title>. Edited by <term xml:lang="ta">U. Vē. Cāminātaiyar. Kapīr Accukkūṭṭam: Ceṉṉai</term>. [1898<hi rend="superscript">1</hi>, 1921<hi rend="superscript">2</hi>, 1931<hi rend="superscript">3</hi>, 1949<hi rend="superscript">4</hi>, 1956<hi rend="superscript">5</hi>]</bibl><bibl>Cabaton, Antoine. 1912. <title>Catalogue sommaire des manuscrits indiens, indo-chinois et malayo-polynésiens</title>. Bibliothèque nationale. Département des manuscrits. Paris: E. Leroux. — See <ref target="http://gallica.bnf.fr/ark:/12148/btv1b10329763p/f56">p. 38, no. 246</ref>.</bibl><bibl>Chevillard, Jean-Luc. 2019-12-25. <title type="article">A first academic collaboration between Tamil India and France: the case of BnF “Indien 246”, and the exchange of letters between Julien Vinson and U. Vē. Cāminātaiyar</title>. Blogpost. <ref target="https://tst.hypotheses.org/556">https://tst.hypotheses.org/556</ref>.</bibl><bibl>Rosny, Léon de. 1868. <title type="article">La bibliothèque tamoule de M. Ariel, de Pondichéry</title>. In <title>Variétés orientales</title>, 177‒224. Paris: Maisonneuve. </bibl><bibl>Vinson, Julien &amp; Feer, Léon &amp; s.n. 1866-. <title> Catalogue des manuscrits tamoul et télinga</title>. Manuscript, BnF Indien 577. — See <ref target="https://gallica.bnf.fr/ark:/12148/btv1b105375868/f131">f. 58r, no. <del>230</del> 246</ref>. </bibl></listBibl>
                </additional>
             </msDesc>
          </sourceDesc>
@@ -113,50 +144,50 @@ G1 	Palm-leaf manuscript from the GOML [D119].
       
    <encodingDesc><p>Transcribed in the same script as the manuscript viz. in Tamil Unicode. 
 
-&lt;emph rend="bold"&gt;General&lt;/emph&gt; ― Unmarked length of &lt;foreign&gt;ō&lt;/foreign&gt; and &lt;foreign&gt;ē&lt;/foreign&gt; supplied. Unmarked &lt;foreign&gt;puḷḷi&lt;/foreign&gt; supplied. Conjectural reading (text unclear) between parentheses. Supplied reading (text lost) between square brackets. Alternative readings separated by slash. &lt;emph rend="bold"&gt;In transliteration&lt;/emph&gt; ― Unmarked elided overshort &lt;foreign&gt;u&lt;/foreign&gt; supplied as an apostrophe. Uppercase for initial vowels. Symbols between curly brackets. &lt;emph rend="bold"&gt;Abbreviations&lt;/emph&gt; ― c = column; f = folio; lf = library foliation; lm = left margin; r = recto; rm = right margin; u / U followed by a number = unit (codicological and/or textual); v = verso.              </p></encodingDesc><xenoData type="webannotation"><![CDATA[[]]]></xenoData><revisionDesc>
+<emph rend="bold">General</emph> ― Unmarked length of <foreign>ō</foreign> and <foreign>ē</foreign> supplied. Unmarked <foreign>puḷḷi</foreign> supplied. Conjectural reading (text unclear) between parentheses. Supplied reading (text lost) between square brackets. Alternative readings separated by slash. <emph rend="bold">In transliteration</emph> ― Unmarked elided overshort <foreign>u</foreign> supplied as an apostrophe. Uppercase for initial vowels. Symbols between curly brackets. <emph rend="bold">Abbreviations</emph> ― c = column; f = folio; lf = library foliation; lm = left margin; r = recto; rm = right margin; u / U followed by a number = unit (codicological and/or textual); v = verso.              </p></encodingDesc><xenoData type="webannotation"><![CDATA[[]]]></xenoData><revisionDesc>
          
-      <change when="2022-07">Record created and revised by &lt;persName&gt;Emmanuel FRANCIS&lt;/persName&gt;. Version 1, July 2022.</change><change when="2022-11">Revised and enlarged by &lt;persName&gt;Emmanuel FRANCIS&lt;/persName&gt; after examination of the original manuscript. Version 2, November 2022.</change><change when="2026-12">Revised and enlarged by &lt;persName&gt;Iona MACGREGOR&lt;/persName&gt; including the addition of transcriptions of Cantos 0–10. Version 3, December 2026.</change></revisionDesc></teiHeader>
+      <change when="2022-07">Record created and revised by <persName>Emmanuel FRANCIS</persName>. Version 1, July 2022.</change><change when="2022-11">Revised and enlarged by <persName>Emmanuel FRANCIS</persName> after examination of the original manuscript. Version 2, November 2022.</change><change when="2026-12">Revised and enlarged by <persName>Iona MACGREGOR</persName> including the addition of transcriptions of Cantos 0–10. Version 3, December 2026.</change></revisionDesc></teiHeader>
    
-<facsimile><graphic url="https://gallica.bnf.fr/iiif/ark:/12148/btv1b10463678d/manifest.json"/></facsimile><text synch="#U1" corresp="#T1">&lt;body&gt;
-  &lt;ab&gt;
+<facsimile><graphic url="https://gallica.bnf.fr/iiif/ark:/12148/btv1b10463678d/manifest.json"/></facsimile><text synch="#U1" corresp="#T1" xml:lang="ta"><body>
+  <ab>
     
-  &lt;pb facs="3" n="[1]r"/&gt;
+  <pb facs="3" n="[1]r"/>
   
-  &lt;fw place="left-margin"&gt;&lt;seg function="blessing"&gt;
-  &lt;lb n="1"/&gt;veṟṟi vē
-  &lt;lb n="2" break="no"/&gt;l uṟṟatuṇai&lt;/seg&gt;&lt;/fw&gt;
+  <fw place="left-margin"><seg function="blessing">
+  <lb n="1"/>veṟṟi vē
+  <lb n="2" break="no"/>l uṟṟatuṇai</seg></fw>
   
-   &lt;seg function="title"&gt;&lt;cb n="1"/&gt;
-       &lt;lb n="1"/&gt;Iḵtu
+   <seg function="title"><cb n="1"/>
+       <lb n="1"/>Iḵtu
 
-     &lt;cb n="2"/&gt;
-  &lt;lb n="1"/&gt;maṇimēkalai
-  &lt;lb n="2"/&gt;mūlam&lt;/seg&gt;
+     <cb n="2"/>
+  <lb n="1"/>maṇimēkalai
+  <lb n="2"/>mūlam</seg>
     
-      &lt;pb facs="4" n="[1]v"/&gt;&lt;app&gt;&lt;note xml:lang="en"&gt;blank page&lt;/note&gt;&lt;/app&gt;
+      <pb facs="4" n="[1]v"/><app><note xml:lang="en">blank page</note></app>
 
-&lt;/ab&gt;
-&lt;/body&gt;</text><text synch="#U2" corresp="#T2">&lt;body&gt;
-  &lt;ab&gt;
-  &lt;pb facs="5" n="1r"/&gt;
+</ab>
+</body></text><text synch="#U2" corresp="#T2" xml:lang="ta"><body>
+  <ab>
+  <pb facs="5" n="1r"/>
   
-     &lt;fw place="left-margin"&gt;
-    &lt;seg function="blessing"&gt;
-  &lt;lb n="1"/&gt;&lt;term xml:lang="sa"&gt;hari Om&lt;/term&gt;
-       &lt;lb n="2"/&gt;naṉṟāka
-       &lt;lb n="3"/&gt;maṇimēkalai&lt;/seg&gt;
-  &lt;seg function="intertitle"&gt;&lt;lb n="4"/&gt;patikam ~&lt;/seg&gt;
-    &lt;/fw&gt;
+     <fw place="left-margin">
+    <seg function="blessing">
+  <lb n="1"/><term xml:lang="sa">hari Om</term>
+       <lb n="2"/>naṉṟāka
+       <lb n="3"/>maṇimēkalai</seg>
+  <seg function="intertitle"><lb n="4"/>patikam ~</seg>
+    </fw>
   
-  &lt;seg function="incipit"&gt;
-  &lt;lg&gt;&lt;l&gt;&lt;lb n="1"/&gt;Iḷaṅkatir ñāyi ṟeḷḷun tōṉṟal&lt;/l&gt;
-&lt;l&gt;viḷaṅkoḷi mēṉi viricaṭai yāṭṭi&lt;/l&gt;&lt;/lg&gt;&lt;/seg&gt; &lt;gap reason="ellipsis"/&gt;
+  <seg function="incipit">
+  <lg><l><lb n="1"/>Iḷaṅkatir ñāyi ṟeḷḷun tōṉṟal</l>
+<l>viḷaṅkoḷi mēṉi viricaṭai yāṭṭi</l></lg></seg> <gap reason="ellipsis"/>
  
   
-  &lt;pb facs="158" n="77v"/&gt;
-  &lt;lb n="1-5"/&gt;&lt;gap reason="ellipsis"/&gt;
-  &lt;lb n="6"/&gt;&lt;gap reason="ellipsis"/&gt; &lt;seg function="explicit"&gt;&lt;lg&gt;&lt;l&gt;pavattiṟa maṟukeṉap pāvainōṟ ṟaṉaḷeṉ =&lt;/l&gt;&lt;/lg&gt;&lt;/seg&gt; &lt;seg function="colophon"&gt;&lt;seg function="completion-statement"&gt;pavattiṟa maṟukeṉap pāvainōṟṟa kātai muṟṟum = =&lt;/seg&gt; &lt;seg function="completion-statement"&gt;maṇimēkalai muṟṟiyatu &lt;g ref="#end_of_text"/&gt;&lt;/seg&gt; &lt;seg function="blessing"&gt;Ācāriyaṉ
-    &lt;lb n="7"/&gt;tiruvaṭikaḷē caraṇam &lt;g ref="#end_of_text"/&gt; &lt;g ref="#pcs"/&gt; &lt;g ref="#pcs"/&gt;&lt;/seg&gt;&lt;/seg&gt;
+  <pb facs="158" n="77v"/>
+  <lb n="1-5"/><gap reason="ellipsis"/>
+  <lb n="6"/><gap reason="ellipsis"/> <seg function="explicit"><lg><l>pavattiṟa maṟukeṉap pāvainōṟ ṟaṉaḷeṉ =</l></lg></seg> <seg function="colophon"><seg function="completion-statement">pavattiṟa maṟukeṉap pāvainōṟṟa kātai muṟṟum = =</seg> <seg function="completion-statement">maṇimēkalai muṟṟiyatu <g ref="#end_of_text"/></seg> <seg function="blessing">Ācāriyaṉ
+    <lb n="7"/>tiruvaṭikaḷē caraṇam <g ref="#end_of_text"/> <g ref="#pcs"/> <g ref="#pcs"/></seg></seg>
                   
-&lt;/ab&gt;
-&lt;/body&gt;</text></TEI>
+</ab>
+</body></text></TEI>
