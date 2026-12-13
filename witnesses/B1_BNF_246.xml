@@ -25,10 +25,13 @@
 <p>Dimensions assessed at the time of examination.</p>
 <p>Transcription of the body of the text by Iona Macgregor based on the digital images available on Gallica as part of the Tamilex Project (December 2026).</p></summary>
                   
-               <msItem synch="#U1" xml:id="T1" defective="false"><title xml:lang="ta"><term xml:lang="en">Title Page (additional)</term> of  <title xml:lang="ta">Maṇimēkalai</title> palm-leaf manuscript (B1)</title><author xml:lang="ta">NA</author><textLang mainLang="tam"/><filiation><p>C1 	Palm-leaf manuscript from the UVSL [78].  
+               <msItem synch="#U1" xml:id="T1" defective="false"><title xml:lang="ta"><seg xml:lang="en">Title Page (additional) of </seg><title xml:lang="ta">Maṇimēkalai</title><seg xml:lang="en"> palm-leaf manuscript (B1)</seg>
+</title><author xml:lang="ta"><seg xml:lang="en">NA</seg></author><textLang mainLang="tam"/><filiation><p>C1 	Palm-leaf manuscript from the UVSL [78].  
 C2 	Palm-leaf manuscript from the UVSL [95].  
 C3 	Palm-leaf manuscript from the UVSL [166].  
-G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem><msItem synch="#U2" xml:id="T2" defective="false" class="#kappiyam"><title xml:lang="ta"> <title xml:lang="ta">Maṇimēkalai Mūlam: patikam and Cantos 1–30</title>  palm-leaf manuscript (B1)</title><author xml:lang="ta">Maturaik Kūlavāṇikaṉ Cāttaṉār</author><textLang mainLang="tam"/><filiation><p>C1 	Palm-leaf manuscript from the UVSL [78].  
+G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem><msItem synch="#U2" xml:id="T2" defective="false" class="#kappiyam"><title xml:lang="ta"><title xml:lang="ta">Maṇimēkalai Mūlam</title><seg xml:lang="en">: </seg><term xml:lang="ta">patikam</term><seg xml:lang="en"> and Cantos 1–30, palm-leaf manuscript (B1)</seg>
+
+</title><author xml:lang="ta">Maturaik Kūlavāṇikaṉ Cāttaṉār</author><textLang mainLang="tam"/><filiation><p>C1 	Palm-leaf manuscript from the UVSL [78].  
 C2 	Palm-leaf manuscript from the UVSL [95].  
 C3 	Palm-leaf manuscript from the UVSL [166].  
 G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem></msContents>
@@ -138,12 +141,12 @@ G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem></msCont
       <pb facs="4" n="[1]v"/><app><note xml:lang="en">blank page</note></app>
 
 </ab>
-</body></text><text synch="#U2" corresp="#T2" xml:lang="ta"><body>
+</body></text><text synch="#U2" corresp="#T2" xml:lang="ta"><body xml:lang="ta-Taml">
   	<ab>
      <pb facs="5" n="1r"/>
      <fw place="left-margin">
     <seg function="blessing">
-  <lb n="1"/><term xml:lang="sa">ஹரி ஓம்</term>
+  <lb n="1"/><term xml:lang="sa">hari om</term>
        <lb n="2"/>நன்றாக
        <lb n="3"/>மணிமேகலை</seg>   
   <seg function="intertitle" n="0"><lb n="4"/>பதிகம்~</seg>
