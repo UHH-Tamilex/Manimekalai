@@ -141,7 +141,7 @@ G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem></msCont
       <pb facs="4" n="[1]v"/><app><note xml:lang="en">blank page</note></app>
 
 </ab>
-</body></text><text synch="#U2" corresp="#T2" xml:lang="ta"><body xml:lang="ta-Taml">
+</body></text><text synch="#U2" corresp="#T2" xml:lang="ta-Taml"><body xml:lang="ta-Taml">
   	<ab>
      <pb facs="5" n="1r"/>
      <fw place="left-margin">
@@ -156,7 +156,7 @@ G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem></msCont
   <seg function="incipit">
   <lg>
     <l n="1"><lb n="1"/>இளங்கதிர் ஞாயி றெள்ளுந் தோன்றல்</l>
-<l n="2">விளங்கொளி மேனி விரிசடை யாட்டி</l></lg></seg> <gap reason="ellipsis"/>
+<l n="2">விளங்கொளி மேனி விரிசடை யாட்டி</l></lg></seg> 
   
   
  </lg>  
@@ -493,8 +493,8 @@ G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem></msCont
 
   <pb facs="158" n="77v"/>
   <lb n="1-5"/><gap reason="ellipsis"/>
-  <lb n="6"/><gap reason="ellipsis"/> <seg function="explicit"><lg><l>pavattiṟa maṟukeṉap pāvainōṟ ṟaṉaḷeṉ =</l></lg></seg> <seg function="colophon"><seg function="completion-statement">pavattiṟa maṟukeṉap pāvainōṟṟa kātai muṟṟum = =</seg> <seg function="completion-statement">maṇimēkalai muṟṟiyatu <g ref="#end_of_text"/></seg> <seg function="blessing">Ācāriyaṉ
-    <lb n="7"/>tiruvaṭikaḷē caraṇam <g ref="#end_of_text"/> <g ref="#pcs"/> <g ref="#pcs"/></seg></seg>
+  <lb n="6"/><gap reason="ellipsis"/> <seg function="explicit"><lg><l>பவத்திற மறுகெனப் பாவைநோற் றனளென் =</l></lg></seg> <seg function="colophon"><seg function="completion-statement">பவத்திற மறுகெனப் பாவைநோற்ற காதை முற்றும்= =</seg> <seg function="completion-statement">மணிமேகலை முற்றியது <g ref="#end_of_text"/></seg> <seg function="blessing">ஆசாரியன்
+    <lb n="7"/>திருவடிகளே சரணம் <g ref="#end_of_text"/> <g ref="#pcs"/> <g ref="#pcs"/></seg></seg>
                   
 </ab>
 </body></text></TEI>
