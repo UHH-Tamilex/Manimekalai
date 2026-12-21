@@ -142,8 +142,8 @@ G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem></msCont
 
 &lt;/ab&gt;
 &lt;/body&gt;</text><text synch="#U2" corresp="#T2">&lt;body xml:lang="ta-Taml"&gt;
-  	&lt;ab&gt;
      &lt;pb facs="5" n="1r"/&gt;
+  
      &lt;fw place="left-margin"&gt;
     &lt;seg function="blessing"&gt;
   &lt;lb n="1"/&gt;&lt;term xml:lang="sa"&gt;hari om&lt;/term&gt;
@@ -159,93 +159,139 @@ G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem></msCont
 &lt;l n="1"&gt;&lt;lb n="1"/&gt;இளங்கதிர் ஞாயி றெள்ளுந் தோன்றல்&lt;/l&gt;
 &lt;l n="2"&gt;விளங்கொளி மேனி விரிசடை யாட்டி&lt;/l&gt;&lt;/seg&gt; 
   
-  
-
-    
  		&lt;/lg&gt; 
  	&lt;/lg&gt; 
  &lt;/lg&gt;  
       
 &lt;pb facs="8" n="2v"/&gt;
 &lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle" n="1"&gt;&lt;lb n="1"/&gt;முதலாவது விழாவறை காதை&lt;/seg&gt;
+    &lt;seg xml:id="MM1-title" function="intertitle" n="1"&gt;முதலாவது விழாவறை காதை&lt;/seg&gt;
 &lt;/fw&gt;
-      
- &lt;lg xml:id="MM1"&gt;
+  
+ &lt;lg type="canto" xml:id="MM1"&gt;
+   &lt;lg type="section" xml:id="MM1.1–31"&gt;
+  		  &lt;lg type="subsection" xml:id="MM1.1–8"&gt;  
     &lt;l n="1"&gt;...&lt;/l&gt;
     &lt;l n="2"&gt;...&lt;/l&gt;
-&lt;/lg&gt;   
+&lt;/lg&gt;  
+&lt;/lg&gt; 
+ &lt;/lg&gt;  
 
 
 &lt;pb facs="10" n="3v"/&gt;
 &lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;&lt;lb n="…"/&gt;இரண்டாவது ஊரலர் உரைத்த காதை&lt;/seg&gt;
+    &lt;seg xml:id="MM2-title" function="intertitle" n="2"&gt;இரண்டாவது ஊரலர் உரைத்த காதை&lt;/seg&gt;
 &lt;/fw&gt;
 
-&lt;lg xml:id="MM2"&gt;
+&lt;lg type="canto" xml:id="MM2"&gt;
+  &lt;lg type="section" xml:id="MM2.1–31"&gt;
+  		  &lt;lg type="subsection" xml:id="MM2.1–8"&gt;  
     &lt;l n="1"&gt;...&lt;/l&gt;
     &lt;l n="2"&gt;...&lt;/l&gt;
-&lt;/lg&gt;
+&lt;/lg&gt;  
+&lt;/lg&gt; 
+ &lt;/lg&gt;
 
 
 &lt;pb facs="12" n="4v"/&gt;
 &lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;&lt;lb n="…"/&gt;மூன்றாவது மலர் வனம்புகு காதை&lt;/seg&gt;
+    &lt;seg xml:id="MM3-title" function="intertitle" n="3"&gt;மூன்றாவது மலர் வனம்புகு காதை&lt;/seg&gt;
 &lt;/fw&gt;
 
-&lt;lg xml:id="MM3"&gt;
+&lt;lg type="canto" xml:id="MM3"&gt;
+   &lt;lg type="section" xml:id="MM3.1–31"&gt;
+  		  &lt;lg type="subsection" xml:id="MM3.1–8"&gt;  
     &lt;l n="1"&gt;...&lt;/l&gt;
     &lt;l n="2"&gt;...&lt;/l&gt;
 &lt;/lg&gt;
-
+&lt;/lg&gt;
+ &lt;/lg&gt;
 
 &lt;pb facs="17" n="7r"/&gt;
 &lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;&lt;lb n="…"/&gt;நாலாவது பளிக்கறை புக்க காதை&lt;/seg&gt;
+    &lt;seg xml:id="MM4-title" function="intertitle"&gt;நாலாவது பளிக்கறை புக்க காதை&lt;/seg&gt;
 &lt;/fw&gt;
 
-&lt;lg xml:id="MM4"&gt;
+&lt;lg type="canto" xml:id="MM4"&gt;
+   &lt;lg type="section" xml:id="MM4.1–31"&gt;
+  		  &lt;lg type="subsection" xml:id="MM4.1–8"&gt;
     &lt;l n="1"&gt;...&lt;/l&gt;
     &lt;l n="2"&gt;...&lt;/l&gt;
 &lt;/lg&gt;
-
+&lt;/lg&gt;
+ &lt;/lg&gt;
 
 &lt;pb facs="21" n="9r"/&gt;
 &lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;&lt;lb n="…"/&gt;ஐந்தாவாது மணிமேகலாதெய்வன் தோன்றிய காதை&lt;/seg&gt;
+    &lt;seg xml:id="MM5-title" function="intertitle"&gt;ஐந்தாவாது மணிமேகலாதெய்வன் தோன்றிய காதை&lt;/seg&gt;
 &lt;/fw&gt;
 
-&lt;lg xml:id="MM5"&gt;
+&lt;lg type="canto" xml:id="MM5"&gt;
+  &lt;lg type="section" xml:id="MM5.1–31"&gt;
+  		  &lt;lg type="subsection" xml:id="MM5.1–8"&gt;
     &lt;l n="1"&gt;...&lt;/l&gt;
     &lt;l n="2"&gt;...&lt;/l&gt;
 &lt;/lg&gt;
-
+&lt;/lg&gt;
+  &lt;/lg&gt;
 
 &lt;pb facs="25" n="11r"/&gt;
 &lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;&lt;lb n="…"/&gt;ஆறாவது சக்கரவாளக் கோட்டம் உரைத்த காதை&lt;/seg&gt;
+    &lt;seg xml:id="MM6-title" function="intertitle"&gt;ஆறாவது சக்கரவாளக் கோட்டம் உரைத்த காதை&lt;/seg&gt;
 &lt;/fw&gt;
 
-&lt;lg xml:id="MM6"&gt;
+&lt;lg type="canto" xml:id="MM6"&gt;
+  &lt;lg type="section" xml:id="MM6.1–31"&gt;
+  		  &lt;lg type="subsection" xml:id="MM6.1–8"&gt;
     &lt;l n="1"&gt;...&lt;/l&gt;
     &lt;l n="2"&gt;...&lt;/l&gt;
 &lt;/lg&gt;
-
+&lt;/lg&gt;
+  &lt;/lg&gt;
 
 &lt;pb facs="32" n="14v"/&gt;
 &lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;&lt;lb n="…"/&gt;ஏழாவது துயிலெழுப்பிய காதை&lt;/seg&gt;
+    &lt;seg xml:id="MM7-title" function="intertitle"&gt;ஏழாவது துயிலெழுப்பிய காதை&lt;/seg&gt;
 &lt;/fw&gt;
 
-&lt;lg xml:id="MM7"&gt;
-    &lt;l n="1"&gt;...&lt;/l&gt;
-    &lt;l n="2"&gt;...&lt;/l&gt;
+&lt;lg type="canto" xml:id="MM7"&gt;
+  &lt;lg type="section" xml:id="MM7.1–14ab"&gt;
+    &lt;lb n="7"/&gt;
+&lt;l n="1"&gt;மணிமே கலைதனை மணிபல் லவத்திடை&lt;/l&gt;
+&lt;l n="2"&gt;மணிமே கலாதெய்வம் வைத்து நீங்கி&lt;/l&gt;
+&lt;l n="3"&gt;மணிமே கலைதனை மலர்ப்பொழிற் கண்ட&lt;/l&gt;
+&lt;l n="4"&gt;வுதைய&lt;lb n="8" break="no"/&gt;குமர னுறுதுய ரெய்திக்&lt;/l&gt;
+&lt;l n="5"&gt;கங்குல் கழியிலென் கையகத் தாளெனப்&lt;/l&gt;
+&lt;l n="6"&gt;பொங்குமெல் லமளியிற் பொருந்தா திருந்தோன்&lt;/l&gt;
+&lt;l n="7"&gt;முன்னர்த் தோன்&lt;pb facs="33" n="15r" break="no"/&gt;&lt;lb n="1"/&gt;றிய மன்னவன் மகனே&lt;/l&gt;
+&lt;l n="8"&gt;கோநிலை திரிந்திடிற் கோணிலை திரியுங்&lt;/l&gt;
+&lt;l n="9"&gt;கோணிலை திரிந்திடின் மாரிவறங் கூரு&lt;/l&gt;
+&lt;l n="10"&gt;மாரிவறங் கூரின் மன்னுயி ரில்லை&lt;/l&gt;
+&lt;l n="11"&gt;மன்னுயி ரெ&lt;lb n="2" break="no"/&gt;&lt;gap reason="lost" unit="character" quantity="7"/&gt;ள் வேந்தன்&lt;/l&gt;
+
+  
+    &lt;l n="14" part="I"&gt;வவத்திற மொழிகென்&lt;/l&gt;
 &lt;/lg&gt;
+    
+&lt;lg type="section" xml:id="MM7.14cd-40"&gt;
+    &lt;l n="14" part="F"&gt;றவன்வயி னுரைத்தபி&lt;/l&gt;
+    &lt;!-- Lines 15–40 --&gt;
+&lt;/lg&gt;
+&lt;lg type="subsection" xml:id="MM7.14cd-22"&gt;
+            ...
+        &lt;/lg&gt;
+        &lt;lg type="subsection" xml:id="MM7.23-32"&gt;
+            ...
+        &lt;/lg&gt;
+        &lt;lg type="subsection" xml:id="MM7.33-40"&gt;
+            ...
+        &lt;/lg&gt;
+    &lt;/lg&gt;
 
 
 &lt;pb facs="36" n="16v"/&gt;
 &lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;&lt;lb n="…"/&gt;எட்டாவது மணிப்பல்லவத்துத் துயருற்ற காதை&lt;/seg&gt;
+    &lt;seg function="intertitle"&gt;எட்டாவது மணிப்பல்லவத்துத் துயருற்ற காதை&lt;/seg&gt;
 &lt;/fw&gt;
 
 &lt;lg xml:id="MM8"&gt;
@@ -256,7 +302,7 @@ G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem></msCont
 
 &lt;pb facs="38" n="17v"/&gt;
 &lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;&lt;lb n="…"/&gt;ஒன்பதாவது பீடிகை கண்டு பிறப்புணர்ந்த காதை&lt;/seg&gt;
+    &lt;seg function="intertitle"&gt;ஒன்பதாவது பீடிகை கண்டு பிறப்புணர்ந்த காதை&lt;/seg&gt;
 &lt;/fw&gt;
 
 &lt;lg xml:id="MM9"&gt;
@@ -267,7 +313,7 @@ G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem></msCont
 
 &lt;pb facs="41" n="19r"/&gt;
 &lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;&lt;lb n="…"/&gt;பத்தாவது மந்திரங் கொடுத்த காதை&lt;/seg&gt;
+    &lt;seg function="intertitle"&gt;பத்தாவது மந்திரங் கொடுத்த காதை&lt;/seg&gt;
 &lt;/fw&gt;
 
 &lt;lg xml:id="MM10"&gt;
@@ -278,7 +324,7 @@ G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem></msCont
 
 &lt;pb facs="44" n="20v"/&gt;
 &lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;&lt;lb n="…"/&gt;பதினொன்றாவது பாத்திரம்பெற்ற காதை&lt;/seg&gt;
+    &lt;seg function="intertitle"&gt;பதினொன்றாவது பாத்திரம்பெற்ற காதை&lt;/seg&gt;
 &lt;/fw&gt;
 
 &lt;lg xml:id="MM11"&gt;
@@ -289,7 +335,7 @@ G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem></msCont
 
 &lt;pb facs="48" n="22v"/&gt;
 &lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;&lt;lb n="…"/&gt;பனிரெண்டாவது அறவணர்த்தொழுத காதை&lt;/seg&gt;
+    &lt;seg function="intertitle"&gt;பனிரெண்டாவது அறவணர்த்தொழுத காதை&lt;/seg&gt;
 &lt;/fw&gt;
 
 &lt;lg xml:id="MM12"&gt;
@@ -300,7 +346,7 @@ G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem></msCont
 
 &lt;pb facs="52" n="24v"/&gt;
 &lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;&lt;lb n="…"/&gt;பதின்மூன்றாவது ஆபத்திரன் றிறமறிதல் காதை&lt;/seg&gt;
+    &lt;seg function="intertitle"&gt;பதின்மூன்றாவது ஆபத்திரன் றிறமறிதல் காதை&lt;/seg&gt;
 &lt;/fw&gt;
 
 &lt;lg xml:id="MM13"&gt;
@@ -311,7 +357,7 @@ G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem></msCont
 
 &lt;pb facs="55" n="26r"/&gt;
 &lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;&lt;lb n="…"/&gt;பதினாலாவது பாத்திரமரபு கூடிய காதை&lt;/seg&gt;
+    &lt;seg function="intertitle"&gt;பதினாலாவது பாத்திரமரபு கூடிய காதை&lt;/seg&gt;
 &lt;/fw&gt;
 
 &lt;lg xml:id="MM14"&gt;
@@ -322,7 +368,7 @@ G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem></msCont
 
 &lt;pb facs="59" n="28r"/&gt;
 &lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;&lt;lb n="…"/&gt;பதினைந்தாவது பாத்திரங்கொண்டு பிச்சைபுக்க காதை&lt;/seg&gt;
+    &lt;seg function="intertitle"&gt;பதினைந்தாவது பாத்திரங்கொண்டு பிச்சைபுக்க காதை&lt;/seg&gt;
 &lt;/fw&gt;
 
 &lt;lg xml:id="MM15"&gt;
@@ -333,7 +379,7 @@ G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem></msCont
 
 &lt;pb facs="62" n="29v"/&gt;
 &lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;&lt;lb n="…"/&gt;பதினாறாவது ஆதிரை பிச்சையிட்ட காதை&lt;/seg&gt;
+    &lt;seg function="intertitle"&gt;பதினாறாவது ஆதிரை பிச்சையிட்ட காதை&lt;/seg&gt;
 &lt;/fw&gt;
 
 &lt;lg xml:id="MM16"&gt;
@@ -344,7 +390,7 @@ G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem></msCont
 
 &lt;pb facs="65" n="31r"/&gt;
 &lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;&lt;lb n="…"/&gt;பதினேழாவது உலகவறவி புக்க காதை&lt;/seg&gt;
+    &lt;seg function="intertitle"&gt;பதினேழாவது உலகவறவி புக்க காதை&lt;/seg&gt;
 &lt;/fw&gt;
 
 &lt;lg xml:id="MM17"&gt;
@@ -355,7 +401,7 @@ G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem></msCont
 
 &lt;pb facs="69" n="33r"/&gt;
 &lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;&lt;lb n="…"/&gt;பதினெட்டாவது உதையகுமரன் அம்பலம் புக்க காதை&lt;/seg&gt;
+    &lt;seg function="intertitle"&gt;பதினெட்டாவது உதையகுமரன் அம்பலம் புக்க காதை&lt;/seg&gt;
 &lt;/fw&gt;
 
 &lt;lg xml:id="MM18"&gt;
@@ -366,7 +412,7 @@ G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem></msCont
 
 &lt;pb facs="75" n="36r"/&gt;
 &lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;&lt;lb n="…"/&gt;பதினொன்பதாவது சிறைகோட்ட மறக்கோட்ட மாக்கிய காதை&lt;/seg&gt;
+    &lt;seg function="intertitle"&gt;பதினொன்பதாவது சிறைகோட்ட மறக்கோட்ட மாக்கிய காதை&lt;/seg&gt;
 &lt;/fw&gt;
 
 &lt;lg xml:id="MM19"&gt;
@@ -377,7 +423,7 @@ G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem></msCont
 
 &lt;pb facs="81" n="39r"/&gt;
 &lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;&lt;lb n="…"/&gt;இருபத்தாவது உதையகுமரனைக் காஞ்சனன் வாளாலெறிந்த காதை&lt;/seg&gt;
+    &lt;seg function="intertitle"&gt;இருபத்தாவது உதையகுமரனைக் காஞ்சனன் வாளாலெறிந்த காதை&lt;/seg&gt;
 &lt;/fw&gt;
 
 &lt;lg xml:id="MM20"&gt;
@@ -388,7 +434,7 @@ G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem></msCont
 
 &lt;pb facs="85" n="41r"/&gt;
 &lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;&lt;lb n="…"/&gt;இருபத்தொன்றாவது கந்தற்பாவை வருவதுரைத்த காதை&lt;/seg&gt;
+    &lt;seg function="intertitle"&gt;இருபத்தொன்றாவது கந்தற்பாவை வருவதுரைத்த காதை&lt;/seg&gt;
 &lt;/fw&gt;
 
 &lt;lg xml:id="MM21"&gt;
@@ -399,7 +445,7 @@ G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem></msCont
 
 &lt;pb facs="91" n="44r"/&gt;
 &lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;&lt;lb n="…"/&gt;இருபத்திரண்டாவது சிறைசெய்த காதை&lt;/seg&gt;
+    &lt;seg function="intertitle"&gt;இருபத்திரண்டாவது சிறைசெய்த காதை&lt;/seg&gt;
 &lt;/fw&gt;
 
 &lt;lg xml:id="MM22"&gt;
@@ -410,7 +456,7 @@ G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem></msCont
 
 &lt;pb facs="98" n="47v"/&gt;
 &lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;&lt;lb n="…"/&gt;இருபத்துமூன்றாவது சிறைவிடு காதை&lt;/seg&gt;
+    &lt;seg function="intertitle"&gt;இருபத்துமூன்றாவது சிறைவிடு காதை&lt;/seg&gt;
 &lt;/fw&gt;
 
 &lt;lg xml:id="MM23"&gt;
@@ -421,7 +467,7 @@ G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem></msCont
 
 &lt;pb facs="102" n="49v"/&gt;
 &lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;&lt;lb n="…"/&gt;இருபத்துநாலாவது ஆபுத்திரனாடடைந்த காதை&lt;/seg&gt;
+    &lt;seg function="intertitle"&gt;இருபத்துநாலாவது ஆபுத்திரனாடடைந்த காதை&lt;/seg&gt;
 &lt;/fw&gt;
 
 &lt;lg xml:id="MM24"&gt;
@@ -432,7 +478,7 @@ G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem></msCont
 
 &lt;pb facs="108" n="52v"/&gt;
 &lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;&lt;lb n="…"/&gt;இருபத்தைந்தாவது ஆபுத்திரனொடு மணிபவலமடைந்த காதை&lt;/seg&gt;
+    &lt;seg function="intertitle"&gt;இருபத்தைந்தாவது ஆபுத்திரனொடு மணிபவலமடைந்த காதை&lt;/seg&gt;
 &lt;/fw&gt;
 
 &lt;lg xml:id="MM25"&gt;
@@ -443,7 +489,7 @@ G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem></msCont
 
 &lt;pb facs="116" n="56v"/&gt;
 &lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;&lt;lb n="…"/&gt;இருபத்தாறாவது வஞ்சிமாநகர் புக்க காதை&lt;/seg&gt;
+    &lt;seg function="intertitle"&gt;இருபத்தாறாவது வஞ்சிமாநகர் புக்க காதை&lt;/seg&gt;
 &lt;/fw&gt;
 
 &lt;lg xml:id="MM26"&gt;
@@ -454,7 +500,7 @@ G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem></msCont
 
 &lt;pb facs="119" n="58r"/&gt;
 &lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;&lt;lb n="…"/&gt;இருபத்தேழாவது சமையக்கணக்கர் கந்திறங்கேட்ட காதை&lt;/seg&gt;
+    &lt;seg function="intertitle"&gt;இருபத்தேழாவது சமையக்கணக்கர் கந்திறங்கேட்ட காதை&lt;/seg&gt;
 &lt;/fw&gt;
 
 &lt;lg xml:id="MM27"&gt;
@@ -465,7 +511,7 @@ G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem></msCont
 
 &lt;pb facs="128" n="62v"/&gt;
 &lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;&lt;lb n="…"/&gt;இருபத்தெட்டாவது கச்சிமாநகர் புக்க காதை&lt;/seg&gt;
+    &lt;seg function="intertitle"&gt;இருபத்தெட்டாவது கச்சிமாநகர் புக்க காதை&lt;/seg&gt;
 &lt;/fw&gt;
 
 &lt;lg xml:id="MM28"&gt;
@@ -476,7 +522,7 @@ G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem></msCont
 
 &lt;pb facs="136" n="66v"/&gt;
 &lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;&lt;lb n="…"/&gt;இருபத்தொன்பதாவது தவத்திறம்பூண்டு தருமங்கேட்ட காதை&lt;/seg&gt;
+    &lt;seg function="intertitle"&gt;இருபத்தொன்பதாவது தவத்திறம்பூண்டு தருமங்கேட்ட காதை&lt;/seg&gt;
 &lt;/fw&gt;
 
 &lt;lg xml:id="MM29"&gt;
@@ -487,7 +533,7 @@ G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem></msCont
 
 &lt;pb facs="150" n="73v"/&gt;
 &lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;&lt;lb n="…"/&gt;முப்பத்தாவது பவத்திறமறுகெனப் பாவைநேற்ற காதை&lt;/seg&gt;
+    &lt;seg function="intertitle"&gt;முப்பத்தாவது பவத்திறமறுகெனப் பாவைநேற்ற காதை&lt;/seg&gt;
 &lt;/fw&gt;
 
 &lt;lg xml:id="MM30"&gt;
@@ -500,5 +546,5 @@ G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem></msCont
   &lt;lb n="1-5"/&gt;&lt;gap reason="ellipsis"/&gt;
   &lt;lb n="6"/&gt;&lt;gap reason="ellipsis"/&gt; &lt;seg function="explicit"&gt;&lt;lg&gt;&lt;l&gt;பவத்திற மறுகெனப் பாவைநோற் றனளென் =&lt;/l&gt;&lt;/lg&gt;&lt;/seg&gt; &lt;seg function="colophon"&gt;&lt;seg function="completion-statement"&gt;பவத்திற மறுகெனப் பாவைநோற்ற காதை முற்றும்= =&lt;/seg&gt; &lt;seg function="completion-statement"&gt;மணிமேகலை முற்றியது &lt;g ref="#end_of_text"/&gt;&lt;/seg&gt; &lt;seg function="blessing"&gt;ஆசாரியன்
     &lt;lb n="7"/&gt;திருவடிகளே சரணம் &lt;g ref="#end_of_text"/&gt; &lt;g ref="#pcs"/&gt; &lt;g ref="#pcs"/&gt;&lt;/seg&gt;&lt;/seg&gt;              
-&lt;/ab&gt;
+
 &lt;/body&gt;</text></TEI>
