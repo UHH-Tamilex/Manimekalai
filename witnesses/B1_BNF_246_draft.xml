@@ -1,8 +1,8 @@
-<?tst sanitized="true"?><?xml-stylesheet type="text/xsl" href="tei-to-html.xsl"?><TEI xmlns="http://www.tei-c.org/ns/1.0"><script xmlns="http://www.w3.org/1999/xhtml" src="../lib/js/xslt-polyfill.min.js"></script>
+<?xml-stylesheet type="text/xsl" href="tei-to-html.xsl"?><TEI xmlns="http://www.tei-c.org/ns/1.0"><script xmlns="http://www.w3.org/1999/xhtml" src="../lib/js/xslt-polyfill.min.js"></script>
    <teiHeader>
       <fileDesc>
          <titleStmt>
-            <title>&lt;title xml:lang="ta"&gt;Maṇimēkalai&lt;/title&gt; palm-leaf manuscript (B1)</title>
+            <title><title xml:lang="ta">Maṇimēkalai</title> palm-leaf manuscript (B1)</title>
          <editor role="cataloguer"><persName>Eva Wilden</persName><orgName>Universität Hamburg</orgName></editor><editor role="transcriber"><persName>Iona Macgregor</persName><orgName>Universität Hamburg</orgName></editor></titleStmt>
          <publicationStmt>
             <publisher>Tamilex</publisher>
@@ -18,24 +18,24 @@
                   <idno type="alternate"><idno>Tamoul 246</idno><idno>Ariel 46</idno><idno>b/26</idno></idno>
                <idno type="URI">https://archivesetmanuscrits.bnf.fr/ark:/12148/cc1037804</idno><idno type="URI">https://gallica.bnf.fr/ark:/12148/btv1b10463678d</idno><idno type="URI">https://gallica.bnf.fr/ark:/12148/btv1b10091861r</idno><idno type="URI">https://didomena.ehess.fr/concern/data_sets/bg257p75m</idno></msIdentifier>
                <msContents class="#STM">
-                  <summary>&lt;p&gt;A complete copy, except for spaces left blank on the pages (probably because the master copy was defective), of the &lt;title xml:lang="ta"&gt;Maṇimēkalai&lt;/title&gt;. Compare &lt;ref target="https://tst-project.github.io/mss/Indien_0195.xml"&gt;BnF Indien 195&lt;/ref&gt;, a copy of the &lt;title xml:lang="ta"&gt;Iṟaiyaṉar Akapporuḷ&lt;/title&gt;, also from the Ariel collection, apparently by the same hand, with spaces left blank too.&lt;/p&gt;
+                  <summary><p>A complete copy, except for spaces left blank on the pages (probably because the master copy was defective), of the <title xml:lang="ta">Maṇimēkalai</title>. Compare <ref target="https://tst-project.github.io/mss/Indien_0195.xml">BnF Indien 195</ref>, a copy of the <title xml:lang="ta">Iṟaiyaṉar Akapporuḷ</title>, also from the Ariel collection, apparently by the same hand, with spaces left blank too.</p>
 
-&lt;p&gt;Description by Eva Wilden based on the digital images available on Gallica as part of the TST project.&lt;/p&gt;
-&lt;p&gt;Original manuscript examined by Emmanuel Francis (November 2022).&lt;/p&gt;
-&lt;p&gt;Dimensions assessed at the time of examination.&lt;/p&gt;
-&lt;p&gt;Transcription of the body of the text by Iona Macgregor based on the digital images available on Gallica as part of the Tamilex Project (December 2026).&lt;/p&gt;</summary>
+<p>Description by Eva Wilden based on the digital images available on Gallica as part of the TST project.</p>
+<p>Original manuscript examined by Emmanuel Francis (November 2022).</p>
+<p>Dimensions assessed at the time of examination.</p>
+<p>Transcription of the body of the text by Iona Macgregor based on the digital images available on Gallica as part of the Tamilex Project (December 2026).</p></summary>
                   
-               <msItem synch="#U1" xml:id="T1" defective="false"><title>&lt;seg xml:lang="en"&gt;Title Page (additional) of &lt;/seg&gt;&lt;title xml:lang="ta"&gt;Maṇimēkalai&lt;/title&gt;&lt;seg xml:lang="en"&gt; palm-leaf manuscript (B1)&lt;/seg&gt;
-</title><author>&lt;seg xml:lang="en"&gt;NA&lt;/seg&gt;</author><textLang mainLang="tam"/><filiation><p>C1 	Palm-leaf manuscript from the UVSL [78].  
+               <msItem synch="#U1" xml:id="T1" defective="false"><title xml:lang="ta"><seg xml:lang="en">Title Page (additional) of </seg><title xml:lang="ta">Maṇimēkalai</title><seg xml:lang="en"> palm-leaf manuscript (B1)</seg>
+</title><author xml:lang="ta"><seg xml:lang="en">NA</seg></author><textLang mainLang="tam"/><filiation><p>C1 	Palm-leaf manuscript from the UVSL [78].  
 C2 	Palm-leaf manuscript from the UVSL [95].  
 C3 	Palm-leaf manuscript from the UVSL [166].  
-G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem><msItem synch="#U2" xml:id="T2" defective="false" class="#kappiyam"><title>&lt;title xml:lang="ta"&gt;Maṇimēkalai Mūlam: patikam&lt;/title&gt;&lt;seg xml:lang="en"&gt;(palm-leaf manuscript B1)&lt;/seg&gt;
+G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem><msItem synch="#U2" xml:id="T2" defective="false" class="#kappiyam"><title xml:lang="ta"><title xml:lang="ta">Maṇimēkalai Mūlam: patikam</title><seg xml:lang="en">(palm-leaf manuscript B1)</seg>
 
-</title><author>Maturaik Kūlavāṇikaṉ Cāttaṉār</author><textLang mainLang="tam"/><filiation><p>C1 	Palm-leaf manuscript from the UVSL [78].  
+</title><author xml:lang="ta">Maturaik Kūlavāṇikaṉ Cāttaṉār</author><textLang mainLang="tam"/><filiation><p>C1 	Palm-leaf manuscript from the UVSL [78].  
 C2 	Palm-leaf manuscript from the UVSL [95].  
 C3 	Palm-leaf manuscript from the UVSL [166].  
-G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem><msItem synch="#U2" xml:id="T3" defective="false" class="#kappiyam"><title>&lt;title xml:lang="ta"&gt;Maṇimēkalai Mūlam: mutalāvatu viḻāvaṟai kātai&lt;/title&gt;
-</title><author>Maturaik Kūlavāṇikaṉ Cāttaṉār</author><textLang mainLang="tam"/></msItem><msItem synch="#U2" xml:id="T4" defective="false" class="#kappiyam"><title>&lt;title xml:lang="ta"&gt;Maṇimēkalai Mūlam: Iraṇṭāvatu Ūralar Uraitta kātai&lt;/title&gt;</title><author>Maturaik Kūlavāṇikaṉ Cāttaṉār</author><textLang mainLang="tam"/></msItem><msItem synch="#U2" xml:id="T5" defective="false" class="#kappiyam"><title>&lt;title xml:lang="ta"&gt;Maṇimēkalai Mūlam: mūṉṟāvatu malar vaṉampuku kātai&lt;/title&gt;</title><textLang mainLang="tam"/></msItem><msItem xml:id="T6" defective="false" class="#kappiyam"><title>&lt;title xml:lang="ta"&gt;Maṇimēkalai Mūlam: nālāvatu paḷikkaṟai pukka kātai&lt;/title&gt;</title><textLang mainLang="tam"/></msItem><msItem xml:id="T7" defective="false" class="#kappiyam"><title>&lt;title xml:lang="ta"&gt;Maṇimēkalai Mūlam: Aintāvātu maṇimēkalāteyvan tōṉṟiya kātai&lt;/title&gt;</title><textLang mainLang="tam"/></msItem><msItem synch="#U2" xml:id="T8" defective="false" class="#kappiyam"><title>&lt;title xml:lang="ta"&gt;Maṇimēkalai Mūlam: Āṟāvatu cakkaravāḷak kōṭṭam uraitta kātai&lt;/title&gt;</title><textLang mainLang="tam"/></msItem><msItem synch="#U2" xml:id="T9" defective="false" class="#kappiyam"><title>&lt;title xml:lang="ta"&gt;Maṇimēkalai Mūlam: Eḻāvatu tuyileḻuppiya kātai&lt;/title&gt;</title><textLang mainLang="tam"/></msItem><msItem synch="#U2" xml:id="T10" defective="false" class="#kappiyam"><title>&lt;title xml:lang="ta"&gt;Maṇimēkalai Mūlam: Cantos 8–30&lt;/title&gt;</title><textLang mainLang="tam"/></msItem></msContents>
+G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem><msItem synch="#U2" xml:id="T3" defective="false" class="#kappiyam"><title xml:lang="ta"><title xml:lang="ta">Maṇimēkalai Mūlam: mutalāvatu viḻāvaṟai kātai</title>
+</title><author xml:lang="ta">Maturaik Kūlavāṇikaṉ Cāttaṉār</author><textLang mainLang="tam"/></msItem><msItem synch="#U2" xml:id="T4" defective="false" class="#kappiyam"><title xml:lang="ta"><title xml:lang="ta">Maṇimēkalai Mūlam: Iraṇṭāvatu Ūralar Uraitta kātai</title></title><author xml:lang="ta">Maturaik Kūlavāṇikaṉ Cāttaṉār</author><textLang mainLang="tam"/></msItem><msItem synch="#U2" xml:id="T5" defective="false" class="#kappiyam"><title xml:lang="ta"><title xml:lang="ta">Maṇimēkalai Mūlam: mūṉṟāvatu malar vaṉampuku kātai</title></title><textLang mainLang="tam"/></msItem><msItem xml:id="T6" defective="false" class="#kappiyam"><title xml:lang="ta"><title xml:lang="ta">Maṇimēkalai Mūlam: nālāvatu paḷikkaṟai pukka kātai</title></title><textLang mainLang="tam"/></msItem><msItem xml:id="T7" defective="false" class="#kappiyam"><title xml:lang="ta"><title xml:lang="ta">Maṇimēkalai Mūlam: Aintāvātu maṇimēkalāteyvan tōṉṟiya kātai</title></title><textLang mainLang="tam"/></msItem><msItem synch="#U2" xml:id="T8" defective="false" class="#kappiyam"><title xml:lang="ta"><title xml:lang="ta">Maṇimēkalai Mūlam: Āṟāvatu cakkaravāḷak kōṭṭam uraitta kātai</title></title><textLang mainLang="tam"/></msItem><msItem synch="#U2" xml:id="T9" defective="false" class="#kappiyam"><title xml:lang="ta"><title xml:lang="ta">Maṇimēkalai Mūlam: Eḻāvatu tuyileḻuppiya kātai</title></title><textLang mainLang="tam"/></msItem><msItem synch="#U2" xml:id="T10" defective="false" class="#kappiyam"><title xml:lang="ta"><title xml:lang="ta">Maṇimēkalai Mūlam: Cantos 8–30</title></title><textLang mainLang="tam"/></msItem></msContents>
                <physDesc>
                   
                   
@@ -53,65 +53,65 @@ G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem><msItem 
                               
                            <width quantity="415"/><height quantity="35"/></dimensions>
                            <note>The leaves are broader in their middle than at their edges. </note>
-                        <dimensions type="object" unit="mm"><width quantity="415"/><height quantity="35"/><depth quantity="65"/></dimensions><dimensions type="written" unit="mm"/></extent><collation><desc xml:id="CoverFront">the &lt;emph rend="bold"&gt;front cover&lt;/emph&gt;. Shelfmark and sticker on recto.</desc><desc xml:id="U1">1 folio = &lt;emph rend="bold"&gt;Title Page (additional)&lt;/emph&gt;. No foliation. Verso blank. Shelfmark on recto.</desc><desc xml:id="U2">77 folios = &lt;emph rend="bold"&gt;&lt;title xml:lang="ta"&gt;Maṇimēkalai&lt;/title&gt;: Text&lt;/emph&gt;. Tamil foliation (left margin) {1}, 2-77.
-</desc><desc xml:id="U3">1 folio = back &lt;emph rend="bold"&gt;guard leaf (additional)&lt;/emph&gt;. No foliation. Blank recto verso.
-</desc><desc xml:id="CoverBack">the &lt;emph rend="bold"&gt;back cover&lt;/emph&gt;.</desc></collation><condition>Excellent state of preservation.</condition><foliation>Tamil foliation {1} + 77 + {1} (U1 + U2 + U3).</foliation></supportDesc>
+                        <dimensions type="object" unit="mm"><width quantity="415"/><height quantity="35"/><depth quantity="65"/></dimensions><dimensions type="written" unit="mm"/></extent><foliation>Tamil foliation {1} + 77 + {1} (U1 + U2 + U3).</foliation><collation><desc xml:id="CoverFront">the <emph rend="bold">front cover</emph>. Shelfmark and sticker on recto.</desc><desc xml:id="U1">1 folio = <emph rend="bold">Title Page (additional)</emph>. No foliation. Verso blank. Shelfmark on recto.</desc><desc xml:id="U2">77 folios = <emph rend="bold"><title xml:lang="ta">Maṇimēkalai</title>: Text</emph>. Tamil foliation (left margin) {1}, 2-77.
+</desc><desc xml:id="U3">1 folio = back <emph rend="bold">guard leaf (additional)</emph>. No foliation. Blank recto verso.
+</desc><desc xml:id="CoverBack">the <emph rend="bold">back cover</emph>.</desc></collation><condition>Excellent state of preservation.</condition></supportDesc>
                      <layoutDesc>
                         
                      <layout writtenLines="8">Verse lines separated by dot.</layout></layoutDesc>
                   </objectDesc><handDesc>
                      
-                  <handNote synch="#U1" scope="minor" script="tamil" scriptRef="#tamilPulliRegular #tamilOE" medium="black incised soot"><desc>Hand #1. &lt;persName role="scribe"&gt;Ariel's title page scribe&lt;/persName&gt;.</desc></handNote><handNote synch="#U2" scope="major" script="tamil" medium="black incised soot"><desc>Hand #2. Transitional script with modern &lt;foreign&gt;ṟa&lt;/foreign&gt; and some double &lt;foreign xml:lang="ta"&gt;kompu&lt;/foreign&gt;s. Densely written.</desc></handNote></handDesc><additions><desc synch="#CoverFront" type="shelfmark" subtype="cover front">BnF shelfmark sticker: &lt;quote&gt;INDIEN 246&lt;/quote&gt; (&lt;locus facs="1"&gt;front cover, recto&lt;/locus&gt;).</desc><desc synch="#CoverFront" type="documenting-note" subtype="cover front">BnF donation sticker &lt;quote&gt;DON N° &lt;space type="vacat"/&gt;&lt;/quote&gt; (&lt;locus facs="1"&gt;front cover, recto&lt;/locus&gt;).</desc><desc synch="#U1" type="shelfmark" subtype="left">Shelfmark &lt;quote&gt;b/26&lt;/quote&gt; in black ink  (&lt;locus facs="3"&gt;f[1]r&lt;/locus&gt;).</desc><desc synch="#U1" type="shelfmark" subtype="right">Sticker (Société Asiatique?) with shelfmark &lt;quote&gt;676&lt;/quote&gt; inscribed in black ink (&lt;locus facs="3"&gt;f[1]r&lt;/locus&gt;).</desc><desc synch="#U2" corresp="#T2" type="intertitle" subtype="marginal left">Left-marginal chapter intertitles (ordinal number + chapter's name):
-&lt;list&gt;
-&lt;item&gt;(&lt;locus facs="8"&gt;f2v&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;mutalāvatu viḻāvaṟai kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="10"&gt;f3v&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;Iraṇṭāvatu Ūralar Uraitta kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="12"&gt;f4v&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;mūṉṟāvatu malar vaṉampuku kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="17"&gt;f7r&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;nālāvatu paḷikkaṟai pukka kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="21"&gt;f9r&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;Aintāvātu maṇimēkalāteyvan tōṉṟiya kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="25"&gt;f11r&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;Āṟāvatu cakkaravāḷak kōṭṭam uraitta kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="32"&gt;f14v&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;Eḻāvatu tuyileḻuppiya kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="36"&gt;f16v&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;Eṭṭāvatu maṇippallavattut tuyaruṟṟa kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="38"&gt;f17v&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;Oṉpatāvatu pīṭikai kaṇṭu piṟappuṇarnta kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="41"&gt;f19r&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;pattāvatu mantiraṅ koṭutta kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="44"&gt;f20v&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;patiṉoṉṟāvatu pāttirampeṟṟa kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="48"&gt;f22v&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;paṉireṇṭāvatu Aṟavaṇarttoḻuta kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="52"&gt;f24v&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;patiṉmūṉṟāvatu Āpattiraṉ ṟiṟamaṟital kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="55"&gt;f26r&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;patiṉālāvatu pāttiramarapu kūṭiya kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="59"&gt;f28r&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;patiṉaintāvatu pāttiraṅkoṇṭu piccaipukka kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="62"&gt;f29v&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;patiṉāṟāvatu Ātirai piccaiyiṭṭa kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="65"&gt;f31r&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;patiṉēḻāvatu Ulakavaṟavi pukka kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="69"&gt;f33r&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;patiṉeṭṭāvatu Utaiyakumaraṉ Ampalam pukka kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="75"&gt;f36r&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;patiṉoṉpatāvatu ciṟaikōṭṭa maṟakkōṭṭa mākkiya kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="81"&gt;f39r&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;Irupattāvatu Utaiyakumaraṉaik kāñcaṉaṉ vāḷāleṟinta kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="85"&gt;f41r&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;Irupattoṉṟāvatu kantaṟappāvai varuvaturaitta kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="91"&gt;f44r&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;Irupattiraṇṭāvatu ciṟaiceyta kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="98"&gt;f47v&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;Irupattumūṉṟāvatu ciṟaiviṭu kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="102"&gt;f49v&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;Irupattunālāvatu Āputtiraṉāṭaṭainta kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="108"&gt;f52v&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;Irupattaintāvatu Āputtiraṉoṭu maṇipavalamaṭainta kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="116"&gt;f56v&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;Irupattāṟāvatu vañcimāṉakar pukka kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="119"&gt;f58r&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;Irupattēḻāvatu camaiyakkaṇakkar kantiṟaṅkēṭṭa kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="128"&gt;f62v&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;Irupatteṭṭāvatu kaccimānakar pukka kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="136"&gt;f66v&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;Irupattoṉpatāvatu tavattiṟampūṇṭu tarumaṅkēṭṭa kātai&lt;/term&gt;&lt;/item&gt;
-&lt;item&gt;(&lt;locus facs="150"&gt;f73v&lt;/locus&gt;) &lt;term xml:lang="ta"&gt;muppattāvatu pavattiṟamaṟukeṉap pāvainēṟṟa kātai&lt;/term&gt;&lt;/item&gt;
-  &lt;/list&gt;</desc></additions><bindingDesc>
+                  <handNote synch="#U1" scope="minor" script="tamil" scriptRef="#tamilPulliRegular #tamilOE" medium="black incised soot"><desc>Hand #1. <persName role="scribe">Ariel's title page scribe</persName>.</desc></handNote><handNote synch="#U2" scope="major" script="tamil" medium="black incised soot"><desc>Hand #2. Transitional script with modern <foreign>ṟa</foreign> and some double <foreign xml:lang="ta">kompu</foreign>s. Densely written.</desc></handNote></handDesc><additions><desc synch="#CoverFront" type="shelfmark" subtype="cover front">BnF shelfmark sticker: <quote>INDIEN 246</quote> (<locus facs="1">front cover, recto</locus>).</desc><desc synch="#CoverFront" type="documenting-note" subtype="cover front">BnF donation sticker <quote>DON N° <space type="vacat"/></quote> (<locus facs="1">front cover, recto</locus>).</desc><desc synch="#U1" type="shelfmark" subtype="left">Shelfmark <quote>b/26</quote> in black ink  (<locus facs="3">f[1]r</locus>).</desc><desc synch="#U1" type="shelfmark" subtype="right">Sticker (Société Asiatique?) with shelfmark <quote>676</quote> inscribed in black ink (<locus facs="3">f[1]r</locus>).</desc><desc synch="#U2" corresp="#T2" type="intertitle" subtype="marginal left">Left-marginal chapter intertitles (ordinal number + chapter's name):
+<list>
+<item>(<locus facs="8">f2v</locus>) <term xml:lang="ta">mutalāvatu viḻāvaṟai kātai</term></item>
+<item>(<locus facs="10">f3v</locus>) <term xml:lang="ta">Iraṇṭāvatu Ūralar Uraitta kātai</term></item>
+<item>(<locus facs="12">f4v</locus>) <term xml:lang="ta">mūṉṟāvatu malar vaṉampuku kātai</term></item>
+<item>(<locus facs="17">f7r</locus>) <term xml:lang="ta">nālāvatu paḷikkaṟai pukka kātai</term></item>
+<item>(<locus facs="21">f9r</locus>) <term xml:lang="ta">Aintāvātu maṇimēkalāteyvan tōṉṟiya kātai</term></item>
+<item>(<locus facs="25">f11r</locus>) <term xml:lang="ta">Āṟāvatu cakkaravāḷak kōṭṭam uraitta kātai</term></item>
+<item>(<locus facs="32">f14v</locus>) <term xml:lang="ta">Eḻāvatu tuyileḻuppiya kātai</term></item>
+<item>(<locus facs="36">f16v</locus>) <term xml:lang="ta">Eṭṭāvatu maṇippallavattut tuyaruṟṟa kātai</term></item>
+<item>(<locus facs="38">f17v</locus>) <term xml:lang="ta">Oṉpatāvatu pīṭikai kaṇṭu piṟappuṇarnta kātai</term></item>
+<item>(<locus facs="41">f19r</locus>) <term xml:lang="ta">pattāvatu mantiraṅ koṭutta kātai</term></item>
+<item>(<locus facs="44">f20v</locus>) <term xml:lang="ta">patiṉoṉṟāvatu pāttirampeṟṟa kātai</term></item>
+<item>(<locus facs="48">f22v</locus>) <term xml:lang="ta">paṉireṇṭāvatu Aṟavaṇarttoḻuta kātai</term></item>
+<item>(<locus facs="52">f24v</locus>) <term xml:lang="ta">patiṉmūṉṟāvatu Āpattiraṉ ṟiṟamaṟital kātai</term></item>
+<item>(<locus facs="55">f26r</locus>) <term xml:lang="ta">patiṉālāvatu pāttiramarapu kūṭiya kātai</term></item>
+<item>(<locus facs="59">f28r</locus>) <term xml:lang="ta">patiṉaintāvatu pāttiraṅkoṇṭu piccaipukka kātai</term></item>
+<item>(<locus facs="62">f29v</locus>) <term xml:lang="ta">patiṉāṟāvatu Ātirai piccaiyiṭṭa kātai</term></item>
+<item>(<locus facs="65">f31r</locus>) <term xml:lang="ta">patiṉēḻāvatu Ulakavaṟavi pukka kātai</term></item>
+<item>(<locus facs="69">f33r</locus>) <term xml:lang="ta">patiṉeṭṭāvatu Utaiyakumaraṉ Ampalam pukka kātai</term></item>
+<item>(<locus facs="75">f36r</locus>) <term xml:lang="ta">patiṉoṉpatāvatu ciṟaikōṭṭa maṟakkōṭṭa mākkiya kātai</term></item>
+<item>(<locus facs="81">f39r</locus>) <term xml:lang="ta">Irupattāvatu Utaiyakumaraṉaik kāñcaṉaṉ vāḷāleṟinta kātai</term></item>
+<item>(<locus facs="85">f41r</locus>) <term xml:lang="ta">Irupattoṉṟāvatu kantaṟappāvai varuvaturaitta kātai</term></item>
+<item>(<locus facs="91">f44r</locus>) <term xml:lang="ta">Irupattiraṇṭāvatu ciṟaiceyta kātai</term></item>
+<item>(<locus facs="98">f47v</locus>) <term xml:lang="ta">Irupattumūṉṟāvatu ciṟaiviṭu kātai</term></item>
+<item>(<locus facs="102">f49v</locus>) <term xml:lang="ta">Irupattunālāvatu Āputtiraṉāṭaṭainta kātai</term></item>
+<item>(<locus facs="108">f52v</locus>) <term xml:lang="ta">Irupattaintāvatu Āputtiraṉoṭu maṇipavalamaṭainta kātai</term></item>
+<item>(<locus facs="116">f56v</locus>) <term xml:lang="ta">Irupattāṟāvatu vañcimāṉakar pukka kātai</term></item>
+<item>(<locus facs="119">f58r</locus>) <term xml:lang="ta">Irupattēḻāvatu camaiyakkaṇakkar kantiṟaṅkēṭṭa kātai</term></item>
+<item>(<locus facs="128">f62v</locus>) <term xml:lang="ta">Irupatteṭṭāvatu kaccimānakar pukka kātai</term></item>
+<item>(<locus facs="136">f66v</locus>) <term xml:lang="ta">Irupattoṉpatāvatu tavattiṟampūṇṭu tarumaṅkēṭṭa kātai</term></item>
+<item>(<locus facs="150">f73v</locus>) <term xml:lang="ta">muppattāvatu pavattiṟamaṟukeṉap pāvainēṟṟa kātai</term></item>
+  </list></desc></additions><bindingDesc>
                      <binding>
-                        <p>&lt;material cert="medium"&gt;Pinewood&lt;/material&gt; covers apparently fabricated in the BnF.</p>
+                        <p><material cert="medium">Pinewood</material> covers apparently fabricated in the BnF.</p>
                      <decoNote type="stringhole"><measure unit="stringhole" quantity="2"/></decoNote></binding>
                   </bindingDesc></physDesc>
                <history>
                   
                   
                <origin>
-                     <origDate calendar="gregorian" notAfter="1854">Dated to circa 1848 by Vinson (1866-) and to 1848 by Cabaton (1912), on unstated grounds (presumably palaeographical and material analysis arguments). Not after 1854, since part of the collection of &lt;persName role="collector" key="Ariel, Édouard"&gt;Édouard Ariel&lt;/persName&gt; (1818-1854), bequeathed in 1855 to the Société Asiatique, Paris (Rosny 1868).</origDate>
+                     <origDate calendar="gregorian" notAfter="1854">Dated to circa 1848 by Vinson (1866-) and to 1848 by Cabaton (1912), on unstated grounds (presumably palaeographical and material analysis arguments). Not after 1854, since part of the collection of <persName role="collector" key="Ariel, Édouard">Édouard Ariel</persName> (1818-1854), bequeathed in 1855 to the Société Asiatique, Paris (Rosny 1868).</origDate>
                      <origPlace>South India, Tamil Nadu.</origPlace>
-                  </origin><provenance><p>Owned by &lt;persName role="collector" key="Ariel, Édouard"&gt;Édouard Ariel&lt;/persName&gt; (1818-1854). Bequeathed by Édouard Ariel to Société Asiatique (Rosny 1868, p. 177). </p></provenance><acquisition>
-                     <p>Received, August 1st, 1866, from the Société Asiatique. —  See BnF, Département des Manuscrits, Inventaire 7 = dons : manuscrits et imprimés documentaires, 1848-1895, n° 1 à 3306: &lt;ref target="https://gallica.bnf.fr/ark:/12148/btv1b104635317/f78"&gt;no. 1192&lt;/ref&gt;.</p>
+                  </origin><provenance><p>Owned by <persName role="collector" key="Ariel, Édouard">Édouard Ariel</persName> (1818-1854). Bequeathed by Édouard Ariel to Société Asiatique (Rosny 1868, p. 177). </p></provenance><acquisition>
+                     <p>Received, August 1st, 1866, from the Société Asiatique. —  See BnF, Département des Manuscrits, Inventaire 7 = dons : manuscrits et imprimés documentaires, 1848-1895, n° 1 à 3306: <ref target="https://gallica.bnf.fr/ark:/12148/btv1b104635317/f78">no. 1192</ref>.</p>
                   </acquisition></history>
                <additional>
                   <listBibl>
                      
                      
-                  <bibl>Maṇimēkalai. 1965&lt;hi rend="superscript"&gt;6&lt;/hi&gt;. &lt;title xml:lang="ta"&gt;Cīttalai Cāttaṉār aruḷicceyta Maṇimēkalai mūlamum arumpatavuraiyum&lt;/title&gt;. Edited by &lt;term xml:lang="ta"&gt;U. Vē. Cāminātaiyar. Kapīr Accukkūṭṭam: Ceṉṉai&lt;/term&gt;. [1898&lt;hi rend="superscript"&gt;1&lt;/hi&gt;, 1921&lt;hi rend="superscript"&gt;2&lt;/hi&gt;, 1931&lt;hi rend="superscript"&gt;3&lt;/hi&gt;, 1949&lt;hi rend="superscript"&gt;4&lt;/hi&gt;, 1956&lt;hi rend="superscript"&gt;5&lt;/hi&gt;]</bibl><bibl>Cabaton, Antoine. 1912. &lt;title&gt;Catalogue sommaire des manuscrits indiens, indo-chinois et malayo-polynésiens&lt;/title&gt;. Bibliothèque nationale. Département des manuscrits. Paris: E. Leroux. — See &lt;ref target="http://gallica.bnf.fr/ark:/12148/btv1b10329763p/f56"&gt;p. 38, no. 246&lt;/ref&gt;.</bibl><bibl>Chevillard, Jean-Luc. 2019-12-25. &lt;title type="article"&gt;A first academic collaboration between Tamil India and France: the case of BnF “Indien 246”, and the exchange of letters between Julien Vinson and U. Vē. Cāminātaiyar&lt;/title&gt;. Blogpost. &lt;ref target="https://tst.hypotheses.org/556"&gt;https://tst.hypotheses.org/556&lt;/ref&gt;.</bibl><bibl>Rosny, Léon de. 1868. &lt;title type="article"&gt;La bibliothèque tamoule de M. Ariel, de Pondichéry&lt;/title&gt;. In &lt;title&gt;Variétés orientales&lt;/title&gt;, 177‒224. Paris: Maisonneuve. </bibl><bibl>Vinson, Julien &amp;amp; Feer, Léon &amp;amp; s.n. 1866-. &lt;title&gt; Catalogue des manuscrits tamoul et télinga&lt;/title&gt;. Manuscript, BnF Indien 577. — See &lt;ref target="https://gallica.bnf.fr/ark:/12148/btv1b105375868/f131"&gt;f. 58r, no. &lt;del&gt;230&lt;/del&gt; 246&lt;/ref&gt;. </bibl></listBibl>
+                  <bibl>Maṇimēkalai. 1965<hi rend="superscript">6</hi>. <title xml:lang="ta">Cīttalai Cāttaṉār aruḷicceyta Maṇimēkalai mūlamum arumpatavuraiyum</title>. Edited by <term xml:lang="ta">U. Vē. Cāminātaiyar. Kapīr Accukkūṭṭam: Ceṉṉai</term>. [1898<hi rend="superscript">1</hi>, 1921<hi rend="superscript">2</hi>, 1931<hi rend="superscript">3</hi>, 1949<hi rend="superscript">4</hi>, 1956<hi rend="superscript">5</hi>]</bibl><bibl>Cabaton, Antoine. 1912. <title>Catalogue sommaire des manuscrits indiens, indo-chinois et malayo-polynésiens</title>. Bibliothèque nationale. Département des manuscrits. Paris: E. Leroux. — See <ref target="http://gallica.bnf.fr/ark:/12148/btv1b10329763p/f56">p. 38, no. 246</ref>.</bibl><bibl>Chevillard, Jean-Luc. 2019-12-25. <title type="article">A first academic collaboration between Tamil India and France: the case of BnF “Indien 246”, and the exchange of letters between Julien Vinson and U. Vē. Cāminātaiyar</title>. Blogpost. <ref target="https://tst.hypotheses.org/556">https://tst.hypotheses.org/556</ref>.</bibl><bibl>Rosny, Léon de. 1868. <title type="article">La bibliothèque tamoule de M. Ariel, de Pondichéry</title>. In <title>Variétés orientales</title>, 177‒224. Paris: Maisonneuve. </bibl><bibl>Vinson, Julien &amp; Feer, Léon &amp; s.n. 1866-. <title> Catalogue des manuscrits tamoul et télinga</title>. Manuscript, BnF Indien 577. — See <ref target="https://gallica.bnf.fr/ark:/12148/btv1b105375868/f131">f. 58r, no. <del>230</del> 246</ref>. </bibl></listBibl>
                </additional>
             </msDesc>
          </sourceDesc>
@@ -119,618 +119,618 @@ G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem><msItem 
       
    <encodingDesc><p>Transcribed in the same script as the manuscript viz. in Tamil Unicode. 
 
-&lt;emph rend="bold"&gt;General&lt;/emph&gt; ― Unmarked length of &lt;foreign&gt;ō&lt;/foreign&gt; and &lt;foreign&gt;ē&lt;/foreign&gt; supplied. Unmarked &lt;foreign&gt;puḷḷi&lt;/foreign&gt; supplied. Conjectural reading (text unclear) between parentheses. Supplied reading (text lost) between square brackets. Alternative readings separated by slash. &lt;emph rend="bold"&gt;In transliteration&lt;/emph&gt; ― Unmarked elided overshort &lt;foreign&gt;u&lt;/foreign&gt; supplied as an apostrophe. Uppercase for initial vowels. Symbols between curly brackets. &lt;emph rend="bold"&gt;Abbreviations&lt;/emph&gt; ― c = column; f = folio; lf = library foliation; lm = left margin; r = recto; rm = right margin; u / U followed by a number = unit (codicological and/or textual); v = verso.  
+<emph rend="bold">General</emph> ― Unmarked length of <foreign>ō</foreign> and <foreign>ē</foreign> supplied. Unmarked <foreign>puḷḷi</foreign> supplied. Conjectural reading (text unclear) between parentheses. Supplied reading (text lost) between square brackets. Alternative readings separated by slash. <emph rend="bold">In transliteration</emph> ― Unmarked elided overshort <foreign>u</foreign> supplied as an apostrophe. Uppercase for initial vowels. Symbols between curly brackets. <emph rend="bold">Abbreviations</emph> ― c = column; f = folio; lf = library foliation; lm = left margin; r = recto; rm = right margin; u / U followed by a number = unit (codicological and/or textual); v = verso.  
 
-The verse of the  &lt;foreign&gt;mūlam&lt;/foreign&gt; is encoded according to &lt;foreign&gt;cīr&lt;/foreign&gt; split (as opposed to word-split). </p></encodingDesc><xenoData type="webannotation"><![CDATA[[]]]></xenoData><revisionDesc>
+The verse of the  <foreign>mūlam</foreign> is encoded according to <foreign>cīr</foreign> split (as opposed to word-split). </p></encodingDesc><xenoData type="webannotation"><![CDATA[[]]]></xenoData><revisionDesc>
          
-      <change when="2022-07">Record created and revised by &lt;persName&gt;Emmanuel FRANCIS&lt;/persName&gt;. Version 1, July 2022.</change><change when="2022-11">Revised and enlarged by &lt;persName&gt;Emmanuel FRANCIS&lt;/persName&gt; after examination of the original manuscript. Version 2, November 2022.</change><change when="2026-12">Revised and enlarged by &lt;persName&gt;Iona MACGREGOR&lt;/persName&gt; including the addition of transcriptions of Cantos 0–10. Version 3, December 2026.</change></revisionDesc></teiHeader>
+      <change when="2022-07">Record created and revised by <persName>Emmanuel FRANCIS</persName>. Version 1, July 2022.</change><change when="2022-11">Revised and enlarged by <persName>Emmanuel FRANCIS</persName> after examination of the original manuscript. Version 2, November 2022.</change><change when="2026-12">Revised and enlarged by <persName>Iona MACGREGOR</persName> including the addition of transcriptions of Cantos 0–10. Version 3, December 2026.</change></revisionDesc></teiHeader>
    
-<facsimile><graphic url="https://gallica.bnf.fr/iiif/ark:/12148/btv1b10463678d/manifest.json"/></facsimile><text synch="#U1" corresp="#T1">&lt;body&gt;
-  &lt;ab&gt;
+<facsimile><graphic url="https://gallica.bnf.fr/iiif/ark:/12148/btv1b10463678d/manifest.json"/></facsimile><text synch="#U1" corresp="#T1" xml:lang="ta"><body>
+  <ab>
     
-  &lt;pb facs="3" n="[1]r"/&gt;
+  <pb facs="3" n="[1]r"/>
   
-  &lt;fw place="left-margin"&gt;&lt;seg function="blessing"&gt;
-  &lt;lb n="1"/&gt;veṟṟi vē
-  &lt;lb n="2" break="no"/&gt;l uṟṟatuṇai&lt;/seg&gt;&lt;/fw&gt;
+  <fw place="left-margin"><seg function="blessing">
+  <lb n="1"/>veṟṟi vē
+  <lb n="2" break="no"/>l uṟṟatuṇai</seg></fw>
   
-   &lt;seg function="title"&gt;&lt;cb n="1"/&gt;
-       &lt;lb n="1"/&gt;Iḵtu
+   <seg function="title"><cb n="1"/>
+       <lb n="1"/>Iḵtu
 
-     &lt;cb n="2"/&gt;
-  &lt;lb n="1"/&gt;maṇimēkalai
-  &lt;lb n="2"/&gt;mūlam&lt;/seg&gt;
+     <cb n="2"/>
+  <lb n="1"/>maṇimēkalai
+  <lb n="2"/>mūlam</seg>
     
-      &lt;pb facs="4" n="[1]v"/&gt;&lt;app&gt;&lt;note xml:lang="en"&gt;blank page&lt;/note&gt;&lt;/app&gt;
+      <pb facs="4" n="[1]v"/><app><note xml:lang="en">blank page</note></app>
 
-&lt;/ab&gt;
-&lt;/body&gt;</text><text synch="#U2" corresp="#T2">&lt;body xml:lang="ta-Taml"&gt;
-     &lt;pb facs="5" n="1r"/&gt;
+</ab>
+</body></text><text synch="#U2" corresp="#T2" xml:lang="ta"><body xml:lang="ta-Taml">
+     <pb facs="5" n="1r"/>
   
-     &lt;fw place="left-margin"&gt;
-    &lt;seg function="blessing"&gt;
-  &lt;lb n="1"/&gt;&lt;term xml:lang="sa"&gt;hari om&lt;/term&gt;
-       &lt;lb n="2"/&gt;நன்றாக
-       &lt;lb n="3"/&gt;மணிமேகலை&lt;/seg&gt;   
-  &lt;seg xml:id="MM0-title" function="intertitle" n="0"&gt;&lt;lb n="4"/&gt;பதிகம்~&lt;/seg&gt;
-    &lt;/fw&gt;
+     <fw place="left-margin">
+    <seg function="blessing">
+  <lb n="1"/><term xml:lang="sa">hari om</term>
+       <lb n="2"/>நன்றாக
+       <lb n="3"/>மணிமேகலை</seg>   
+  <seg xml:id="MM0-title" function="intertitle" n="0"><lb n="4"/>பதிகம்~</seg>
+    </fw>
       
-&lt;lg type="canto" xml:id="MM0"&gt;
-  	&lt;lg type="section" xml:id="MM0.1–31"&gt;
-  		  &lt;lg type="subsection" xml:id="MM0.1–8"&gt;            
-  &lt;seg xml:id="MM-incipit" function="incipit"&gt;
-&lt;l n="1"&gt;&lt;lb n="1"/&gt;இளங்கதிர் ஞாயி றெள்ளுந் தோன்றல்&lt;/l&gt;
-&lt;l n="2"&gt;விளங்கொளி மேனி விரிசடை யாட்டி&lt;/l&gt;&lt;/seg&gt; 
+<lg type="canto" xml:id="MM0">
+  	<lg type="section" xml:id="MM0.1–31">
+  		  <lg type="subsection" xml:id="MM0.1–8">            
+  <seg xml:id="MM-incipit" function="incipit">
+<l n="1"><lb n="1"/>இளங்கதிர் ஞாயி றெள்ளுந் தோன்றல்</l>
+<l n="2">விளங்கொளி மேனி விரிசடை யாட்டி</l></seg> 
   
- 		&lt;/lg&gt; 
- 	&lt;/lg&gt; 
- &lt;/lg&gt;  
+ 		</lg> 
+ 	</lg> 
+ </lg>  
       
 
          
 
-&lt;/body&gt;</text><text synch="#U2" corresp="#T3">&lt;body xml:lang="ta-Taml"&gt;
-&lt;pb facs="8" n="2v"/&gt;
-&lt;fw place="left-margin"&gt;
-    &lt;seg xml:id="MM1-title" function="intertitle" n="1"&gt;முதலாவது விழாவறை காதை&lt;/seg&gt;
-&lt;/fw&gt;
+</body></text><text synch="#U2" corresp="#T3" xml:lang="ta"><body xml:lang="ta-Taml">
+<pb facs="8" n="2v"/>
+<fw place="left-margin">
+    <seg xml:id="MM1-title" function="intertitle" n="1">முதலாவது விழாவறை காதை</seg>
+</fw>
   
- &lt;lg type="canto" xml:id="MM1"&gt;
-   &lt;lg type="section" xml:id="MM1.1–31"&gt;
-  		  &lt;lg type="subsection" xml:id="MM1.1–8"&gt;  
-    &lt;l n="1"&gt;...&lt;/l&gt;
-    &lt;l n="2"&gt;...&lt;/l&gt;
-&lt;/lg&gt;  
-&lt;/lg&gt; 
- &lt;/lg&gt;  
-  &lt;/body&gt;</text><text synch="#U2" corresp="#T4">&lt;body xml:lang="ta-Taml"&gt;
-&lt;pb facs="10" n="3v"/&gt;
-&lt;fw place="left-margin"&gt;
-    &lt;seg xml:id="MM2-title" function="intertitle" n="2"&gt;இரண்டாவது ஊரலர் உரைத்த காதை&lt;/seg&gt;
-&lt;/fw&gt;
+ <lg type="canto" xml:id="MM1">
+   <lg type="section" xml:id="MM1.1–31">
+  		  <lg type="subsection" xml:id="MM1.1–8">  
+    <l n="1">...</l>
+    <l n="2">...</l>
+</lg>  
+</lg> 
+ </lg>  
+  </body></text><text synch="#U2" corresp="#T4" xml:lang="ta"><body xml:lang="ta-Taml">
+<pb facs="10" n="3v"/>
+<fw place="left-margin">
+    <seg xml:id="MM2-title" function="intertitle" n="2">இரண்டாவது ஊரலர் உரைத்த காதை</seg>
+</fw>
 
-&lt;lg type="canto" xml:id="MM2"&gt;
-  &lt;lg type="section" xml:id="MM2.1–31"&gt;
-  		  &lt;lg type="subsection" xml:id="MM2.1–8"&gt;  
-    &lt;l n="1"&gt;...&lt;/l&gt;
-    &lt;l n="2"&gt;...&lt;/l&gt;
-&lt;/lg&gt;  
-&lt;/lg&gt; 
- &lt;/lg&gt;
-  &lt;/body&gt;</text><text synch="#U2" corresp="#T5">&lt;pb facs="12" n="4v"/&gt;
-&lt;body xml:lang="ta-Taml"&gt;
-&lt;fw place="left-margin"&gt;
-    &lt;seg xml:id="MM3-title" function="intertitle" n="3"&gt;மூன்றாவது மலர் வனம்புகு காதை&lt;/seg&gt;
-&lt;/fw&gt;
+<lg type="canto" xml:id="MM2">
+  <lg type="section" xml:id="MM2.1–31">
+  		  <lg type="subsection" xml:id="MM2.1–8">  
+    <l n="1">...</l>
+    <l n="2">...</l>
+</lg>  
+</lg> 
+ </lg>
+  </body></text><text synch="#U2" corresp="#T5" xml:lang="ta"><pb facs="12" n="4v"/>
+<body xml:lang="ta-Taml">
+<fw place="left-margin">
+    <seg xml:id="MM3-title" function="intertitle" n="3">மூன்றாவது மலர் வனம்புகு காதை</seg>
+</fw>
 
-&lt;lg type="canto" xml:id="MM3"&gt;
-   &lt;lg type="section" xml:id="MM3.1–31"&gt;
-  		  &lt;lg type="subsection" xml:id="MM3.1–8"&gt;  
-    &lt;l n="1"&gt;...&lt;/l&gt;
-    &lt;l n="2"&gt;...&lt;/l&gt;
-&lt;/lg&gt;
-&lt;/lg&gt;
- &lt;/lg&gt;
-&lt;/body&gt;</text><text synch="#U1" corresp="#T6">&lt;body xml:lang="ta-Taml"&gt;
-&lt;pb facs="17" n="7r"/&gt;
-&lt;fw place="left-margin"&gt;
-    &lt;seg xml:id="MM4-title" function="intertitle"&gt;நாலாவது பளிக்கறை புக்க காதை&lt;/seg&gt;
-&lt;/fw&gt;
+<lg type="canto" xml:id="MM3">
+   <lg type="section" xml:id="MM3.1–31">
+  		  <lg type="subsection" xml:id="MM3.1–8">  
+    <l n="1">...</l>
+    <l n="2">...</l>
+</lg>
+</lg>
+ </lg>
+</body></text><text synch="#U1" corresp="#T6" xml:lang="ta"><body xml:lang="ta-Taml">
+<pb facs="17" n="7r"/>
+<fw place="left-margin">
+    <seg xml:id="MM4-title" function="intertitle">நாலாவது பளிக்கறை புக்க காதை</seg>
+</fw>
 
-&lt;lg type="canto" xml:id="MM4"&gt;
-   &lt;lg type="section" xml:id="MM4.1–31"&gt;
-  		  &lt;lg type="subsection" xml:id="MM4.1–8"&gt;
-    &lt;l n="1"&gt;...&lt;/l&gt;
-    &lt;l n="2"&gt;...&lt;/l&gt;
-&lt;/lg&gt;
-&lt;/lg&gt;
- &lt;/lg&gt;
-  &lt;/body&gt;</text><text synch="#U2" corresp="#T7">&lt;body xml:lang="ta-Taml"&gt;
-&lt;pb facs="21" n="9r"/&gt;
-&lt;fw place="left-margin"&gt;
-    &lt;seg xml:id="MM5-title" function="intertitle"&gt;ஐந்தாவாது மணிமேகலாதெய்வன் தோன்றிய காதை&lt;/seg&gt;
-&lt;/fw&gt;
+<lg type="canto" xml:id="MM4">
+   <lg type="section" xml:id="MM4.1–31">
+  		  <lg type="subsection" xml:id="MM4.1–8">
+    <l n="1">...</l>
+    <l n="2">...</l>
+</lg>
+</lg>
+ </lg>
+  </body></text><text synch="#U2" corresp="#T7" xml:lang="ta"><body xml:lang="ta-Taml">
+<pb facs="21" n="9r"/>
+<fw place="left-margin">
+    <seg xml:id="MM5-title" function="intertitle">ஐந்தாவாது மணிமேகலாதெய்வன் தோன்றிய காதை</seg>
+</fw>
 
-&lt;lg type="canto" xml:id="MM5"&gt;
-  &lt;lg type="section" xml:id="MM5.1–31"&gt;
-  		  &lt;lg type="subsection" xml:id="MM5.1–8"&gt;
-    &lt;l n="1"&gt;...&lt;/l&gt;
-    &lt;l n="2"&gt;...&lt;/l&gt;
-&lt;/lg&gt;
-&lt;/lg&gt;
-  &lt;/lg&gt;
-  &lt;/body&gt;</text><text synch="#U2" corresp="#T8">&lt;body xml:lang="ta-Taml"&gt;
-&lt;pb facs="25" n="11r"/&gt;
-&lt;fw place="left-margin"&gt;
-    &lt;seg xml:id="MM6-title" function="intertitle"&gt;ஆறாவது சக்கரவாளக் கோட்டம் உரைத்த காதை&lt;/seg&gt;
-&lt;/fw&gt;
+<lg type="canto" xml:id="MM5">
+  <lg type="section" xml:id="MM5.1–31">
+  		  <lg type="subsection" xml:id="MM5.1–8">
+    <l n="1">...</l>
+    <l n="2">...</l>
+</lg>
+</lg>
+  </lg>
+  </body></text><text synch="#U2" corresp="#T8" xml:lang="ta"><body xml:lang="ta-Taml">
+<pb facs="25" n="11r"/>
+<fw place="left-margin">
+    <seg xml:id="MM6-title" function="intertitle">ஆறாவது சக்கரவாளக் கோட்டம் உரைத்த காதை</seg>
+</fw>
 
-&lt;lg type="canto" xml:id="MM6"&gt;
-  &lt;lg type="section" xml:id="MM6.1–31"&gt;
-  		  &lt;lg type="subsection" xml:id="MM6.1–8"&gt;
-    &lt;l n="1"&gt;...&lt;/l&gt;
-    &lt;l n="2"&gt;...&lt;/l&gt;
-&lt;/lg&gt;
-&lt;/lg&gt;
-  &lt;/lg&gt;
-  &lt;/body&gt;</text><text synch="#U2" corresp="#T9">&lt;body xml:lang="ta-Taml"&gt;
+<lg type="canto" xml:id="MM6">
+  <lg type="section" xml:id="MM6.1–31">
+  		  <lg type="subsection" xml:id="MM6.1–8">
+    <l n="1">...</l>
+    <l n="2">...</l>
+</lg>
+</lg>
+  </lg>
+  </body></text><text synch="#U2" corresp="#T9" xml:lang="ta-Taml"><body xml:lang="ta-Taml">
   
-&lt;milestone unit="folio" facs="32" n="14v"/&gt;&lt;pb facs="32" n="14v"/&gt;
+<milestone unit="folio" facs="32" n="14v"/><pb facs="32" n="14v"/>
   
-&lt;fw place="left-margin"&gt;
-    &lt;seg xml:id="MM7-title" function="intertitle"&gt;ஏழாவது துயிலெழுப்பிய காதை&lt;/seg&gt;
-&lt;/fw&gt;
+<fw place="left-margin">
+    <seg xml:id="MM7-title" function="intertitle">ஏழாவது துயிலெழுப்பிய காதை</seg>
+</fw>
 
-&lt;lg type="canto" xml:id="MM7"&gt;
-  &lt;lg type="section" xml:id="MM7.1–14ab"&gt;
-    &lt;lg type="subsection" xml:id="MM7.1–7ab"&gt;
- &lt;lb n="7"/&gt;&lt;l n="1"&gt;மணிமே கலைதனை மணிபல் லவத்திடை&lt;/l&gt;
-&lt;l n="2"&gt;மணிமே கலாதெய்வம் வைத்து நீங்கி&lt;/l&gt;
-&lt;l n="3"&gt;மணிமே கலைதனை மலர்ப்பொழிற் கண்ட&lt;/l&gt;
-&lt;l n="4"&gt;வுதைய&lt;lb n="8" break="no"/&gt;குமர னுறுதுய ரெய்திக்&lt;/l&gt;
-&lt;l n="5"&gt;கங்குல் கழியிலென் கையகத் தாளெனப்&lt;/l&gt;
-&lt;l n="6"&gt;பொங்குமெல் லமளியிற் பொருந்தா திருந்தோன்&lt;/l&gt;
-&lt;l n="7"&gt;முன்னர்த் தோன்&lt;pb facs="33" n="15r" break="no"/&gt;&lt;lb n="1"/&gt;றிய&lt;/l&gt; 
-  &lt;/lg&gt;
+<lg type="canto" xml:id="MM7">
+  <lg type="section" xml:id="MM7.1–14ab">
+    <lg type="subsection" xml:id="MM7.1–7ab">
+ <lb n="7"/><l n="1">மணிமே கலைதனை மணிபல் லவத்திடை</l>
+<l n="2">மணிமே கலாதெய்வம் வைத்து நீங்கி</l>
+<l n="3">மணிமே கலைதனை மலர்ப்பொழிற் கண்ட</l>
+<l n="4">வுதைய<lb n="8" break="no"/>குமர னுறுதுய ரெய்திக்</l>
+<l n="5">கங்குல் கழியிலென் கையகத் தாளெனப்</l>
+<l n="6">பொங்குமெல் லமளியிற் பொருந்தா திருந்தோன்</l>
+<l n="7">முன்னர்த் தோன்<pb facs="33" n="15r" break="no"/><milestone unit="folio" facs="33" n="15r"/><lb n="1"/>றிய</l> 
+  </lg>
     
-    &lt;lg type="subsection" xml:id="MM7.7ab–14ab"&gt;
-&lt;l n="7"&gt;மன்னவன் மகனே&lt;/l&gt;
-&lt;l n="8"&gt;கோநிலை திரிந்திடிற் கோணிலை திரியுங்&lt;/l&gt;
-&lt;l n="9"&gt;கோணிலை திரிந்திடின் மாரிவறங் கூரு&lt;/l&gt;
-&lt;l n="10"&gt;மாரிவறங் கூரின் மன்னுயி ரில்லை&lt;/l&gt;
-&lt;l n="11"&gt;மன்னுயி ரெ&lt;lb n="2" break="no"/&gt;&lt;gap reason="lost" unit="character" quantity="7"/&gt;ள் வேந்தன்&lt;/l&gt;
-&lt;l n="12"&gt;றன்னுயி ரென்னுந் தகுதியின் றாகுந்&lt;/l&gt;
-&lt;l n="13"&gt;தவத்திறம் பூண்டோ டன்மேல் வைத்த&lt;/l&gt;
-&lt;l n="14" part="I"&gt;வவத்திற மொ&lt;unclear reason="rubbed"&gt;ழிகெ&lt;/unclear&gt;ன்&lt;/l&gt; 
-&lt;/lg&gt;
-    &lt;/lg&gt;
+    <lg type="subsection" xml:id="MM7.7ab–14ab">
+<l n="7">மன்னவன் மகனே</l>
+<l n="8">கோநிலை திரிந்திடிற் கோணிலை திரியுங்</l>
+<l n="9">கோணிலை திரிந்திடின் மாரிவறங் கூரு</l>
+<l n="10">மாரிவறங் கூரின் மன்னுயி ரில்லை</l>
+<l n="11">மன்னுயி ரெ<lb n="2" break="no"/><gap reason="lost" unit="character" quantity="7"/>ள் வேந்தன்</l>
+<l n="12">றன்னுயி ரென்னுந் தகுதியின் றாகுந்</l>
+<l n="13">தவத்திறம் பூண்டோ டன்மேல் வைத்த</l>
+<l n="14" part="I">வவத்திற மொ<unclear reason="rubbed">ழிகெ</unclear>ன்</l> 
+</lg>
+    </lg>
       
- &lt;lg type="section" xml:id="MM7.14cd-40"&gt;
-&lt;lg type="subsection" xml:id="MM7.14cd-22"&gt;
-&lt;l n="14" part="F"&gt;றவன்வயி னுரைத்தபி&lt;/l&gt;
-&lt;l n="15"&gt;னுவவனம் புகுந்தாங் குறுதுயில் கொள்ளு&lt;lb n="3" break="no"/&gt;ஞ்&lt;/l&gt;
-&lt;l n="16"&gt;சு&lt;gap reason="lost" quantity="7" unit="character"/&gt;த் துயிலிடை நீக்கி&lt;/l&gt;
-&lt;l n="17"&gt;யிந்திர கோடணை யின்னகர்க் காண&lt;/l&gt;
-&lt;l n="18"&gt;&lt;del rend="scribble"&gt;&lt;g ref="#kompu"/&gt;&lt;/del&gt;வ&lt;subst&gt;&lt;del rend="overwritten"&gt;ன்&lt;/del&gt;&lt;add&gt;ந்&lt;/add&gt;&lt;/subst&gt;தே னஞ்ச மணிமே கலையா&lt;/l&gt;
-&lt;l n="19"&gt;னாகி&lt;gap reason="lost" quantity="3" unit="character"/&gt; முனிவே னறவழிப் படூஉ&lt;/l&gt;
-&lt;l n="20"&gt;&lt;subst&gt;&lt;del rend="overwritten"&gt;ம்&lt;/del&gt;&lt;add&gt;&lt;g ref="#kompu"/&gt;&lt;/add&gt;&lt;/subst&gt;மது முதிர்ந்த விளங்கொடிக் காதலி&lt;/l&gt;
-&lt;l n="21"&gt;விஞ்&lt;lb n="4" break="no"/&gt;சையி&lt;gap reason="lost" quantity="8" unit="character"/&gt; - விளங்கிழை தன்னையோர்&lt;/l&gt;
-&lt;l n="22"&gt;வஞ்சமின் மணிப்பல் லவத்திடை வைத்தேன்&lt;/l&gt;
-   &lt;/lg&gt;
+ <lg type="section" xml:id="MM7.14cd-40">
+<lg type="subsection" xml:id="MM7.14cd-22">
+<l n="14" part="F">றவன்வயி னுரைத்தபி</l>
+<l n="15">னுவவனம் புகுந்தாங் குறுதுயில் கொள்ளு<lb n="3" break="no"/>ஞ்</l>
+<l n="16">சு<gap reason="lost" quantity="7" unit="character"/>த் துயிலிடை நீக்கி</l>
+<l n="17">யிந்திர கோடணை யின்னகர்க் காண</l>
+<l n="18"><del rend="scribble"><g ref="#kompu"/></del>வ<subst><del rend="overwritten">ன்</del><add>ந்</add></subst>தே னஞ்ச மணிமே கலையா</l>
+<l n="19">னாகி<gap reason="lost" quantity="3" unit="character"/> முனிவே னறவழிப் படூஉ</l>
+<l n="20"><subst><del rend="overwritten">ம்</del><add><g ref="#kompu"/></add></subst>மது முதிர்ந்த விளங்கொடிக் காதலி</l>
+<l n="21">விஞ்<lb n="4" break="no"/>சையி<gap reason="lost" quantity="8" unit="character"/> - விளங்கிழை தன்னையோர்</l>
+<l n="22">வஞ்சமின் மணிப்பல் லவத்திடை வைத்தேன்</l>
+   </lg>
   
-  &lt;lg type="subsection" xml:id="MM7.23-32"&gt;
-&lt;l n="23"&gt;பண்டைப் பிறப்பும் பண்புற வுணர்ந்திங்&lt;/l&gt;
-&lt;l n="24"&gt;கின்றெழு நாளி லின்னகர் மருங்
-&lt;lb n="5"/&gt;
-கே&lt;/l&gt;
-&lt;l n="25"&gt;வந்து தோன்று ம&lt;gap reason="lost" quantity="10" unit="character"/&gt;&lt;/l&gt;
-&lt;l n="26"&gt;- ப்புமாண் செல்வக் காவற் பெய&lt;del rend="strikethrough"&gt;ர&lt;/del&gt;ரு&lt;/l&gt;
-&lt;l n="27"&gt;ரொளித்தொரு வெய்தினு முன்றிற மொழியா&lt;/l&gt;
-&lt;l n="28"&gt;ளாங்கவ ரின்னகர் புகுந்த வன்னா&lt;/l&gt;
-&lt;l n="29"&gt;ளீங்
-&lt;lb n="6"/&gt;
-கு நிகழ்வன வேதுப் பலவுள&lt;/l&gt;
-&lt;l n="30"&gt;மாதவி தனக்கிய&lt;gap reason="lost" quantity="10" unit="character"/&gt;&lt;/l&gt;
-&lt;l n="31"&gt;தமினின்மக ளெய்திய வண்ணமு&lt;/l&gt;
-&lt;l n="32"&gt;முரையாய் நீயவ ளென்றிற முணருந்&lt;/l&gt;
-        &lt;/lg&gt;
+  <lg type="subsection" xml:id="MM7.23-32">
+<l n="23">பண்டைப் பிறப்பும் பண்புற வுணர்ந்திங்</l>
+<l n="24">கின்றெழு நாளி லின்னகர் மருங்
+<lb n="5"/>
+கே</l>
+<l n="25">வந்து தோன்று ம<gap reason="lost" quantity="10" unit="character"/></l>
+<l n="26">- ப்புமாண் செல்வக் காவற் பெய<del rend="strikethrough">ர</del>ரு</l>
+<l n="27">ரொளித்தொரு வெய்தினு முன்றிற மொழியா</l>
+<l n="28">ளாங்கவ ரின்னகர் புகுந்த வன்னா</l>
+<l n="29">ளீங்
+<lb n="6"/>
+கு நிகழ்வன வேதுப் பலவுள</l>
+<l n="30">மாதவி தனக்கிய<gap reason="lost" quantity="10" unit="character"/></l>
+<l n="31">தமினின்மக ளெய்திய வண்ணமு</l>
+<l n="32">முரையாய் நீயவ ளென்றிற முணருந்</l>
+        </lg>
    
-  &lt;lg type="subsection" xml:id="MM7.33-40"&gt;
-&lt;l n="33"&gt;திரையிரும் பௌ
-&lt;lb n="7"/&gt;
-&lt;del rend="strikethrough"&gt;
-  &lt;gap reason="illegible" quantity="1" unit="character"/&gt;
-&lt;/del&gt;
-&lt;del rend="strikethrough"&gt;த&lt;/del&gt;
-&lt;del rend="strikethrough"&gt;த&lt;/del&gt;
- தெய்வமொன் றுண்டெனக்&lt;/l&gt;
-&lt;l n="34"&gt;கோவலன் கூறி யக்கொடி தன்னையென்&lt;/l&gt;
-&lt;l n="35"&gt;னாமஞ் செய்த நன்னா &lt;gap reason="lost" quantity="11" unit="character"/&gt;&lt;/l&gt;
-&lt;l n="36"&gt;யறக் கடுநவை யறுக்கு&lt;/l&gt;
-&lt;l n="37"&gt;மாபெருந் தவக்கொடி &lt;lb n="8"/&gt;யீன்றனை யென்றே&lt;/l&gt;
-&lt;l n="38"&gt;நனவே போலக் கனவகத் துரைத்தே&lt;/l&gt;
-&lt;l n="39"&gt;னீங்கி&lt;del rend="strikethrough"&gt;ன&lt;/del&gt;வ் வண்ண மாங்கவட் குரையென்&lt;/l&gt;
-&lt;l n="40"&gt;றந்தரத் தெழுந்தாங் கருந்&lt;g ref="#kompu"/&gt;&lt;gap reason="lost" quantity="11" unit="character"/&gt;&lt;/l&gt;
-            &lt;/lg&gt; 
-     &lt;/lg&gt; 
+  <lg type="subsection" xml:id="MM7.33-40">
+<l n="33">திரையிரும் பௌ
+<lb n="7"/>
+<del rend="strikethrough">
+  <gap reason="illegible" quantity="1" unit="character"/>
+</del>
+<del rend="strikethrough">த</del>
+<del rend="strikethrough">த</del>
+ தெய்வமொன் றுண்டெனக்</l>
+<l n="34">கோவலன் கூறி யக்கொடி தன்னையென்</l>
+<l n="35">னாமஞ் செய்த நன்னா <gap reason="lost" quantity="11" unit="character"/></l>
+<l n="36">யறக் கடுநவை யறுக்கு</l>
+<l n="37">மாபெருந் தவக்கொடி <lb n="8"/>யீன்றனை யென்றே</l>
+<l n="38">நனவே போலக் கனவகத் துரைத்தே</l>
+<l n="39">னீங்கி<del rend="strikethrough">ன</del>வ் வண்ண மாங்கவட் குரையென்</l>
+<l n="40">றந்தரத் தெழுந்தாங் கருந்<g ref="#kompu"/><gap reason="lost" quantity="11" unit="character"/></l>
+            </lg> 
+     </lg> 
    
-    &lt;lg type="section" xml:id="MM7.41–63"&gt;
-        &lt;lg type="subsection" xml:id="MM7.41–45"&gt;
-&lt;l n="41"&gt;ய ரெய்திய&lt;pb facs="34" n="15v"/&gt;&lt;lb n="1"/&gt; சுதமதி யெழுந்தாங்&lt;/l&gt;
-&lt;l n="42"&gt;ககன்மனை யரங்கத் தாசிரியர் தாம்மொடு&lt;/l&gt;
-&lt;l n="43"&gt;வகைதெரி மாக்கட்கு வட்டணை காட்டி&lt;/l&gt;
-&lt;l n="44"&gt;யாடல் புணர்க்கு மரங்கினியன் மகளிரிற்&lt;/l&gt;
-&lt;l n="45"&gt;கூடிய குயிலுவக்&lt;lb n="2"/&gt; கருவி&lt;gap reason="lost" quantity="7" unit="character"/&gt;&lt;/l&gt;
-   &lt;/lg&gt;         
-        &lt;lg type="subsection" xml:id="MM7.46–53"&gt;
-&lt;l n="46"&gt;ண்ணுக்கிளை பயிறரும் பண்ணியாழ்த் தீந்தொடை&lt;/l&gt;
-&lt;l n="47"&gt;கொளைவல் லாயமோ டிசைகூட் டுண்டு&lt;/l&gt;
-&lt;l n="48"&gt;வளைசேர் செங்கை மெல்விர லுதைத்த&lt;/l&gt;
-&lt;l n="49"&gt;வெம்மை&lt;lb n="3"/&gt;வேறாது தன்மையிற் றிரிபவும்&lt;/l&gt;
-&lt;l n="50"&gt;பண்பில் காதல பார&lt;gap reason="lost" quantity="6" unit="character"/&gt;&lt;/l&gt;
-&lt;l n="51"&gt;துண்கண் சிவந்தாங் கொல்குகொடி போன்று&lt;/l&gt;
-&lt;l n="52"&gt;தெருட்டவுந் தெருளா தூடலோடு துயில்வோர்&lt;/l&gt;
-&lt;l n="53"&gt;விரைப்&lt;lb n="4" break="no"/&gt;பூம் பள்ளி வீழ்துணை தழுவவுந்&lt;/l&gt;
-             &lt;/lg&gt; 
+    <lg type="section" xml:id="MM7.41–63">
+        <lg type="subsection" xml:id="MM7.41–45">
+<l n="41">ய ரெய்திய<pb facs="34" n="15v"/><milestone unit="folio" facs="34" n="15v"/><lb n="1"/> சுதமதி யெழுந்தாங்</l>
+<l n="42">ககன்மனை யரங்கத் தாசிரியர் தாம்மொடு</l>
+<l n="43">வகைதெரி மாக்கட்கு வட்டணை காட்டி</l>
+<l n="44">யாடல் புணர்க்கு மரங்கினியன் மகளிரிற்</l>
+<l n="45">கூடிய குயிலுவக்<lb n="2"/> கருவி<gap reason="lost" quantity="7" unit="character"/></l>
+   </lg>         
+        <lg type="subsection" xml:id="MM7.46–53">
+<l n="46">ண்ணுக்கிளை பயிறரும் பண்ணியாழ்த் தீந்தொடை</l>
+<l n="47">கொளைவல் லாயமோ டிசைகூட் டுண்டு</l>
+<l n="48">வளைசேர் செங்கை மெல்விர லுதைத்த</l>
+<l n="49">வெம்மை<lb n="3"/>வேறாது தன்மையிற் றிரிபவும்</l>
+<l n="50">பண்பில் காதல பார<gap reason="lost" quantity="6" unit="character"/></l>
+<l n="51">துண்கண் சிவந்தாங் கொல்குகொடி போன்று</l>
+<l n="52">தெருட்டவுந் தெருளா தூடலோடு துயில்வோர்</l>
+<l n="53">விரைப்<lb n="4" break="no"/>பூம் பள்ளி வீழ்துணை தழுவவுந்</l>
+             </lg> 
       
-       &lt;lg type="subsection" xml:id="MM7.54–63"&gt;    
-&lt;l n="54"&gt;தளர்நடை யாயமொடு தாங்கா தோடி&lt;/l&gt;
-&lt;l n="55"&gt;விளையாடு சிறுதே ரீர்த்துமெய் வருந்தி&lt;/l&gt;
-&lt;l n="56"&gt;யமளித் துஞ்சு மைம்படைத் தாலிக்&lt;/l&gt;
-&lt;l n="57"&gt;குதலைச் செவ்&lt;lb n="5" break="no"/&gt;வாய்க் குறுநடைப் புதல்வர்க்குக்&lt;/l&gt;
-&lt;l n="58"&gt;காவர்ப் பெண்டிர் கடிப்பகை யெறிந்து&lt;/l&gt;
-&lt;l n="59"&gt;தூபங் காட்டித் தூங்குதுயில் வதி&lt;subst&gt;&lt;del rend="strikethrough"&gt;யு&lt;/del&gt;&lt;add&gt;ய&lt;/add&gt;&lt;/subst&gt;வு&lt;/l&gt;
-&lt;l n="60"&gt;மிறையறை புறவு நிறைநீர்ப் புள்ளுங்&lt;/l&gt;
-&lt;l n="61"&gt;காவு&lt;del rend="scribble"&gt;&lt;gap reason="illegible" quantity="1" unit="character"/&gt;&lt;/del&gt;&lt;lb n="6" break="no"/&gt;றை பறவையு நாவு ளழுந்தி&lt;/l&gt;
-&lt;l n="62"&gt;விழவுக்களி யடங்கி முழவுக்கண் டுயின்று&lt;/l&gt;
-&lt;l n="63"&gt;பழவிறன் மூதூர்ப் பாயல்கொ ணடுநாட்&lt;/l&gt;
-       &lt;/lg&gt; 
-          &lt;/lg&gt; 
+       <lg type="subsection" xml:id="MM7.54–63">    
+<l n="54">தளர்நடை யாயமொடு தாங்கா தோடி</l>
+<l n="55">விளையாடு சிறுதே ரீர்த்துமெய் வருந்தி</l>
+<l n="56">யமளித் துஞ்சு மைம்படைத் தாலிக்</l>
+<l n="57">குதலைச் செவ்<lb n="5" break="no"/>வாய்க் குறுநடைப் புதல்வர்க்குக்</l>
+<l n="58">காவர்ப் பெண்டிர் கடிப்பகை யெறிந்து</l>
+<l n="59">தூபங் காட்டித் தூங்குதுயில் வதி<subst><del rend="strikethrough">யு</del><add>ய</add></subst>வு</l>
+<l n="60">மிறையறை புறவு நிறைநீர்ப் புள்ளுங்</l>
+<l n="61">காவு<del rend="scribble"><gap reason="illegible" quantity="1" unit="character"/></del><lb n="6" break="no"/>றை பறவையு நாவு ளழுந்தி</l>
+<l n="62">விழவுக்களி யடங்கி முழவுக்கண் டுயின்று</l>
+<l n="63">பழவிறன் மூதூர்ப் பாயல்கொ ணடுநாட்</l>
+       </lg> 
+          </lg> 
    
- &lt;lg type="section" xml:id="MM7.64–86"&gt;
- &lt;lg type="subsection" xml:id="MM7.64–72"&gt;         
-&lt;l n="64"&gt;கோமகன் கோயிற் குறுநீர்க் கன்னவன்&lt;/l&gt;
-&lt;l n="65"&gt;யாமங் கொள்&lt;lb n="7" break="no"/&gt;வோ ரேத்தொலி யரவமு&lt;/l&gt;
-&lt;l n="66"&gt;முறையுணின் றொடுங்கிய வுண்ணா வுயக்கத்து&lt;/l&gt;
-&lt;l n="67"&gt;நிறையழி யானை நெடுங்கூ விளியுந்&lt;/l&gt;
-&lt;l n="68"&gt;தேர்வழங்கு தெருவுஞ் சிற்றிடை முடுக்கரு&lt;/l&gt;
-&lt;l n="69"&gt;மூர்காப் பாள ரெறி&lt;lb n="8" break="no"/&gt;துடி யோதையு&lt;/l&gt;
-&lt;l n="70"&gt;முழங்குநீர் முன்றுறைக் கலம்புணர் கம்மியர்&lt;/l&gt;
-&lt;l n="71"&gt;துழந்த கள்ளின் றோப்பியுண் டயர்ந்து&lt;/l&gt;
-&lt;l n="72"&gt;பழஞ்செருக் குற்ற வனந்தர்ப் பாணியு&lt;/l&gt;
-       &lt;/lg&gt; 
+ <lg type="section" xml:id="MM7.64–86">
+ <lg type="subsection" xml:id="MM7.64–72">         
+<l n="64">கோமகன் கோயிற் குறுநீர்க் கன்னவன்</l>
+<l n="65">யாமங் கொள்<lb n="7" break="no"/>வோ ரேத்தொலி யரவமு</l>
+<l n="66">முறையுணின் றொடுங்கிய வுண்ணா வுயக்கத்து</l>
+<l n="67">நிறையழி யானை நெடுங்கூ விளியுந்</l>
+<l n="68">தேர்வழங்கு தெருவுஞ் சிற்றிடை முடுக்கரு</l>
+<l n="69">மூர்காப் பாள ரெறி<lb n="8" break="no"/>துடி யோதையு</l>
+<l n="70">முழங்குநீர் முன்றுறைக் கலம்புணர் கம்மியர்</l>
+<l n="71">துழந்த கள்ளின் றோப்பியுண் டயர்ந்து</l>
+<l n="72">பழஞ்செருக் குற்ற வனந்தர்ப் பாணியு</l>
+       </lg> 
    
-   &lt;lg type="subsection" xml:id="MM7.73–80"&gt;     
-&lt;l n="73"&gt;மா/மரவா/வர வாயக் கடிப்பகை யைய&lt;pb facs="35" n="16r" break="no"/&gt;&lt;lb n="1"/&gt;விக் கடிப்பகை&lt;/l&gt;
-&lt;l n="74"&gt;விரவிய மகளீ ரேந்திய தூமத்துப்&lt;/l&gt;
-&lt;l n="75"&gt;புதல்வர்ப் பயந்த புளிதுதீ ருமக்கத்&lt;/l&gt;
-&lt;l n="76"&gt;தா/ரவியன்  மகளிர் குளநாட் டரவமும்&lt;/l&gt;
-&lt;l n="77"&gt;வலித்த நெஞ்சி னாடவ ரன்றியும்&lt;/l&gt;&lt;lb n="2"/&gt;
-&lt;l n="78"&gt;புலிக்கணத் தன்னார் பூத சதுக்கத்துக்&lt;/l&gt;
-&lt;l n="79"&gt;கொடித்தேர் வேந்தன் கொற்றங் கொள்கென&lt;/l&gt;
-&lt;l n="80"&gt;விடிக்குரன் முழக்கத் திடும்பலி யோதையு&lt;/l&gt;
-      &lt;/lg&gt;
+   <lg type="subsection" xml:id="MM7.73–80">     
+<l n="73">மா/மரவா/வர வாயக் கடிப்பகை யைய<pb facs="35" n="16r" break="no"/><milestone unit="folio" facs="35" n="16r"/><lb n="1"/>விக் கடிப்பகை</l>
+<l n="74">விரவிய மகளீ ரேந்திய தூமத்துப்</l>
+<l n="75">புதல்வர்ப் பயந்த புளிதுதீ ருமக்கத்</l>
+<l n="76">தா/ரவியன்  மகளிர் குளநாட் டரவமும்</l>
+<l n="77">வலித்த நெஞ்சி னாடவ ரன்றியும்</l><lb n="2"/>
+<l n="78">புலிக்கணத் தன்னார் பூத சதுக்கத்துக்</l>
+<l n="79">கொடித்தேர் வேந்தன் கொற்றங் கொள்கென</l>
+<l n="80">விடிக்குரன் முழக்கத் திடும்பலி யோதையு</l>
+      </lg>
    
-    &lt;lg type="subsection" xml:id="MM7.81–86"&gt;      
-&lt;l n="81"&gt;மீற்றிளம் பெண்டீ ராற்றாப் பாலகர்&lt;/l&gt;&lt;lb n="3"/&gt;
-&lt;l n="82"&gt;கடுஞ்சூன் மகளீர் நெடும்பு ணுற்றோர்&lt;/l&gt;
-&lt;l n="83"&gt;தந்துயர் கெடுக்கு மந்திர மாக்கள்&lt;/l&gt;
-&lt;l n="84"&gt;மன்றப் பேய்மகள் வந்துகைக் கென&lt;/l&gt;
-&lt;l n="85"&gt;நின்றெறி பலியி னெடுங்குர லோதையும்&lt;/l&gt;
-&lt;l n="86"&gt;பல்வே றோ&lt;lb n="4" break="no"/&gt;தையும் பரந்தொருங் கிசைப்பக்&lt;/l&gt;
-   &lt;/lg&gt;   
-     &lt;/lg&gt;
+    <lg type="subsection" xml:id="MM7.81–86">      
+<l n="81">மீற்றிளம் பெண்டீ ராற்றாப் பாலகர்</l><lb n="3"/>
+<l n="82">கடுஞ்சூன் மகளீர் நெடும்பு ணுற்றோர்</l>
+<l n="83">தந்துயர் கெடுக்கு மந்திர மாக்கள்</l>
+<l n="84">மன்றப் பேய்மகள் வந்துகைக் கென</l>
+<l n="85">நின்றெறி பலியி னெடுங்குர லோதையும்</l>
+<l n="86">பல்வே றோ<lb n="4" break="no"/>தையும் பரந்தொருங் கிசைப்பக்</l>
+   </lg>   
+     </lg>
  
-     &lt;lg type="section" xml:id="MM7.87–93"&gt;   
-&lt;l n="87"&gt;கேட்டுளங் கலங்கிப் பூட்டிரு ளழுவத்து&lt;/l&gt;
-&lt;l n="88"&gt;முருந்&lt;subst&gt;&lt;del rend="overwritten"&gt;த்&lt;/del&gt;&lt;add&gt;&lt;g ref="#kompu"/&gt;&lt;/add&gt;&lt;/subst&gt;த் ரிளநதைக நீங்கிய பூம்பொழிற்&lt;/l&gt;
-&lt;l n="89"&gt;றிருந்தெயிற் குடபாற் சிறுபுழை போகி&lt;/l&gt;
-&lt;l n="90"&gt;மிக்க&lt;lb n="5" break="no"/&gt;மா தெய்வம் வியந்தெடுத் துரைத்த&lt;/l&gt;
-&lt;l n="91"&gt;சக்கர வாளக் கோட்டத் தாங்கட்&lt;/l&gt;
-&lt;l n="92"&gt;ப&lt;gap reason="lost" quantity="2" unit="character"/&gt;புகத் திறந்த பகுவாய் வாயி&lt;/l&gt;
-&lt;l n="93"&gt;னுலக வறவி யொருபுடை யிருத்தலுங்&lt;/l&gt;
- &lt;/lg&gt;      
+     <lg type="section" xml:id="MM7.87–93">   
+<l n="87">கேட்டுளங் கலங்கிப் பூட்டிரு ளழுவத்து</l>
+<l n="88">முருந்<subst><del rend="overwritten">த்</del><add><g ref="#kompu"/></add></subst>த் ரிளநதைக நீங்கிய பூம்பொழிற்</l>
+<l n="89">றிருந்தெயிற் குடபாற் சிறுபுழை போகி</l>
+<l n="90">மிக்க<lb n="5" break="no"/>மா தெய்வம் வியந்தெடுத் துரைத்த</l>
+<l n="91">சக்கர வாளக் கோட்டத் தாங்கட்</l>
+<l n="92">ப<gap reason="lost" quantity="2" unit="character"/>புகத் திறந்த பகுவாய் வாயி</l>
+<l n="93">னுலக வறவி யொருபுடை யிருத்தலுங்</l>
+ </lg>      
  
-    &lt;lg type="section" xml:id="MM7.94–110"&gt; 
-        &lt;lg type="subsection" xml:id="MM7.94–97"&gt;   
-&lt;l n="94"&gt;கந்துடை &lt;lb n="6"/&gt; நெடுநிலைக் காரணங் காட்டிய&lt;/l&gt;
-&lt;l n="95"&gt;வந்தி லெழுதிய வற்புதப் பாவை&lt;/l&gt;
-&lt;l n="96"&gt;மைத்தடங் கண்ணாள் மயங்கினள் வெருவத்&lt;/l&gt;
-&lt;l n="97"&gt;திப்பிய முரைக்குந் தெய்வக் கிளவி&lt;/l&gt;
-    &lt;/lg&gt;         
+    <lg type="section" xml:id="MM7.94–110"> 
+        <lg type="subsection" xml:id="MM7.94–97">   
+<l n="94">கந்துடை <lb n="6"/> நெடுநிலைக் காரணங் காட்டிய</l>
+<l n="95">வந்தி லெழுதிய வற்புதப் பாவை</l>
+<l n="96">மைத்தடங் கண்ணாள் மயங்கினள் வெருவத்</l>
+<l n="97">திப்பிய முரைக்குந் தெய்வக் கிளவி</l>
+    </lg>         
  
-      &lt;lg type="subsection" xml:id="MM7.98–102"&gt;   
-&lt;l n="98"&gt;யிரவி வ&lt;lb n="7" break="no"/&gt;ன்ம னொருபெரு மகளே&lt;/l&gt;
-&lt;l n="99"&gt;துரகத் தானைத் துச்சயன் றேவி&lt;/l&gt;
-&lt;l n="100"&gt;தயங்கிணர்க் கோதைத் தாரை சாவுற&lt;/l&gt;
-&lt;l n="101"&gt;மயங்கில யானைமுன் மன்னுயிர் நீத்தோய்&lt;/l&gt;
-&lt;l n="102"&gt;காராளர் சண்பையிற் கௌசிக&lt;lb n="8" break="no"/&gt;ன் மகளே&lt;/l&gt;
-      &lt;/lg&gt; 
+      <lg type="subsection" xml:id="MM7.98–102">   
+<l n="98">யிரவி வ<lb n="7" break="no"/>ன்ம னொருபெரு மகளே</l>
+<l n="99">துரகத் தானைத் துச்சயன் றேவி</l>
+<l n="100">தயங்கிணர்க் கோதைத் தாரை சாவுற</l>
+<l n="101">மயங்கில யானைமுன் மன்னுயிர் நீத்தோய்</l>
+<l n="102">காராளர் சண்பையிற் கௌசிக<lb n="8" break="no"/>ன் மகளே</l>
+      </lg> 
       
-         &lt;lg type="subsection" xml:id="MM7.103–110"&gt; 
-&lt;l n="103"&gt;மாருத வேகனோ டின்னகர் புகுந்து&lt;/l&gt;
-&lt;l n="104"&gt;தாரை தவ்வை தன்னொடு கூடிய&lt;/l&gt;
-&lt;l n="105"&gt;வீரை யாகிய&lt;/l&gt;
-&lt;l n="108"&gt; நினக்கிளை யாள்வரு&lt;/l&gt;
-&lt;l n="109"&gt;மஞ்சலென் றுரைத்த வவ்வுரை கேட்டு&lt;/l&gt;
-&lt;l n="110"&gt;நெஞ்சு நடுக்குறூஉ&lt;pb facs="36" n="16v"/&gt;&lt;lb n="1"/&gt; நேரிழை நல்லாள்&lt;/l&gt;
-        &lt;/lg&gt;     
-        &lt;/lg&gt;    
+         <lg type="subsection" xml:id="MM7.103–110"> 
+<l n="103">மாருத வேகனோ டின்னகர் புகுந்து</l>
+<l n="104">தாரை தவ்வை தன்னொடு கூடிய</l>
+<l n="105">வீரை யாகிய</l>
+<l n="108"> நினக்கிளை யாள்வரு</l>
+<l n="109">மஞ்சலென் றுரைத்த வவ்வுரை கேட்டு</l>
+<l n="110">நெஞ்சு நடுக்குறூஉ<pb facs="36" n="16v"/><milestone unit="folio" facs="36" n="16v"/><lb n="1"/> நேரிழை நல்லாள்</l>
+        </lg>     
+        </lg>    
       
-      &lt;lg type="section" xml:id="MM7.111–126"&gt;   
-          &lt;lg type="subsection" xml:id="MM7.111–118"&gt;        
-&lt;l n="111"&gt;காவ லாளர் கண்டுயில் கொள்ளத்&lt;/l&gt;
-&lt;l n="112"&gt;தூமெனச் சேக்கைத் துயில்கண் விழப்ப&lt;/l&gt;
-&lt;l n="113"&gt;வலம்புரிச் சங்கம் வறிதெழுந் தார்ப்பப்&lt;/l&gt;
-&lt;l n="114"&gt;பொலம்புரிச் சங்கம் &lt;lb n="2"/&gt; பொருளொடு முழங்கப்&lt;/l&gt;
-&lt;l n="115"&gt;புகர்முக வாரண நெடுங்கூ வி&lt;subst&gt;&lt;del rend="overwritten"&gt;ழி&lt;/del&gt;&lt;add&gt;ளி&lt;/add&gt;&lt;/subst&gt;ப்பப்&lt;/l&gt;
-&lt;l n="116"&gt;பொறிமயிர் வாரணங் குறுங்கூ விளிப்பப்&lt;/l&gt;
-&lt;l n="117"&gt;பணைநிலைப் புரவி பலவெழுந் தார்ப்பப்&lt;/l&gt;
-&lt;l n="118"&gt;பணைநிலைப் புள்ளும்&lt;lb n="3"/&gt;பலவெழுந் தார்ப்பப்&lt;/l&gt;
-       &lt;/lg&gt;         
+      <lg type="section" xml:id="MM7.111–126">   
+          <lg type="subsection" xml:id="MM7.111–118">        
+<l n="111">காவ லாளர் கண்டுயில் கொள்ளத்</l>
+<l n="112">தூமெனச் சேக்கைத் துயில்கண் விழப்ப</l>
+<l n="113">வலம்புரிச் சங்கம் வறிதெழுந் தார்ப்பப்</l>
+<l n="114">பொலம்புரிச் சங்கம் <lb n="2"/> பொருளொடு முழங்கப்</l>
+<l n="115">புகர்முக வாரண நெடுங்கூ வி<subst><del rend="overwritten">ழி</del><add>ளி</add></subst>ப்பப்</l>
+<l n="116">பொறிமயிர் வாரணங் குறுங்கூ விளிப்பப்</l>
+<l n="117">பணைநிலைப் புரவி பலவெழுந் தார்ப்பப்</l>
+<l n="118">பணைநிலைப் புள்ளும்<lb n="3"/>பலவெழுந் தார்ப்பப்</l>
+       </lg>         
   
-          &lt;lg type="subsection" xml:id="MM7.119–126"&gt;        
-&lt;l n="119"&gt;பூம்பொழி லர்கைப் புள்ளொலி சிறப்பப்&lt;/l&gt;
-&lt;l n="120"&gt;பூங்கொடி யார்கைப் புள்ளொலி சிறப்பக்&lt;/l&gt;
-&lt;l n="121"&gt;கடவுட் படிகைப் பூப்பலி கடிகொளக்&lt;/l&gt;
-&lt;l n="122"&gt;கலம்பகர் பீடிகைப் பூப்பலி&lt;lb n="4"/&gt; கடிகொளக்&lt;/l&gt;
-&lt;l n="123"&gt;குயிலுவர் கடை&lt;g ref="#kompu"/&gt;&lt;gap reason="lost" quantity="4" unit="character"/&gt; பண்ணியம் பரந்தெழக்&lt;/l&gt;
-&lt;l n="124"&gt;கொடுப்போர்க் கடைதொறும் பண்ணியம் பரந்தெழ&lt;/l&gt;
-&lt;l n="125"&gt;வூர்துயி லெடுப்ப வுரவுநீ ரழுவத்துக்&lt;/l&gt;
-&lt;l n="126"&gt;காரிருள் சீயத்&lt;lb n="5" break="no"/&gt;துக் கதிரவன் முளைத்தலு&lt;/l&gt;
-   &lt;/lg&gt; 
-           &lt;/lg&gt;
+          <lg type="subsection" xml:id="MM7.119–126">        
+<l n="119">பூம்பொழி லர்கைப் புள்ளொலி சிறப்பப்</l>
+<l n="120">பூங்கொடி யார்கைப் புள்ளொலி சிறப்பக்</l>
+<l n="121">கடவுட் படிகைப் பூப்பலி கடிகொளக்</l>
+<l n="122">கலம்பகர் பீடிகைப் பூப்பலி<lb n="4"/> கடிகொளக்</l>
+<l n="123">குயிலுவர் கடை<g ref="#kompu"/><gap reason="lost" quantity="4" unit="character"/> பண்ணியம் பரந்தெழக்</l>
+<l n="124">கொடுப்போர்க் கடைதொறும் பண்ணியம் பரந்தெழ</l>
+<l n="125">வூர்துயி லெடுப்ப வுரவுநீ ரழுவத்துக்</l>
+<l n="126">காரிருள் சீயத்<lb n="5" break="no"/>துக் கதிரவன் முளைத்தலு</l>
+   </lg> 
+           </lg>
    
-        &lt;lg type="section" xml:id="MM7.127–134"&gt;   
-&lt;l n="127"&gt;மேவறு மஞ்ஞையி னனந்தடி வருந்த&lt;/l&gt;
-&lt;l n="128"&gt;மாநகர் வீதி மருங்கிற் போகிறப்&lt;/l&gt;
-&lt;l n="129"&gt;போகி&lt;choice&gt;&lt;unclear&gt;ற&lt;/unclear&gt;&lt;unclear&gt;ய&lt;/unclear&gt;&lt;/choice&gt; கங்குலிற் புகுந்ததை யெல்லா&lt;/l&gt;
-&lt;l n="130"&gt;மாதவி தனக்கு வழுவின்&lt;lb n="6"/&gt; றுரைத்தலு&lt;/l&gt;
-&lt;l n="131"&gt;நன்மணி யிழந்த நாகம் போன்றவ&lt;/l&gt;
-&lt;l n="132"&gt;டன்&lt;gap reason="lost" quantity="11" unit="character"/&gt;துய ருழப்ப&lt;/l&gt;
-&lt;l n="133"&gt;வின்னுயி ரிழந்த யாக்கை யிருந்த&lt;/l&gt;
-&lt;l n="134"&gt;நன்னிய துரைத்த சுதமதி தானென் &lt;g ref="#pcl"/&gt;&lt;/l&gt;
-&lt;/lg&gt;
+        <lg type="section" xml:id="MM7.127–134">   
+<l n="127">மேவறு மஞ்ஞையி னனந்தடி வருந்த</l>
+<l n="128">மாநகர் வீதி மருங்கிற் போகிறப்</l>
+<l n="129">போகி<choice><unclear>ற</unclear><unclear>ய</unclear></choice> கங்குலிற் புகுந்ததை யெல்லா</l>
+<l n="130">மாதவி தனக்கு வழுவின்<lb n="6"/> றுரைத்தலு</l>
+<l n="131">நன்மணி யிழந்த நாகம் போன்றவ</l>
+<l n="132">டன்<gap reason="lost" quantity="11" unit="character"/>துய ருழப்ப</l>
+<l n="133">வின்னுயி ரிழந்த யாக்கை யிருந்த</l>
+<l n="134">நன்னிய துரைத்த சுதமதி தானென் <g ref="#pcl"/></l>
+</lg>
    
-&lt;p&gt;&lt;seg function="completion-statement"&gt;&lt;lb n="7"/&gt;யேழாவது துயில் எழுப்பிய காதை முற்றும் &lt;g ref="#pcs"/&gt;::&lt;/seg&gt;&lt;/p&gt;
+<p><seg function="completion-statement"><lb n="7"/>யேழாவது துயில் எழுப்பிய காதை முற்றும் <g ref="#pcs"/>::</seg></p>
   
-   &lt;/lg&gt; 
-  &lt;/body&gt;</text><text corresp="#T10">&lt;body xml:lang="ta-Taml"&gt;
-&lt;pb facs="36" n="16v"/&gt;
-&lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;எட்டாவது மணிப்பல்லவத்துத் துயருற்ற காதை&lt;/seg&gt;
-&lt;/fw&gt;
+   </lg> 
+  </body></text><text corresp="#T10" xml:lang="ta-Taml"><body xml:lang="ta-Taml">
+<pb facs="36" n="16v"/>
+<fw place="left-margin">
+    <seg function="intertitle">எட்டாவது மணிப்பல்லவத்துத் துயருற்ற காதை</seg>
+</fw>
 
-&lt;lg xml:id="MM8"&gt;
-    &lt;l n="1"&gt;...&lt;/l&gt;
-    &lt;l n="2"&gt;...&lt;/l&gt;
-&lt;/lg&gt;
+<lg xml:id="MM8">
+    <l n="1">...</l>
+    <l n="2">...</l>
+</lg>
 
 
-&lt;pb facs="38" n="17v"/&gt;
-&lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;ஒன்பதாவது பீடிகை கண்டு பிறப்புணர்ந்த காதை&lt;/seg&gt;
-&lt;/fw&gt;
+<pb facs="38" n="17v"/>
+<fw place="left-margin">
+    <seg function="intertitle">ஒன்பதாவது பீடிகை கண்டு பிறப்புணர்ந்த காதை</seg>
+</fw>
 
-&lt;lg xml:id="MM9"&gt;
-    &lt;l n="1"&gt;...&lt;/l&gt;
-    &lt;l n="2"&gt;...&lt;/l&gt;
-&lt;/lg&gt;
+<lg xml:id="MM9">
+    <l n="1">...</l>
+    <l n="2">...</l>
+</lg>
 
 
-&lt;pb facs="41" n="19r"/&gt;
-&lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;பத்தாவது மந்திரங் கொடுத்த காதை&lt;/seg&gt;
-&lt;/fw&gt;
+<pb facs="41" n="19r"/>
+<fw place="left-margin">
+    <seg function="intertitle">பத்தாவது மந்திரங் கொடுத்த காதை</seg>
+</fw>
 
-&lt;lg xml:id="MM10"&gt;
-    &lt;l n="1"&gt;...&lt;/l&gt;
-    &lt;l n="2"&gt;...&lt;/l&gt;
-&lt;/lg&gt;
+<lg xml:id="MM10">
+    <l n="1">...</l>
+    <l n="2">...</l>
+</lg>
 
 
-&lt;pb facs="44" n="20v"/&gt;
-&lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;பதினொன்றாவது பாத்திரம்பெற்ற காதை&lt;/seg&gt;
-&lt;/fw&gt;
+<pb facs="44" n="20v"/>
+<fw place="left-margin">
+    <seg function="intertitle">பதினொன்றாவது பாத்திரம்பெற்ற காதை</seg>
+</fw>
 
-&lt;lg xml:id="MM11"&gt;
-    &lt;l n="1"&gt;...&lt;/l&gt;
-    &lt;l n="2"&gt;...&lt;/l&gt;
-&lt;/lg&gt;
+<lg xml:id="MM11">
+    <l n="1">...</l>
+    <l n="2">...</l>
+</lg>
 
 
-&lt;pb facs="48" n="22v"/&gt;
-&lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;பனிரெண்டாவது அறவணர்த்தொழுத காதை&lt;/seg&gt;
-&lt;/fw&gt;
+<pb facs="48" n="22v"/>
+<fw place="left-margin">
+    <seg function="intertitle">பனிரெண்டாவது அறவணர்த்தொழுத காதை</seg>
+</fw>
 
-&lt;lg xml:id="MM12"&gt;
-    &lt;l n="1"&gt;...&lt;/l&gt;
-    &lt;l n="2"&gt;...&lt;/l&gt;
-&lt;/lg&gt;
+<lg xml:id="MM12">
+    <l n="1">...</l>
+    <l n="2">...</l>
+</lg>
 
 
-&lt;pb facs="52" n="24v"/&gt;
-&lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;பதின்மூன்றாவது ஆபத்திரன் றிறமறிதல் காதை&lt;/seg&gt;
-&lt;/fw&gt;
+<pb facs="52" n="24v"/>
+<fw place="left-margin">
+    <seg function="intertitle">பதின்மூன்றாவது ஆபத்திரன் றிறமறிதல் காதை</seg>
+</fw>
 
-&lt;lg xml:id="MM13"&gt;
-    &lt;l n="1"&gt;...&lt;/l&gt;
-    &lt;l n="2"&gt;...&lt;/l&gt;
-&lt;/lg&gt;
+<lg xml:id="MM13">
+    <l n="1">...</l>
+    <l n="2">...</l>
+</lg>
 
 
-&lt;pb facs="55" n="26r"/&gt;
-&lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;பதினாலாவது பாத்திரமரபு கூடிய காதை&lt;/seg&gt;
-&lt;/fw&gt;
+<pb facs="55" n="26r"/>
+<fw place="left-margin">
+    <seg function="intertitle">பதினாலாவது பாத்திரமரபு கூடிய காதை</seg>
+</fw>
 
-&lt;lg xml:id="MM14"&gt;
-    &lt;l n="1"&gt;...&lt;/l&gt;
-    &lt;l n="2"&gt;...&lt;/l&gt;
-&lt;/lg&gt;
+<lg xml:id="MM14">
+    <l n="1">...</l>
+    <l n="2">...</l>
+</lg>
 
 
-&lt;pb facs="59" n="28r"/&gt;
-&lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;பதினைந்தாவது பாத்திரங்கொண்டு பிச்சைபுக்க காதை&lt;/seg&gt;
-&lt;/fw&gt;
+<pb facs="59" n="28r"/>
+<fw place="left-margin">
+    <seg function="intertitle">பதினைந்தாவது பாத்திரங்கொண்டு பிச்சைபுக்க காதை</seg>
+</fw>
 
-&lt;lg xml:id="MM15"&gt;
-    &lt;l n="1"&gt;...&lt;/l&gt;
-    &lt;l n="2"&gt;...&lt;/l&gt;
-&lt;/lg&gt;
+<lg xml:id="MM15">
+    <l n="1">...</l>
+    <l n="2">...</l>
+</lg>
 
 
-&lt;pb facs="62" n="29v"/&gt;
-&lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;பதினாறாவது ஆதிரை பிச்சையிட்ட காதை&lt;/seg&gt;
-&lt;/fw&gt;
+<pb facs="62" n="29v"/>
+<fw place="left-margin">
+    <seg function="intertitle">பதினாறாவது ஆதிரை பிச்சையிட்ட காதை</seg>
+</fw>
 
-&lt;lg xml:id="MM16"&gt;
-    &lt;l n="1"&gt;...&lt;/l&gt;
-    &lt;l n="2"&gt;...&lt;/l&gt;
-&lt;/lg&gt;
+<lg xml:id="MM16">
+    <l n="1">...</l>
+    <l n="2">...</l>
+</lg>
 
 
-&lt;pb facs="65" n="31r"/&gt;
-&lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;பதினேழாவது உலகவறவி புக்க காதை&lt;/seg&gt;
-&lt;/fw&gt;
+<pb facs="65" n="31r"/>
+<fw place="left-margin">
+    <seg function="intertitle">பதினேழாவது உலகவறவி புக்க காதை</seg>
+</fw>
 
-&lt;lg xml:id="MM17"&gt;
-    &lt;l n="1"&gt;...&lt;/l&gt;
-    &lt;l n="2"&gt;...&lt;/l&gt;
-&lt;/lg&gt;
+<lg xml:id="MM17">
+    <l n="1">...</l>
+    <l n="2">...</l>
+</lg>
 
 
-&lt;pb facs="69" n="33r"/&gt;
-&lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;பதினெட்டாவது உதையகுமரன் அம்பலம் புக்க காதை&lt;/seg&gt;
-&lt;/fw&gt;
+<pb facs="69" n="33r"/>
+<fw place="left-margin">
+    <seg function="intertitle">பதினெட்டாவது உதையகுமரன் அம்பலம் புக்க காதை</seg>
+</fw>
 
-&lt;lg xml:id="MM18"&gt;
-    &lt;l n="1"&gt;...&lt;/l&gt;
-    &lt;l n="2"&gt;...&lt;/l&gt;
-&lt;/lg&gt;
+<lg xml:id="MM18">
+    <l n="1">...</l>
+    <l n="2">...</l>
+</lg>
 
 
-&lt;pb facs="75" n="36r"/&gt;
-&lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;பதினொன்பதாவது சிறைகோட்ட மறக்கோட்ட மாக்கிய காதை&lt;/seg&gt;
-&lt;/fw&gt;
+<pb facs="75" n="36r"/>
+<fw place="left-margin">
+    <seg function="intertitle">பதினொன்பதாவது சிறைகோட்ட மறக்கோட்ட மாக்கிய காதை</seg>
+</fw>
 
-&lt;lg xml:id="MM19"&gt;
-    &lt;l n="1"&gt;...&lt;/l&gt;
-    &lt;l n="2"&gt;...&lt;/l&gt;
-&lt;/lg&gt;
+<lg xml:id="MM19">
+    <l n="1">...</l>
+    <l n="2">...</l>
+</lg>
 
 
-&lt;pb facs="81" n="39r"/&gt;
-&lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;இருபத்தாவது உதையகுமரனைக் காஞ்சனன் வாளாலெறிந்த காதை&lt;/seg&gt;
-&lt;/fw&gt;
+<pb facs="81" n="39r"/>
+<fw place="left-margin">
+    <seg function="intertitle">இருபத்தாவது உதையகுமரனைக் காஞ்சனன் வாளாலெறிந்த காதை</seg>
+</fw>
 
-&lt;lg xml:id="MM20"&gt;
-    &lt;l n="1"&gt;...&lt;/l&gt;
-    &lt;l n="2"&gt;...&lt;/l&gt;
-&lt;/lg&gt;
+<lg xml:id="MM20">
+    <l n="1">...</l>
+    <l n="2">...</l>
+</lg>
 
 
-&lt;pb facs="85" n="41r"/&gt;
-&lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;இருபத்தொன்றாவது கந்தற்பாவை வருவதுரைத்த காதை&lt;/seg&gt;
-&lt;/fw&gt;
+<pb facs="85" n="41r"/>
+<fw place="left-margin">
+    <seg function="intertitle">இருபத்தொன்றாவது கந்தற்பாவை வருவதுரைத்த காதை</seg>
+</fw>
 
-&lt;lg xml:id="MM21"&gt;
-    &lt;l n="1"&gt;...&lt;/l&gt;
-    &lt;l n="2"&gt;...&lt;/l&gt;
-&lt;/lg&gt;
+<lg xml:id="MM21">
+    <l n="1">...</l>
+    <l n="2">...</l>
+</lg>
 
 
-&lt;pb facs="91" n="44r"/&gt;
-&lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;இருபத்திரண்டாவது சிறைசெய்த காதை&lt;/seg&gt;
-&lt;/fw&gt;
+<pb facs="91" n="44r"/>
+<fw place="left-margin">
+    <seg function="intertitle">இருபத்திரண்டாவது சிறைசெய்த காதை</seg>
+</fw>
 
-&lt;lg xml:id="MM22"&gt;
-    &lt;l n="1"&gt;...&lt;/l&gt;
-    &lt;l n="2"&gt;...&lt;/l&gt;
-&lt;/lg&gt;
+<lg xml:id="MM22">
+    <l n="1">...</l>
+    <l n="2">...</l>
+</lg>
 
 
-&lt;pb facs="98" n="47v"/&gt;
-&lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;இருபத்துமூன்றாவது சிறைவிடு காதை&lt;/seg&gt;
-&lt;/fw&gt;
+<pb facs="98" n="47v"/>
+<fw place="left-margin">
+    <seg function="intertitle">இருபத்துமூன்றாவது சிறைவிடு காதை</seg>
+</fw>
 
-&lt;lg xml:id="MM23"&gt;
-    &lt;l n="1"&gt;...&lt;/l&gt;
-    &lt;l n="2"&gt;...&lt;/l&gt;
-&lt;/lg&gt;
+<lg xml:id="MM23">
+    <l n="1">...</l>
+    <l n="2">...</l>
+</lg>
 
 
-&lt;pb facs="102" n="49v"/&gt;
-&lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;இருபத்துநாலாவது ஆபுத்திரனாடடைந்த காதை&lt;/seg&gt;
-&lt;/fw&gt;
+<pb facs="102" n="49v"/>
+<fw place="left-margin">
+    <seg function="intertitle">இருபத்துநாலாவது ஆபுத்திரனாடடைந்த காதை</seg>
+</fw>
 
-&lt;lg xml:id="MM24"&gt;
-    &lt;l n="1"&gt;...&lt;/l&gt;
-    &lt;l n="2"&gt;...&lt;/l&gt;
-&lt;/lg&gt;
+<lg xml:id="MM24">
+    <l n="1">...</l>
+    <l n="2">...</l>
+</lg>
 
 
-&lt;pb facs="108" n="52v"/&gt;
-&lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;இருபத்தைந்தாவது ஆபுத்திரனொடு மணிபவலமடைந்த காதை&lt;/seg&gt;
-&lt;/fw&gt;
+<pb facs="108" n="52v"/>
+<fw place="left-margin">
+    <seg function="intertitle">இருபத்தைந்தாவது ஆபுத்திரனொடு மணிபவலமடைந்த காதை</seg>
+</fw>
 
-&lt;lg xml:id="MM25"&gt;
-    &lt;l n="1"&gt;...&lt;/l&gt;
-    &lt;l n="2"&gt;...&lt;/l&gt;
-&lt;/lg&gt;
+<lg xml:id="MM25">
+    <l n="1">...</l>
+    <l n="2">...</l>
+</lg>
 
 
-&lt;pb facs="116" n="56v"/&gt;
-&lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;இருபத்தாறாவது வஞ்சிமாநகர் புக்க காதை&lt;/seg&gt;
-&lt;/fw&gt;
+<pb facs="116" n="56v"/>
+<fw place="left-margin">
+    <seg function="intertitle">இருபத்தாறாவது வஞ்சிமாநகர் புக்க காதை</seg>
+</fw>
 
-&lt;lg xml:id="MM26"&gt;
-    &lt;l n="1"&gt;...&lt;/l&gt;
-    &lt;l n="2"&gt;...&lt;/l&gt;
-&lt;/lg&gt;
+<lg xml:id="MM26">
+    <l n="1">...</l>
+    <l n="2">...</l>
+</lg>
 
 
-&lt;pb facs="119" n="58r"/&gt;
-&lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;இருபத்தேழாவது சமையக்கணக்கர் கந்திறங்கேட்ட காதை&lt;/seg&gt;
-&lt;/fw&gt;
+<pb facs="119" n="58r"/>
+<fw place="left-margin">
+    <seg function="intertitle">இருபத்தேழாவது சமையக்கணக்கர் கந்திறங்கேட்ட காதை</seg>
+</fw>
 
-&lt;lg xml:id="MM27"&gt;
-    &lt;l n="1"&gt;...&lt;/l&gt;
-    &lt;l n="2"&gt;...&lt;/l&gt;
-&lt;/lg&gt;
+<lg xml:id="MM27">
+    <l n="1">...</l>
+    <l n="2">...</l>
+</lg>
 
 
-&lt;pb facs="128" n="62v"/&gt;
-&lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;இருபத்தெட்டாவது கச்சிமாநகர் புக்க காதை&lt;/seg&gt;
-&lt;/fw&gt;
+<pb facs="128" n="62v"/>
+<fw place="left-margin">
+    <seg function="intertitle">இருபத்தெட்டாவது கச்சிமாநகர் புக்க காதை</seg>
+</fw>
 
-&lt;lg xml:id="MM28"&gt;
-    &lt;l n="1"&gt;...&lt;/l&gt;
-    &lt;l n="2"&gt;...&lt;/l&gt;
-&lt;/lg&gt;
+<lg xml:id="MM28">
+    <l n="1">...</l>
+    <l n="2">...</l>
+</lg>
 
 
-&lt;pb facs="136" n="66v"/&gt;
-&lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;இருபத்தொன்பதாவது தவத்திறம்பூண்டு தருமங்கேட்ட காதை&lt;/seg&gt;
-&lt;/fw&gt;
+<pb facs="136" n="66v"/>
+<fw place="left-margin">
+    <seg function="intertitle">இருபத்தொன்பதாவது தவத்திறம்பூண்டு தருமங்கேட்ட காதை</seg>
+</fw>
 
-&lt;lg xml:id="MM29"&gt;
-    &lt;l n="1"&gt;...&lt;/l&gt;
-    &lt;l n="2"&gt;...&lt;/l&gt;
-&lt;/lg&gt;
+<lg xml:id="MM29">
+    <l n="1">...</l>
+    <l n="2">...</l>
+</lg>
 
 
-&lt;pb facs="150" n="73v"/&gt;
-&lt;fw place="left-margin"&gt;
-    &lt;seg function="intertitle"&gt;முப்பத்தாவது பவத்திறமறுகெனப் பாவைநேற்ற காதை&lt;/seg&gt;
-&lt;/fw&gt;
+<pb facs="150" n="73v"/>
+<fw place="left-margin">
+    <seg function="intertitle">முப்பத்தாவது பவத்திறமறுகெனப் பாவைநேற்ற காதை</seg>
+</fw>
 
-&lt;lg xml:id="MM30"&gt;
-    &lt;l n="1"&gt;...&lt;/l&gt;
-    &lt;l n="2"&gt;...&lt;/l&gt;
-&lt;/lg&gt;
+<lg xml:id="MM30">
+    <l n="1">...</l>
+    <l n="2">...</l>
+</lg>
  
 
-  &lt;pb facs="158" n="77v"/&gt;
-  &lt;lb n="1-5"/&gt;&lt;gap reason="ellipsis"/&gt;
-  &lt;lb n="6"/&gt;&lt;gap reason="ellipsis"/&gt; &lt;seg function="explicit"&gt;&lt;lg&gt;&lt;l&gt;பவத்திற மறுகெனப் பாவைநோற் றனளென் =&lt;/l&gt;&lt;/lg&gt;&lt;/seg&gt; &lt;seg function="colophon"&gt;&lt;seg function="completion-statement"&gt;பவத்திற மறுகெனப் பாவைநோற்ற காதை முற்றும்= =&lt;/seg&gt; &lt;seg function="completion-statement"&gt;மணிமேகலை முற்றியது &lt;g ref="#end_of_text"/&gt;&lt;/seg&gt; &lt;seg function="blessing"&gt;ஆசாரியன்
-    &lt;lb n="7"/&gt;திருவடிகளே சரணம் &lt;g ref="#end_of_text"/&gt; &lt;g ref="#pcs"/&gt; &lt;g ref="#pcs"/&gt;&lt;/seg&gt;&lt;/seg&gt;   
-  &lt;/body&gt;</text></TEI>
+  <pb facs="158" n="77v"/>
+  <lb n="1-5"/><gap reason="ellipsis"/>
+  <lb n="6"/><gap reason="ellipsis"/> <seg function="explicit"><lg><l>பவத்திற மறுகெனப் பாவைநோற் றனளென் =</l></lg></seg> <seg function="colophon"><seg function="completion-statement">பவத்திற மறுகெனப் பாவைநோற்ற காதை முற்றும்= =</seg> <seg function="completion-statement">மணிமேகலை முற்றியது <g ref="#end_of_text"/></seg> <seg function="blessing">ஆசாரியன்
+    <lb n="7"/>திருவடிகளே சரணம் <g ref="#end_of_text"/> <g ref="#pcs"/> <g ref="#pcs"/></seg></seg>   
+  </body></text></TEI>
