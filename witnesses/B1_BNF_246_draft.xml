@@ -29,12 +29,13 @@
 </title><author>&lt;seg xml:lang="en"&gt;NA&lt;/seg&gt;</author><textLang mainLang="tam"/><filiation><p>C1 	Palm-leaf manuscript from the UVSL [78].  
 C2 	Palm-leaf manuscript from the UVSL [95].  
 C3 	Palm-leaf manuscript from the UVSL [166].  
-G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem><msItem synch="#U2" xml:id="T2" defective="false" class="#kappiyam"><title>&lt;title xml:lang="ta"&gt;Maṇimēkalai Mūlam&lt;/title&gt;&lt;seg xml:lang="en"&gt;: &lt;/seg&gt;&lt;term xml:lang="ta"&gt;patikam&lt;/term&gt;&lt;seg xml:lang="en"&gt; and Cantos 1–30, palm-leaf manuscript (B1)&lt;/seg&gt;
+G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem><msItem synch="#U2" xml:id="T2" defective="false" class="#kappiyam"><title>&lt;title xml:lang="ta"&gt;Maṇimēkalai Mūlam: patikam&lt;/title&gt;&lt;seg xml:lang="en"&gt;(palm-leaf manuscript B1)&lt;/seg&gt;
 
 </title><author>Maturaik Kūlavāṇikaṉ Cāttaṉār</author><textLang mainLang="tam"/><filiation><p>C1 	Palm-leaf manuscript from the UVSL [78].  
 C2 	Palm-leaf manuscript from the UVSL [95].  
 C3 	Palm-leaf manuscript from the UVSL [166].  
-G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem></msContents>
+G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem><msItem synch="#U2" xml:id="T3" defective="false" class="#kappiyam"><title>&lt;title xml:lang="ta"&gt;Maṇimēkalai Mūlam: mutalāvatu viḻāvaṟai kātai&lt;/title&gt;
+</title><author>Maturaik Kūlavāṇikaṉ Cāttaṉār</author><textLang mainLang="tam"/></msItem><msItem synch="#U2" xml:id="T4" defective="false" class="#kappiyam"><title>&lt;title xml:lang="ta"&gt;Maṇimēkalai Mūlam: Iraṇṭāvatu Ūralar Uraitta kātai&lt;/title&gt;</title><author>Maturaik Kūlavāṇikaṉ Cāttaṉār</author><textLang mainLang="tam"/></msItem><msItem synch="#U2" xml:id="T5" defective="false" class="#kappiyam"><title>&lt;title xml:lang="ta"&gt;Maṇimēkalai Mūlam: mūṉṟāvatu malar vaṉampuku kātai&lt;/title&gt;</title><textLang mainLang="tam"/></msItem><msItem xml:id="T6" defective="false" class="#kappiyam"><title>&lt;title xml:lang="ta"&gt;Maṇimēkalai Mūlam: nālāvatu paḷikkaṟai pukka kātai&lt;/title&gt;</title><textLang mainLang="tam"/></msItem><msItem xml:id="T7" defective="false" class="#kappiyam"><title>&lt;title xml:lang="ta"&gt;Maṇimēkalai Mūlam: Aintāvātu maṇimēkalāteyvan tōṉṟiya kātai&lt;/title&gt;</title><textLang mainLang="tam"/></msItem><msItem synch="#U2" xml:id="T8" defective="false" class="#kappiyam"><title>&lt;title xml:lang="ta"&gt;Maṇimēkalai Mūlam: Āṟāvatu cakkaravāḷak kōṭṭam uraitta kātai&lt;/title&gt;</title><textLang mainLang="tam"/></msItem><msItem synch="#U2" xml:id="T9" defective="false" class="#kappiyam"><title>&lt;title xml:lang="ta"&gt;Maṇimēkalai Mūlam: Eḻāvatu tuyileḻuppiya kātai&lt;/title&gt;</title><textLang mainLang="tam"/></msItem><msItem synch="#U2" xml:id="T10" defective="false" class="#kappiyam"><title>&lt;title xml:lang="ta"&gt;Maṇimēkalai Mūlam: Cantos 8–30&lt;/title&gt;</title><textLang mainLang="tam"/></msItem></msContents>
                <physDesc>
                   
                   
@@ -118,7 +119,9 @@ G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem></msCont
       
    <encodingDesc><p>Transcribed in the same script as the manuscript viz. in Tamil Unicode. 
 
-&lt;emph rend="bold"&gt;General&lt;/emph&gt; ― Unmarked length of &lt;foreign&gt;ō&lt;/foreign&gt; and &lt;foreign&gt;ē&lt;/foreign&gt; supplied. Unmarked &lt;foreign&gt;puḷḷi&lt;/foreign&gt; supplied. Conjectural reading (text unclear) between parentheses. Supplied reading (text lost) between square brackets. Alternative readings separated by slash. &lt;emph rend="bold"&gt;In transliteration&lt;/emph&gt; ― Unmarked elided overshort &lt;foreign&gt;u&lt;/foreign&gt; supplied as an apostrophe. Uppercase for initial vowels. Symbols between curly brackets. &lt;emph rend="bold"&gt;Abbreviations&lt;/emph&gt; ― c = column; f = folio; lf = library foliation; lm = left margin; r = recto; rm = right margin; u / U followed by a number = unit (codicological and/or textual); v = verso.              </p></encodingDesc><xenoData type="webannotation"><![CDATA[[]]]></xenoData><revisionDesc>
+&lt;emph rend="bold"&gt;General&lt;/emph&gt; ― Unmarked length of &lt;foreign&gt;ō&lt;/foreign&gt; and &lt;foreign&gt;ē&lt;/foreign&gt; supplied. Unmarked &lt;foreign&gt;puḷḷi&lt;/foreign&gt; supplied. Conjectural reading (text unclear) between parentheses. Supplied reading (text lost) between square brackets. Alternative readings separated by slash. &lt;emph rend="bold"&gt;In transliteration&lt;/emph&gt; ― Unmarked elided overshort &lt;foreign&gt;u&lt;/foreign&gt; supplied as an apostrophe. Uppercase for initial vowels. Symbols between curly brackets. &lt;emph rend="bold"&gt;Abbreviations&lt;/emph&gt; ― c = column; f = folio; lf = library foliation; lm = left margin; r = recto; rm = right margin; u / U followed by a number = unit (codicological and/or textual); v = verso.  
+
+The verse of the  &lt;foreign&gt;mūlam&lt;/foreign&gt; is encoded according to &lt;foreign&gt;cīr&lt;/foreign&gt; split (as opposed to word-split). </p></encodingDesc><xenoData type="webannotation"><![CDATA[[]]]></xenoData><revisionDesc>
          
       <change when="2022-07">Record created and revised by &lt;persName&gt;Emmanuel FRANCIS&lt;/persName&gt;. Version 1, July 2022.</change><change when="2022-11">Revised and enlarged by &lt;persName&gt;Emmanuel FRANCIS&lt;/persName&gt; after examination of the original manuscript. Version 2, November 2022.</change><change when="2026-12">Revised and enlarged by &lt;persName&gt;Iona MACGREGOR&lt;/persName&gt; including the addition of transcriptions of Cantos 0–10. Version 3, December 2026.</change></revisionDesc></teiHeader>
    
@@ -163,6 +166,10 @@ G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem></msCont
  	&lt;/lg&gt; 
  &lt;/lg&gt;  
       
+
+         
+
+&lt;/body&gt;</text><text synch="#U2" corresp="#T3">&lt;body xml:lang="ta-Taml"&gt;
 &lt;pb facs="8" n="2v"/&gt;
 &lt;fw place="left-margin"&gt;
     &lt;seg xml:id="MM1-title" function="intertitle" n="1"&gt;முதலாவது விழாவறை காதை&lt;/seg&gt;
@@ -176,8 +183,7 @@ G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem></msCont
 &lt;/lg&gt;  
 &lt;/lg&gt; 
  &lt;/lg&gt;  
-
-
+  &lt;/body&gt;</text><text synch="#U2" corresp="#T4">&lt;body xml:lang="ta-Taml"&gt;
 &lt;pb facs="10" n="3v"/&gt;
 &lt;fw place="left-margin"&gt;
     &lt;seg xml:id="MM2-title" function="intertitle" n="2"&gt;இரண்டாவது ஊரலர் உரைத்த காதை&lt;/seg&gt;
@@ -191,9 +197,8 @@ G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem></msCont
 &lt;/lg&gt;  
 &lt;/lg&gt; 
  &lt;/lg&gt;
-
-
-&lt;pb facs="12" n="4v"/&gt;
+  &lt;/body&gt;</text><text synch="#U2" corresp="#T5">&lt;pb facs="12" n="4v"/&gt;
+&lt;body xml:lang="ta-Taml"&gt;
 &lt;fw place="left-margin"&gt;
     &lt;seg xml:id="MM3-title" function="intertitle" n="3"&gt;மூன்றாவது மலர் வனம்புகு காதை&lt;/seg&gt;
 &lt;/fw&gt;
@@ -206,7 +211,7 @@ G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem></msCont
 &lt;/lg&gt;
 &lt;/lg&gt;
  &lt;/lg&gt;
-
+&lt;/body&gt;</text><text synch="#U1" corresp="#T6">&lt;body xml:lang="ta-Taml"&gt;
 &lt;pb facs="17" n="7r"/&gt;
 &lt;fw place="left-margin"&gt;
     &lt;seg xml:id="MM4-title" function="intertitle"&gt;நாலாவது பளிக்கறை புக்க காதை&lt;/seg&gt;
@@ -220,7 +225,7 @@ G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem></msCont
 &lt;/lg&gt;
 &lt;/lg&gt;
  &lt;/lg&gt;
-
+  &lt;/body&gt;</text><text synch="#U2" corresp="#T7">&lt;body xml:lang="ta-Taml"&gt;
 &lt;pb facs="21" n="9r"/&gt;
 &lt;fw place="left-margin"&gt;
     &lt;seg xml:id="MM5-title" function="intertitle"&gt;ஐந்தாவாது மணிமேகலாதெய்வன் தோன்றிய காதை&lt;/seg&gt;
@@ -234,7 +239,7 @@ G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem></msCont
 &lt;/lg&gt;
 &lt;/lg&gt;
   &lt;/lg&gt;
-
+  &lt;/body&gt;</text><text synch="#U2" corresp="#T8">&lt;body xml:lang="ta-Taml"&gt;
 &lt;pb facs="25" n="11r"/&gt;
 &lt;fw place="left-margin"&gt;
     &lt;seg xml:id="MM6-title" function="intertitle"&gt;ஆறாவது சக்கரவாளக் கோட்டம் உரைத்த காதை&lt;/seg&gt;
@@ -248,47 +253,229 @@ G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem></msCont
 &lt;/lg&gt;
 &lt;/lg&gt;
   &lt;/lg&gt;
-
-&lt;pb facs="32" n="14v"/&gt;
+  &lt;/body&gt;</text><text synch="#U2" corresp="#T9">&lt;body xml:lang="ta-Taml"&gt;
+  
+&lt;milestone unit="folio" facs="32" n="14v"/&gt;&lt;pb facs="32" n="14v"/&gt;
+  
 &lt;fw place="left-margin"&gt;
     &lt;seg xml:id="MM7-title" function="intertitle"&gt;ஏழாவது துயிலெழுப்பிய காதை&lt;/seg&gt;
 &lt;/fw&gt;
 
 &lt;lg type="canto" xml:id="MM7"&gt;
   &lt;lg type="section" xml:id="MM7.1–14ab"&gt;
-    &lt;lb n="7"/&gt;
-&lt;l n="1"&gt;மணிமே கலைதனை மணிபல் லவத்திடை&lt;/l&gt;
+    &lt;lg type="subsection" xml:id="MM7.1–7ab"&gt;
+ &lt;lb n="7"/&gt;&lt;l n="1"&gt;மணிமே கலைதனை மணிபல் லவத்திடை&lt;/l&gt;
 &lt;l n="2"&gt;மணிமே கலாதெய்வம் வைத்து நீங்கி&lt;/l&gt;
 &lt;l n="3"&gt;மணிமே கலைதனை மலர்ப்பொழிற் கண்ட&lt;/l&gt;
 &lt;l n="4"&gt;வுதைய&lt;lb n="8" break="no"/&gt;குமர னுறுதுய ரெய்திக்&lt;/l&gt;
 &lt;l n="5"&gt;கங்குல் கழியிலென் கையகத் தாளெனப்&lt;/l&gt;
 &lt;l n="6"&gt;பொங்குமெல் லமளியிற் பொருந்தா திருந்தோன்&lt;/l&gt;
-&lt;l n="7"&gt;முன்னர்த் தோன்&lt;pb facs="33" n="15r" break="no"/&gt;&lt;lb n="1"/&gt;றிய மன்னவன் மகனே&lt;/l&gt;
+&lt;l n="7"&gt;முன்னர்த் தோன்&lt;pb facs="33" n="15r" break="no"/&gt;&lt;lb n="1"/&gt;றிய&lt;/l&gt; 
+  &lt;/lg&gt;
+    
+    &lt;lg type="subsection" xml:id="MM7.7ab–14ab"&gt;
+&lt;l n="7"&gt;மன்னவன் மகனே&lt;/l&gt;
 &lt;l n="8"&gt;கோநிலை திரிந்திடிற் கோணிலை திரியுங்&lt;/l&gt;
 &lt;l n="9"&gt;கோணிலை திரிந்திடின் மாரிவறங் கூரு&lt;/l&gt;
 &lt;l n="10"&gt;மாரிவறங் கூரின் மன்னுயி ரில்லை&lt;/l&gt;
 &lt;l n="11"&gt;மன்னுயி ரெ&lt;lb n="2" break="no"/&gt;&lt;gap reason="lost" unit="character" quantity="7"/&gt;ள் வேந்தன்&lt;/l&gt;
-
-  
-    &lt;l n="14" part="I"&gt;வவத்திற மொழிகென்&lt;/l&gt;
+&lt;l n="12"&gt;றன்னுயி ரென்னுந் தகுதியின் றாகுந்&lt;/l&gt;
+&lt;l n="13"&gt;தவத்திறம் பூண்டோ டன்மேல் வைத்த&lt;/l&gt;
+&lt;l n="14" part="I"&gt;வவத்திற மொ&lt;unclear reason="rubbed"&gt;ழிகெ&lt;/unclear&gt;ன்&lt;/l&gt; 
 &lt;/lg&gt;
-    
-&lt;lg type="section" xml:id="MM7.14cd-40"&gt;
-    &lt;l n="14" part="F"&gt;றவன்வயி னுரைத்தபி&lt;/l&gt;
-    &lt;!-- Lines 15–40 --&gt;
-&lt;/lg&gt;
-&lt;lg type="subsection" xml:id="MM7.14cd-22"&gt;
-            ...
-        &lt;/lg&gt;
-        &lt;lg type="subsection" xml:id="MM7.23-32"&gt;
-            ...
-        &lt;/lg&gt;
-        &lt;lg type="subsection" xml:id="MM7.33-40"&gt;
-            ...
-        &lt;/lg&gt;
     &lt;/lg&gt;
-
-
+      
+ &lt;lg type="section" xml:id="MM7.14cd-40"&gt;
+&lt;lg type="subsection" xml:id="MM7.14cd-22"&gt;
+&lt;l n="14" part="F"&gt;றவன்வயி னுரைத்தபி&lt;/l&gt;
+&lt;l n="15"&gt;னுவவனம் புகுந்தாங் குறுதுயில் கொள்ளு&lt;lb n="3" break="no"/&gt;ஞ்&lt;/l&gt;
+&lt;l n="16"&gt;சு&lt;gap reason="lost" quantity="7" unit="character"/&gt;த் துயிலிடை நீக்கி&lt;/l&gt;
+&lt;l n="17"&gt;யிந்திர கோடணை யின்னகர்க் காண&lt;/l&gt;
+&lt;l n="18"&gt;&lt;del rend="scribble"&gt;&lt;g ref="#kompu"/&gt;&lt;/del&gt;வ&lt;subst&gt;&lt;del rend="overwritten"&gt;ன்&lt;/del&gt;&lt;add&gt;ந்&lt;/add&gt;&lt;/subst&gt;தே னஞ்ச மணிமே கலையா&lt;/l&gt;
+&lt;l n="19"&gt;னாகி&lt;gap reason="lost" quantity="3" unit="character"/&gt; முனிவே னறவழிப் படூஉ&lt;/l&gt;
+&lt;l n="20"&gt;&lt;subst&gt;&lt;del rend="overwritten"&gt;ம்&lt;/del&gt;&lt;add&gt;&lt;g ref="#kompu"/&gt;&lt;/add&gt;&lt;/subst&gt;மது முதிர்ந்த விளங்கொடிக் காதலி&lt;/l&gt;
+&lt;l n="21"&gt;விஞ்&lt;lb n="4" break="no"/&gt;சையி&lt;gap reason="lost" quantity="8" unit="character"/&gt; - விளங்கிழை தன்னையோர்&lt;/l&gt;
+&lt;l n="22"&gt;வஞ்சமின் மணிப்பல் லவத்திடை வைத்தேன்&lt;/l&gt;
+   &lt;/lg&gt;
+  
+  &lt;lg type="subsection" xml:id="MM7.23-32"&gt;
+&lt;l n="23"&gt;பண்டைப் பிறப்பும் பண்புற வுணர்ந்திங்&lt;/l&gt;
+&lt;l n="24"&gt;கின்றெழு நாளி லின்னகர் மருங்
+&lt;lb n="5"/&gt;
+கே&lt;/l&gt;
+&lt;l n="25"&gt;வந்து தோன்று ம&lt;gap reason="lost" quantity="10" unit="character"/&gt;&lt;/l&gt;
+&lt;l n="26"&gt;- ப்புமாண் செல்வக் காவற் பெய&lt;del rend="strikethrough"&gt;ர&lt;/del&gt;ரு&lt;/l&gt;
+&lt;l n="27"&gt;ரொளித்தொரு வெய்தினு முன்றிற மொழியா&lt;/l&gt;
+&lt;l n="28"&gt;ளாங்கவ ரின்னகர் புகுந்த வன்னா&lt;/l&gt;
+&lt;l n="29"&gt;ளீங்
+&lt;lb n="6"/&gt;
+கு நிகழ்வன வேதுப் பலவுள&lt;/l&gt;
+&lt;l n="30"&gt;மாதவி தனக்கிய&lt;gap reason="lost" quantity="10" unit="character"/&gt;&lt;/l&gt;
+&lt;l n="31"&gt;தமினின்மக ளெய்திய வண்ணமு&lt;/l&gt;
+&lt;l n="32"&gt;முரையாய் நீயவ ளென்றிற முணருந்&lt;/l&gt;
+        &lt;/lg&gt;
+   
+  &lt;lg type="subsection" xml:id="MM7.33-40"&gt;
+&lt;l n="33"&gt;திரையிரும் பௌ
+&lt;lb n="7"/&gt;
+&lt;del rend="strikethrough"&gt;
+  &lt;gap reason="illegible" quantity="1" unit="character"/&gt;
+&lt;/del&gt;
+&lt;del rend="strikethrough"&gt;த&lt;/del&gt;
+&lt;del rend="strikethrough"&gt;த&lt;/del&gt;
+ தெய்வமொன் றுண்டெனக்&lt;/l&gt;
+&lt;l n="34"&gt;கோவலன் கூறி யக்கொடி தன்னையென்&lt;/l&gt;
+&lt;l n="35"&gt;னாமஞ் செய்த நன்னா &lt;gap reason="lost" quantity="11" unit="character"/&gt;&lt;/l&gt;
+&lt;l n="36"&gt;யறக் கடுநவை யறுக்கு&lt;/l&gt;
+&lt;l n="37"&gt;மாபெருந் தவக்கொடி &lt;lb n="8"/&gt;யீன்றனை யென்றே&lt;/l&gt;
+&lt;l n="38"&gt;நனவே போலக் கனவகத் துரைத்தே&lt;/l&gt;
+&lt;l n="39"&gt;னீங்கி&lt;del rend="strikethrough"&gt;ன&lt;/del&gt;வ் வண்ண மாங்கவட் குரையென்&lt;/l&gt;
+&lt;l n="40"&gt;றந்தரத் தெழுந்தாங் கருந்&lt;g ref="#kompu"/&gt;&lt;gap reason="lost" quantity="11" unit="character"/&gt;&lt;/l&gt;
+            &lt;/lg&gt; 
+     &lt;/lg&gt; 
+   
+    &lt;lg type="section" xml:id="MM7.41–63"&gt;
+        &lt;lg type="subsection" xml:id="MM7.41–45"&gt;
+&lt;l n="41"&gt;ய ரெய்திய&lt;pb facs="34" n="15v"/&gt;&lt;lb n="1"/&gt; சுதமதி யெழுந்தாங்&lt;/l&gt;
+&lt;l n="42"&gt;ககன்மனை யரங்கத் தாசிரியர் தாம்மொடு&lt;/l&gt;
+&lt;l n="43"&gt;வகைதெரி மாக்கட்கு வட்டணை காட்டி&lt;/l&gt;
+&lt;l n="44"&gt;யாடல் புணர்க்கு மரங்கினியன் மகளிரிற்&lt;/l&gt;
+&lt;l n="45"&gt;கூடிய குயிலுவக்&lt;lb n="2"/&gt; கருவி&lt;gap reason="lost" quantity="7" unit="character"/&gt;&lt;/l&gt;
+   &lt;/lg&gt;         
+        &lt;lg type="subsection" xml:id="MM7.46–53"&gt;
+&lt;l n="46"&gt;ண்ணுக்கிளை பயிறரும் பண்ணியாழ்த் தீந்தொடை&lt;/l&gt;
+&lt;l n="47"&gt;கொளைவல் லாயமோ டிசைகூட் டுண்டு&lt;/l&gt;
+&lt;l n="48"&gt;வளைசேர் செங்கை மெல்விர லுதைத்த&lt;/l&gt;
+&lt;l n="49"&gt;வெம்மை&lt;lb n="3"/&gt;வேறாது தன்மையிற் றிரிபவும்&lt;/l&gt;
+&lt;l n="50"&gt;பண்பில் காதல பார&lt;gap reason="lost" quantity="6" unit="character"/&gt;&lt;/l&gt;
+&lt;l n="51"&gt;துண்கண் சிவந்தாங் கொல்குகொடி போன்று&lt;/l&gt;
+&lt;l n="52"&gt;தெருட்டவுந் தெருளா தூடலோடு துயில்வோர்&lt;/l&gt;
+&lt;l n="53"&gt;விரைப்&lt;lb n="4" break="no"/&gt;பூம் பள்ளி வீழ்துணை தழுவவுந்&lt;/l&gt;
+             &lt;/lg&gt; 
+      
+       &lt;lg type="subsection" xml:id="MM7.54–63"&gt;    
+&lt;l n="54"&gt;தளர்நடை யாயமொடு தாங்கா தோடி&lt;/l&gt;
+&lt;l n="55"&gt;விளையாடு சிறுதே ரீர்த்துமெய் வருந்தி&lt;/l&gt;
+&lt;l n="56"&gt;யமளித் துஞ்சு மைம்படைத் தாலிக்&lt;/l&gt;
+&lt;l n="57"&gt;குதலைச் செவ்&lt;lb n="5" break="no"/&gt;வாய்க் குறுநடைப் புதல்வர்க்குக்&lt;/l&gt;
+&lt;l n="58"&gt;காவர்ப் பெண்டிர் கடிப்பகை யெறிந்து&lt;/l&gt;
+&lt;l n="59"&gt;தூபங் காட்டித் தூங்குதுயில் வதி&lt;subst&gt;&lt;del rend="strikethrough"&gt;யு&lt;/del&gt;&lt;add&gt;ய&lt;/add&gt;&lt;/subst&gt;வு&lt;/l&gt;
+&lt;l n="60"&gt;மிறையறை புறவு நிறைநீர்ப் புள்ளுங்&lt;/l&gt;
+&lt;l n="61"&gt;காவு&lt;del rend="scribble"&gt;&lt;gap reason="illegible" quantity="1" unit="character"/&gt;&lt;/del&gt;&lt;lb n="6" break="no"/&gt;றை பறவையு நாவு ளழுந்தி&lt;/l&gt;
+&lt;l n="62"&gt;விழவுக்களி யடங்கி முழவுக்கண் டுயின்று&lt;/l&gt;
+&lt;l n="63"&gt;பழவிறன் மூதூர்ப் பாயல்கொ ணடுநாட்&lt;/l&gt;
+       &lt;/lg&gt; 
+          &lt;/lg&gt; 
+   
+ &lt;lg type="section" xml:id="MM7.64–86"&gt;
+ &lt;lg type="subsection" xml:id="MM7.64–72"&gt;         
+&lt;l n="64"&gt;கோமகன் கோயிற் குறுநீர்க் கன்னவன்&lt;/l&gt;
+&lt;l n="65"&gt;யாமங் கொள்&lt;lb n="7" break="no"/&gt;வோ ரேத்தொலி யரவமு&lt;/l&gt;
+&lt;l n="66"&gt;முறையுணின் றொடுங்கிய வுண்ணா வுயக்கத்து&lt;/l&gt;
+&lt;l n="67"&gt;நிறையழி யானை நெடுங்கூ விளியுந்&lt;/l&gt;
+&lt;l n="68"&gt;தேர்வழங்கு தெருவுஞ் சிற்றிடை முடுக்கரு&lt;/l&gt;
+&lt;l n="69"&gt;மூர்காப் பாள ரெறி&lt;lb n="8" break="no"/&gt;துடி யோதையு&lt;/l&gt;
+&lt;l n="70"&gt;முழங்குநீர் முன்றுறைக் கலம்புணர் கம்மியர்&lt;/l&gt;
+&lt;l n="71"&gt;துழந்த கள்ளின் றோப்பியுண் டயர்ந்து&lt;/l&gt;
+&lt;l n="72"&gt;பழஞ்செருக் குற்ற வனந்தர்ப் பாணியு&lt;/l&gt;
+       &lt;/lg&gt; 
+   
+   &lt;lg type="subsection" xml:id="MM7.73–80"&gt;     
+&lt;l n="73"&gt;மா/மரவா/வர வாயக் கடிப்பகை யைய&lt;pb facs="35" n="16r" break="no"/&gt;&lt;lb n="1"/&gt;விக் கடிப்பகை&lt;/l&gt;
+&lt;l n="74"&gt;விரவிய மகளீ ரேந்திய தூமத்துப்&lt;/l&gt;
+&lt;l n="75"&gt;புதல்வர்ப் பயந்த புளிதுதீ ருமக்கத்&lt;/l&gt;
+&lt;l n="76"&gt;தா/ரவியன்  மகளிர் குளநாட் டரவமும்&lt;/l&gt;
+&lt;l n="77"&gt;வலித்த நெஞ்சி னாடவ ரன்றியும்&lt;/l&gt;&lt;lb n="2"/&gt;
+&lt;l n="78"&gt;புலிக்கணத் தன்னார் பூத சதுக்கத்துக்&lt;/l&gt;
+&lt;l n="79"&gt;கொடித்தேர் வேந்தன் கொற்றங் கொள்கென&lt;/l&gt;
+&lt;l n="80"&gt;விடிக்குரன் முழக்கத் திடும்பலி யோதையு&lt;/l&gt;
+      &lt;/lg&gt;
+   
+    &lt;lg type="subsection" xml:id="MM7.81–86"&gt;      
+&lt;l n="81"&gt;மீற்றிளம் பெண்டீ ராற்றாப் பாலகர்&lt;/l&gt;&lt;lb n="3"/&gt;
+&lt;l n="82"&gt;கடுஞ்சூன் மகளீர் நெடும்பு ணுற்றோர்&lt;/l&gt;
+&lt;l n="83"&gt;தந்துயர் கெடுக்கு மந்திர மாக்கள்&lt;/l&gt;
+&lt;l n="84"&gt;மன்றப் பேய்மகள் வந்துகைக் கென&lt;/l&gt;
+&lt;l n="85"&gt;நின்றெறி பலியி னெடுங்குர லோதையும்&lt;/l&gt;
+&lt;l n="86"&gt;பல்வே றோ&lt;lb n="4" break="no"/&gt;தையும் பரந்தொருங் கிசைப்பக்&lt;/l&gt;
+   &lt;/lg&gt;   
+     &lt;/lg&gt;
+ 
+     &lt;lg type="section" xml:id="MM7.87–93"&gt;   
+&lt;l n="87"&gt;கேட்டுளங் கலங்கிப் பூட்டிரு ளழுவத்து&lt;/l&gt;
+&lt;l n="88"&gt;முருந்&lt;subst&gt;&lt;del rend="overwritten"&gt;த்&lt;/del&gt;&lt;add&gt;&lt;g ref="#kompu"/&gt;&lt;/add&gt;&lt;/subst&gt;த் ரிளநதைக நீங்கிய பூம்பொழிற்&lt;/l&gt;
+&lt;l n="89"&gt;றிருந்தெயிற் குடபாற் சிறுபுழை போகி&lt;/l&gt;
+&lt;l n="90"&gt;மிக்க&lt;lb n="5" break="no"/&gt;மா தெய்வம் வியந்தெடுத் துரைத்த&lt;/l&gt;
+&lt;l n="91"&gt;சக்கர வாளக் கோட்டத் தாங்கட்&lt;/l&gt;
+&lt;l n="92"&gt;ப&lt;gap reason="lost" quantity="2" unit="character"/&gt;புகத் திறந்த பகுவாய் வாயி&lt;/l&gt;
+&lt;l n="93"&gt;னுலக வறவி யொருபுடை யிருத்தலுங்&lt;/l&gt;
+ &lt;/lg&gt;      
+ 
+    &lt;lg type="section" xml:id="MM7.94–110"&gt; 
+        &lt;lg type="subsection" xml:id="MM7.94–97"&gt;   
+&lt;l n="94"&gt;கந்துடை &lt;lb n="6"/&gt; நெடுநிலைக் காரணங் காட்டிய&lt;/l&gt;
+&lt;l n="95"&gt;வந்தி லெழுதிய வற்புதப் பாவை&lt;/l&gt;
+&lt;l n="96"&gt;மைத்தடங் கண்ணாள் மயங்கினள் வெருவத்&lt;/l&gt;
+&lt;l n="97"&gt;திப்பிய முரைக்குந் தெய்வக் கிளவி&lt;/l&gt;
+    &lt;/lg&gt;         
+ 
+      &lt;lg type="subsection" xml:id="MM7.98–102"&gt;   
+&lt;l n="98"&gt;யிரவி வ&lt;lb n="7" break="no"/&gt;ன்ம னொருபெரு மகளே&lt;/l&gt;
+&lt;l n="99"&gt;துரகத் தானைத் துச்சயன் றேவி&lt;/l&gt;
+&lt;l n="100"&gt;தயங்கிணர்க் கோதைத் தாரை சாவுற&lt;/l&gt;
+&lt;l n="101"&gt;மயங்கில யானைமுன் மன்னுயிர் நீத்தோய்&lt;/l&gt;
+&lt;l n="102"&gt;காராளர் சண்பையிற் கௌசிக&lt;lb n="8" break="no"/&gt;ன் மகளே&lt;/l&gt;
+      &lt;/lg&gt; 
+      
+         &lt;lg type="subsection" xml:id="MM7.103–110"&gt; 
+&lt;l n="103"&gt;மாருத வேகனோ டின்னகர் புகுந்து&lt;/l&gt;
+&lt;l n="104"&gt;தாரை தவ்வை தன்னொடு கூடிய&lt;/l&gt;
+&lt;l n="105"&gt;வீரை யாகிய&lt;/l&gt;
+&lt;l n="108"&gt; நினக்கிளை யாள்வரு&lt;/l&gt;
+&lt;l n="109"&gt;மஞ்சலென் றுரைத்த வவ்வுரை கேட்டு&lt;/l&gt;
+&lt;l n="110"&gt;நெஞ்சு நடுக்குறூஉ&lt;pb facs="36" n="16v"/&gt;&lt;lb n="1"/&gt; நேரிழை நல்லாள்&lt;/l&gt;
+        &lt;/lg&gt;     
+        &lt;/lg&gt;    
+      
+      &lt;lg type="section" xml:id="MM7.111–126"&gt;   
+          &lt;lg type="subsection" xml:id="MM7.111–118"&gt;        
+&lt;l n="111"&gt;காவ லாளர் கண்டுயில் கொள்ளத்&lt;/l&gt;
+&lt;l n="112"&gt;தூமெனச் சேக்கைத் துயில்கண் விழப்ப&lt;/l&gt;
+&lt;l n="113"&gt;வலம்புரிச் சங்கம் வறிதெழுந் தார்ப்பப்&lt;/l&gt;
+&lt;l n="114"&gt;பொலம்புரிச் சங்கம் &lt;lb n="2"/&gt; பொருளொடு முழங்கப்&lt;/l&gt;
+&lt;l n="115"&gt;புகர்முக வாரண நெடுங்கூ வி&lt;subst&gt;&lt;del rend="overwritten"&gt;ழி&lt;/del&gt;&lt;add&gt;ளி&lt;/add&gt;&lt;/subst&gt;ப்பப்&lt;/l&gt;
+&lt;l n="116"&gt;பொறிமயிர் வாரணங் குறுங்கூ விளிப்பப்&lt;/l&gt;
+&lt;l n="117"&gt;பணைநிலைப் புரவி பலவெழுந் தார்ப்பப்&lt;/l&gt;
+&lt;l n="118"&gt;பணைநிலைப் புள்ளும்&lt;lb n="3"/&gt;பலவெழுந் தார்ப்பப்&lt;/l&gt;
+       &lt;/lg&gt;         
+  
+          &lt;lg type="subsection" xml:id="MM7.119–126"&gt;        
+&lt;l n="119"&gt;பூம்பொழி லர்கைப் புள்ளொலி சிறப்பப்&lt;/l&gt;
+&lt;l n="120"&gt;பூங்கொடி யார்கைப் புள்ளொலி சிறப்பக்&lt;/l&gt;
+&lt;l n="121"&gt;கடவுட் படிகைப் பூப்பலி கடிகொளக்&lt;/l&gt;
+&lt;l n="122"&gt;கலம்பகர் பீடிகைப் பூப்பலி&lt;lb n="4"/&gt; கடிகொளக்&lt;/l&gt;
+&lt;l n="123"&gt;குயிலுவர் கடை&lt;g ref="#kompu"/&gt;&lt;gap reason="lost" quantity="4" unit="character"/&gt; பண்ணியம் பரந்தெழக்&lt;/l&gt;
+&lt;l n="124"&gt;கொடுப்போர்க் கடைதொறும் பண்ணியம் பரந்தெழ&lt;/l&gt;
+&lt;l n="125"&gt;வூர்துயி லெடுப்ப வுரவுநீ ரழுவத்துக்&lt;/l&gt;
+&lt;l n="126"&gt;காரிருள் சீயத்&lt;lb n="5" break="no"/&gt;துக் கதிரவன் முளைத்தலு&lt;/l&gt;
+   &lt;/lg&gt; 
+           &lt;/lg&gt;
+   
+        &lt;lg type="section" xml:id="MM7.127–134"&gt;   
+&lt;l n="127"&gt;மேவறு மஞ்ஞையி னனந்தடி வருந்த&lt;/l&gt;
+&lt;l n="128"&gt;மாநகர் வீதி மருங்கிற் போகிறப்&lt;/l&gt;
+&lt;l n="129"&gt;போகி&lt;choice&gt;&lt;unclear&gt;ற&lt;/unclear&gt;&lt;unclear&gt;ய&lt;/unclear&gt;&lt;/choice&gt; கங்குலிற் புகுந்ததை யெல்லா&lt;/l&gt;
+&lt;l n="130"&gt;மாதவி தனக்கு வழுவின்&lt;lb n="6"/&gt; றுரைத்தலு&lt;/l&gt;
+&lt;l n="131"&gt;நன்மணி யிழந்த நாகம் போன்றவ&lt;/l&gt;
+&lt;l n="132"&gt;டன்&lt;gap reason="lost" quantity="11" unit="character"/&gt;துய ருழப்ப&lt;/l&gt;
+&lt;l n="133"&gt;வின்னுயி ரிழந்த யாக்கை யிருந்த&lt;/l&gt;
+&lt;l n="134"&gt;நன்னிய துரைத்த சுதமதி தானென் &lt;g ref="#pcl"/&gt;&lt;/l&gt;
+&lt;/lg&gt;
+   
+&lt;p&gt;&lt;seg function="completion-statement"&gt;&lt;lb n="7"/&gt;யேழாவது துயில் எழுப்பிய காதை முற்றும் &lt;g ref="#pcs"/&gt;::&lt;/seg&gt;&lt;/p&gt;
+  
+   &lt;/lg&gt; 
+  &lt;/body&gt;</text><text corresp="#T10">&lt;body xml:lang="ta-Taml"&gt;
 &lt;pb facs="36" n="16v"/&gt;
 &lt;fw place="left-margin"&gt;
     &lt;seg function="intertitle"&gt;எட்டாவது மணிப்பல்லவத்துத் துயருற்ற காதை&lt;/seg&gt;
@@ -545,6 +732,5 @@ G1 	Palm-leaf manuscript from the GOML [D119]. </p></filiation></msItem></msCont
   &lt;pb facs="158" n="77v"/&gt;
   &lt;lb n="1-5"/&gt;&lt;gap reason="ellipsis"/&gt;
   &lt;lb n="6"/&gt;&lt;gap reason="ellipsis"/&gt; &lt;seg function="explicit"&gt;&lt;lg&gt;&lt;l&gt;பவத்திற மறுகெனப் பாவைநோற் றனளென் =&lt;/l&gt;&lt;/lg&gt;&lt;/seg&gt; &lt;seg function="colophon"&gt;&lt;seg function="completion-statement"&gt;பவத்திற மறுகெனப் பாவைநோற்ற காதை முற்றும்= =&lt;/seg&gt; &lt;seg function="completion-statement"&gt;மணிமேகலை முற்றியது &lt;g ref="#end_of_text"/&gt;&lt;/seg&gt; &lt;seg function="blessing"&gt;ஆசாரியன்
-    &lt;lb n="7"/&gt;திருவடிகளே சரணம் &lt;g ref="#end_of_text"/&gt; &lt;g ref="#pcs"/&gt; &lt;g ref="#pcs"/&gt;&lt;/seg&gt;&lt;/seg&gt;              
-
-&lt;/body&gt;</text></TEI>
+    &lt;lb n="7"/&gt;திருவடிகளே சரணம் &lt;g ref="#end_of_text"/&gt; &lt;g ref="#pcs"/&gt; &lt;g ref="#pcs"/&gt;&lt;/seg&gt;&lt;/seg&gt;   
+  &lt;/body&gt;</text></TEI>
